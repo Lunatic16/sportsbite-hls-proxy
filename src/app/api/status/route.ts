@@ -13,7 +13,7 @@ import { headerRegistrySize } from '@/server/headerRegistry';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const PKG_VERSION = '2.0.0';
+const PKG_VERSION = '2.1.0';
 
 export async function GET(req: NextRequest) {
   try {
@@ -38,7 +38,6 @@ export async function GET(req: NextRequest) {
       node: process.version,
       uptimeSec: Math.round(process.uptime()),
       channels: channelCount,
-      online: store.list().filter((c) => c.status === 'online').length,
       memory: {
         rssMb: Math.round(mem.rss / 1024 / 1024),
         heapMb: Math.round(mem.heapUsed / 1024 / 1024),
@@ -55,6 +54,10 @@ export async function GET(req: NextRequest) {
         allowPrivateUpstreams: cfg.allowPrivateUpstreams,
         segCacheMb: cfg.segCacheMaxMb,
         segCacheTtlMs: cfg.segCacheTtlMs,
+        playlistTtlMs: cfg.cacheTtlPlaylistMs,
+        negativeTtlMs: cfg.cacheTtlNegativeMs,
+        staleGraceMs: cfg.stalePlaylistGraceMs,
+        rateLimitCooldownMs: cfg.rateLimitCooldownMs,
       },
     });
   } catch (err) {

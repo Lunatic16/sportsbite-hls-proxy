@@ -19,15 +19,17 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · shadcn/ui
 Plays channels in the browser with **hls.js** and serves **signed proxy URLs** that any IPTV app — VLC, TiviMate, IPTVnator, Kodi — can consume over your LAN. It keeps working even when the origin requires custom headers, blocks CORS, rotates short-lived segment tokens, or smuggles MPEG-TS through an image CDN.
 
 > 🔄 **v2 — full rewrite.** The old Fastify + hand-rolled vanilla-JS app was rebuilt on **Next.js 16**: the backend is now App Router route handlers (same proxy core, hardened and unit-tested), the UI is a proper React 19 + shadcn/ui application, and the Docker setup was rebuilt from scratch to fix the recurring "container fails" issues (see [🚀 Quick start](#-quick-start)).
+>
+> 🛡️ **v2.1 — rate-limit hardening.** Upstream 429s no longer take playback down: identical concurrent requests are collapsed into a single upstream fetch, failures are negative-cached, a per-host cooldown honors the upstream's `Retry-After`, and a failing live playlist falls back to the last good copy for up to 30 s. The per-channel status-probe feature (`POST /api/check`, `npm run check`, the Online filter and status dots) was **removed** — its probing traffic was itself a rate-limit trigger, and the new defenses make it redundant.
 
 ## ✨ Highlights
 
-- 🌐 **A real web app, not a hand-rolled page** — rebuilt viewer on React 19 + shadcn/ui: searchable channel sidebar with group / online filters and live status dots, an HLS player with quality selector, auto-hiding controls, keyboard-first UX, and error overlays that surface the server's *actual* failure message
+- 🌐 **A real web app, not a hand-rolled page** — rebuilt viewer on React 19 + shadcn/ui: searchable channel sidebar with group filter, an HLS player with quality selector, auto-hiding controls, keyboard-first UX, and error overlays that surface the server's *actual* failure message
 - 📡 **Real HLS proxy** — master & media playlists, AES-128/SAMPLE-AES keys, fMP4 init segments, LL-HLS parts, subtitles. Segments are **streamed, never fully buffered**
 - 🧩 **Pluggable resolvers** — `static`, `m3u-source`, plus built-in `sportsbite` (the `247-` family) and `matchora` (the `xm-` family) resolvers needing nothing but a browser User-Agent; register your own via `registerResolver()`
 - 📥 **Channels load themselves** — at startup the app imports the live sportsbite catalog (`https://sportsbite.org/channels`, ~360 channels) automatically; point `CHANNELS_IMPORT_URL` at any catalog/M3U/JSON source or switch it off
 - 📋 **Dynamic M3U8 playlist** — `/playlist.m3u8` with `?group=`, `?search=`, `?format=m3u|m3u8`, `?download=1`; entries always point at *your* server, never at expiring upstream URLs
-- 🩺 **Status checks built in** — one click probes every channel (playlist + first segment bytes) with bounded concurrency, persists online/offline to `channels.json` and drives the sidebar's Online filter; the same probe powers `POST /api/check` and the `npm run check` CLI
+- 🛡️ **Rate-limit resilient** — identical concurrent requests share one upstream fetch (single-flight), failures are negative-cached, upstream `429 / Retry-After` triggers a per-host cooldown with automatic backoff, and a failing live playlist serves the last good copy for up to 30 s so playback survives upstream hiccups
 - 🔗 **Share & export panel** — live/M3U8/direct URLs, expiry countdown + refresh, VLC & MPV commands, QR codes, per-channel rotating share tokens
 - 🥸 **timst unwrapping** — TikTok-CDN-disguised MPEG-TS detected and decoded per response, transparently
 - 🔒 **Secure by default** — SSRF guard with DNS-rebinding protection, HMAC-signed proxy URLs, per-channel share tokens, secrets redacted from logs
@@ -40,7 +42,7 @@ Plays channels in the browser with **hls.js** and serves **signed proxy URLs** t
 - **Backend = Next.js App Router handlers** — every route (`/stream/:id`, `/proxy/*`, `/api/*`) is a route handler marked `runtime = 'nodejs'` / `dynamic = 'force-dynamic'`. Config (zod-validated env), the channel store, the resolver registry and caches are singletons on `globalThis`, so all route bundles share exactly one instance instead of duplicating state per bundle.
 - **Pluggable resolvers** — `static` (fixed URL), `m3u-source` (looks the URL up in a source playlist at play time), and custom implementations. The built-in `sportsbite` resolver maps `247-`/`t247-`/`cv-` prefixes to `https://sportsbite.org/{247,t247,cv}/<slug>`; the built-in `matchora` resolver resolves `xm-<digits>` channels through sportsbite's matchora embed chain. To add your own scraper/token resolver, implement the `Resolver` interface from `src/server/resolvers/types.ts` and register it in `src/server/resolvers/index.ts` via `registerResolver('name', impl)` — return `{ url, headers, expiresAt }`.
 - **Retry contract** — stream entry points re-resolve expired upstream URLs on every request; if the upstream answers 403/404/410 (stale token), the cached resolution is invalidated, the resolver runs again and the fetch is retried exactly once. Segment/key proxy URLs are re-issued on every playlist refresh rather than carrying an expiry of their own.
-- **Status probes** — `checkChannels()` resolves the channel, fetches the playlist and HEADs the first segment within `CHECK_TIMEOUT_MS`, at `CHECK_CONCURRENCY` parallelism. Results persist to `channels.json` (`status` + `lastChecked`) and render as online/offline dots in the UI. Small lists are auto-checked on first load so the Online filter works out of the box.
+- **Rate-limit resilience (v2.1)** — four layers keep the proxy off the upstream's blocklist: (1) **single-flight coalescing** — every concurrent request for the same playlist, segment or channel resolution joins one in-flight upstream fetch and shares the result, so N concurrent players cause at most one upstream request per cache window; (2) **no blind retries + cooldown** — a 429 is never retried; instead the upstream host enters a cooldown honoring `Retry-After` (clamped 1–60 s, default 5 s via `RATE_LIMIT_COOLDOWN_MS`) and requests during the cooldown fail fast with `429 + Retry-After` toward the player; (3) **negative caching** — failed playlist fetches are remembered for `CACHE_TTL_NEGATIVE_MS` (3 s) so a flailing player cannot hammer a dead URL; (4) **stale-on-error** — if a live playlist fetch fails transiently (429/5xx) within `STALE_PLAYLIST_GRACE_MS` (30 s) of the last good fetch, the last good playlist is served with freshly signed proxy URLs so the stream keeps playing. Segments are additionally micro-cached for 15 s (`SEG_CACHE_TTL_MS`) so player retries never re-hit an expired upstream URL.
 - **Channel bootstrap (startup auto-import)** — `src/server/channels/bootstrap.ts` runs one second after the server starts listening: it imports `CHANNELS_IMPORT_URL` (default the sportsbite catalog) with `CHANNELS_IMPORT_MODE` (`once` — first start and URL changes, tracked via `data/channels-import.json`; `always`; `off`) and `CHANNELS_IMPORT_REPLACE` (`auto` — replace only while `channels.json` is still the untouched example seed, `true`, `false`). A failed import logs a warning and keeps the old list; it retries on the next start because no marker is written. The import runs in the background and never delays boot.
 - **Dynamic M3U8 playlist** — `GET /playlist.m3u8` with `?group=`, `?search=`, `?format=m3u|m3u8`, `?download=1`. Entries always point at this server (`/stream/<id>.m3u8`), never at expiring upstream URLs. The base URL comes from the request `Host` (or `X-Forwarded-*` with `TRUST_PROXY`, or `PUBLIC_BASE_URL`), so LAN clients get reachable addresses.
 - **Share & export panel** — per channel: a stable Live URL, the M3U8 stream URL, the raw Direct URL with an expiry countdown (from the resolver's `expiresAt`) and a Refresh button, shell-escaped VLC / MPV commands (POSIX, PowerShell, cmd.exe variants) with a Live/Direct source toggle, a QR code, and per-channel rotating share tokens with a confirmation dialog before the old links die.
@@ -107,8 +109,8 @@ Two equal paths to the same destination — the web UI and an IPTV playlist at `
 
 Open the server root (`/`) for the viewer — sidebar + player side by side on desktop, stacked on mobile.
 
-- **Header** — hide/show the channel list, copy the playlist URL for IPTV players, **Check status** (probes every channel with a live `n/total` progress counter), a **server status** popover (uptime, Node version, channel count, memory, cache stats — auto-refreshes every 15 s), and reload.
-- **Channel sidebar** — search (`/` to focus), group filter, **Online**-only toggle, count badge, skeleton loading, per-row status dots and a per-channel re-check button.
+- **Header** — hide/show the channel list, copy the playlist URL for IPTV players, a **server status** popover (uptime, Node version, channel count, memory, cache stats — auto-refreshes every 15 s), and reload.
+- **Channel sidebar** — search (`/` to focus), group filter, count badge and skeleton loading.
 - **Player** — hls.js with custom auto-hiding controls: play/pause, prev/next channel, volume (persisted), mute, **quality selector** (Auto + every rendition with height/bitrate), fullscreen (button, `f`, or double-click). Failures surface the server's real error text — e.g. *"matchora edge is warming up"* — instead of generic hls.js codes, with a one-click Retry. Autoplay blocked by the browser? The player falls back to muted autoplay and tells you.
 - **Token dialog** — if the server runs with `AUTH_TOKEN`, the UI detects the 401/403, asks for the token once and remembers it in `localStorage`; no more "add `?token=` by hand" dead end.
 - **Share & export dialog** — see [below](#-share-and-export-panel).
@@ -159,10 +161,6 @@ npm run import -- https://sportsbite.org/channels      # live sportsbite catalog
 npm run import -- /path/to/list.m3u                    # M3U → static channels
 npm run import -- /path/to/list.m3u --as-m3u-source    # M3U kept in data/source.m3u → m3u-source channels
 npm run import -- channels.json --replace              # replace instead of merge
-
-npm run check -- --id=247-beinsportsus                 # probe: playlist + first segment bytes
-npm run check -- --group=Sports --limit=20             # targeted sweep (a full 1000+ sweep trips upstream rate limits)
-npm run check -- --concurrency=5                       # default 5 parallel probes
 ```
 
 You can also import over HTTP — handy for headless/remote servers:
@@ -216,9 +214,12 @@ Everything is environment-driven (`.env`, see `.env.example`) — and every valu
 | `AUTH_TOKEN` | – (open LAN mode) | Global token for UI/API/playlist; `Authorization: Bearer`, `x-auth-token`, or `?token=` |
 | `SHARE_TOKEN_TTL` | `0` (never) | Per-channel share token lifetime in seconds |
 | `SHARE_TOKEN_REQUIRED` | `false` | Require a share token on `/live` and `/stream` |
-| `CACHE_TTL_PLAYLIST_MS` / `CACHE_TTL_VOD_MS` | `1000` / `60000` | Upstream playlist micro-cache (live playlists must stay fresh — tokens rotate) |
+| `CACHE_TTL_PLAYLIST_MS` / `CACHE_TTL_VOD_MS` | `3000` / `60000` | Upstream playlist micro-cache (single-flight-coalesced; short enough that rotating tokens stay valid) |
 | `PLAYLIST_CACHE_MAX` | `256` | Max cached playlists |
-| `SEG_CACHE_TTL_MS` / `SEG_CACHE_MAX_MB` | `0` / `256` | Optional decoded-segment micro-cache so player retries don't re-hit a dead URL |
+| `SEG_CACHE_TTL_MS` / `SEG_CACHE_MAX_MB` / `SEG_CACHE_OBJ_MAX_MB` | `15000` / `256` / `32` | Decoded-segment micro-cache (on by default) so player retries don't re-hit an expired upstream URL; the largest single cached segment is capped by the `OBJ` value |
+| `CACHE_TTL_NEGATIVE_MS` | `3000` | How long a failed playlist fetch is remembered (negative cache) before retrying upstream |
+| `STALE_PLAYLIST_GRACE_MS` | `30000` | Serve the last good playlist on transient 429/5xx failures within this window |
+| `RATE_LIMIT_COOLDOWN_MS` | `5000` | Per-host cooldown after an upstream 429 without `Retry-After` (any `Retry-After` is honored, clamped 1–60 s) |
 | `REQUEST_TIMEOUT_MS` / `CONNECT_TIMEOUT_MS` | `15000` / `5000` | Upstream timeouts |
 | `MAX_RETRIES` / `MAX_REDIRECTS` | `2` / `8` | Retry 5xx/network resets with backoff; redirect cap (each hop SSRF-checked) |
 | `RESOLVE_TTL_MS` / `RESOLVE_TIMEOUT_MS` | `300000` / `10000` | Resolver cache + timeout |
@@ -230,7 +231,6 @@ Everything is environment-driven (`.env`, see `.env.example`) — and every valu
 | `STRIP_REFERER_HOSTS` | `tiktokcdn` | Host substrings that must never receive Referer/Origin |
 | `USER_AGENT` | Firefox UA | Default upstream UA |
 | `UPSTREAM_MAX_BODY_MB` / `UNWRAP_MAX_BUFFER_MB` | `8` / `64` | Playlist read cap / wrapped-segment decode cap |
-| `CHECK_CONCURRENCY` / `CHECK_TIMEOUT_MS` | `4` / `8000` | Status-probe parallelism + per-channel timeout |
 | `DATA_DIR` / `CHANNELS_FILE` | `./data` / `$DATA_DIR/channels.json` | Storage |
 | `LOG_LEVEL` / `TZ` | `info` / `UTC` | pino level / container timezone |
 
@@ -268,8 +268,6 @@ Every channel gets a **Share & export** dialog in the web UI with five copyable 
 | `POST /api/channels/:id/refresh` | Force re-resolve (Direct URL refresh) |
 | `POST /api/channels/:id/rotate-token` | Rotate the channel's share secret |
 | `POST /api/channels/:id/invalidate` | Drop the cached resolved URL for one channel |
-| `POST /api/channels/:id/check` | Probe one channel (playlist + first segment) |
-| `POST /api/check` | Probe a batch — body `{ ids?, group?, search?, concurrency? }` |
 | `POST /api/import` | Import channels — body `{ source, replace?, asM3uSource? }` |
 | `POST /api/reload` | Re-read channels.json + clear caches |
 | `GET /playlist.m3u8` (`.m3u`, `/playlist`, `/api/playlist`) | Generated IPTV playlist (`?group=&search=&format=&download=1`) |
@@ -301,6 +299,7 @@ Every endpoint answers JSON errors with a readable `error` message (that's what 
 <details>
 <summary>🩹 <strong>Common issues & fixes</strong></summary>
 
+- **Upstream rate limiting (HTTP 429)** — handled automatically since v2.1: concurrent fetches are coalesced into one, a 429 triggers a per-host cooldown honoring `Retry-After`, and the player is told to retry after the same window (`429 + Retry-After`). During a cooldown a live playlist is served from its last good copy (up to `STALE_PLAYLIST_GRACE_MS`, 30 s), so a short upstream block usually goes unnoticed. If a channel *still* fails for minutes, check that no client is pointed at a raw upstream URL instead of `/stream/<id>.m3u8` — only the proxy routes benefit from the caching/coalescing defenses.
 - **CORS errors in the browser** — the proxy adds `Access-Control-Allow-Origin: *` and answers preflight on `/proxy/*` and stream routes. If you see CORS errors, you are probably pointing hls.js at an **upstream URL directly** instead of the proxy/stream URL. Always use `/stream/<id>.m3u8` or the share links.
 - **"Nothing plays / every channel fails"** — the upstream restructured its catalog: the `t247-` (timst) family now answers 404 `not found`, `cv-` (cinevid) answers 410 `source removed`, and the `xm-` family (majority of the catalog) needs the matchora chain. **Re-import the catalog** (`npm run import -- https://sportsbite.org/channels --replace`) so dead channels are dropped and `xm-` channels get the right resolver.
 - **403 from upstream on one channel** — usually an expired/absent header (check the channel's `headers`) or origin fingerprinting. A stale-token 403/404 on segments is *expected* upstream behavior: players re-poll the playlist and the proxy re-issues fresh segment URLs on every refresh; the share/stream entry points re-resolve and retry once automatically.
@@ -333,7 +332,7 @@ Every endpoint answers JSON errors with a readable `error` message (that's what 
 npm run dev          # next dev on :3000 (React UI + API routes, fast refresh)
 npm run build        # next build → standalone server (.next/standalone)
 npm start            # bun .next/standalone/server.js  (or: node .next/standalone/server.js)
-npm run test         # vitest (rewriter, SSRF, signing, share tokens, playlist gen, shell escaping, unwrap, import, matchora, channel bootstrap)
+npm run test         # vitest (rewriter, SSRF, signing, share tokens, playlist gen, shell escaping, unwrap, import, matchora, channel bootstrap, rate limiting)
 npm run typecheck    # tsc --noEmit (strict)
 npm run lint         # eslint
 ```
@@ -344,18 +343,19 @@ npm run lint         # eslint
 Layout:
 
 - `src/app` — Next.js App Router: `page.tsx` (viewer) + route handlers — `stream/[channelId]`, `live/[channelId]`, `proxy/[kind]`, `playlist.m3u8`, `epg.xml`, and the whole `api/*` surface
-- `src/components/viewer` — the React UI: `viewer` (shell), `channel-list`, `player`, `share-dialog`, `token-dialog`, `server-status`, `checks`
+- `src/components/viewer` — the React UI: `viewer` (shell), `channel-list`, `player`, `share-dialog`, `token-dialog`, `server-status`
 - `src/components/ui` — shadcn/ui primitives (Radix + Tailwind)
 - `src/lib` — client side: typed API client (`api.ts`), zustand store + localStorage prefs (`store.ts`), shared types
-- `src/server` — the proxy core: `config` (zod env), `auth`, `sign`, `proxyVerify`, `ssrf`, `fetchUpstream`, `parser` + `playlistService`, `segmentService`, `streamService`, `unwrap`, `resolvers/`, `channels/` (store + import + startup bootstrap), `headerRegistry`, `shareStore`, `probe`, `m3u`, `mime`, `cache`, `http`, `logger`, `shellEscape`, `resolveUri`
-- `scripts/import.ts` · `scripts/check.ts` — CLI wrappers around the same core
+- `src/server` — the proxy core: `config` (zod env), `auth`, `sign`, `proxyVerify`, `ssrf`, `fetchUpstream`, `parser` + `playlistService`, `segmentService`, `streamService`, `unwrap`, `resolvers/`, `channels/` (store + import + startup bootstrap), `headerRegistry`, `shareStore`, `rateLimit`, `m3u`, `mime`, `cache`, `http`, `logger`, `shellEscape`, `resolveUri`
+- `scripts/import.ts` — CLI wrapper around the same core
 - `tests/` — vitest suites (node environment, `@` aliased to `src`)
 - `docker-compose.yml` (production) · `compose.dev.yml` (explicit containerized dev) · `Dockerfile` · `Caddyfile` / `deploy/Caddyfile`
 
 Design decisions worth knowing:
 
 - **One instance per process** — config, channel store, resolver registry, caches and the header registry live on `globalThis`, because Next.js route bundles would otherwise each build their own copy (duplicated caches, multiple `fs.watch`ers, one `DATA_DIR` setup per route).
-- **Live playlists are micro-cached for 1 s** so a sliding window never serves stale tokens; VOD gets 60 s.
+- **Live playlists are micro-cached for 3 s** (VOD 60 s), and every cache hit is single-flight coalesced — N concurrent players produce at most one upstream request per cache window. Segments are micro-cached for 15 s, so a player retrying a segment never re-hits an expired upstream URL.
+- **429s are never retried** — the upstream host enters a cooldown (honoring `Retry-After`), failed playlist fetches are negative-cached for `CACHE_TTL_NEGATIVE_MS`, and within `STALE_PLAYLIST_GRACE_MS` the last good playlist is served instead. The cooldown registry, in-flight maps and last-good snapshots live on `globalThis` like every other cache, so all route bundles share them.
 - **Decoded segments are the only fully-buffered bodies** (bounded by `UNWRAP_MAX_BUFFER_MB`); everything else streams.
 - **Retry contract** — upstream 403/404/410 → invalidate the cached resolution → re-resolve → retry once. Segment/key proxy URLs are re-issued on every playlist refresh rather than carrying an expiry of their own — their effective lifetime equals the upstream token lifetime embedded in each URL.
 - **`channels.json` is hot-reloaded** (`fs.watch`, debounced) and saved atomically (tmp + rename); a restart re-registers headers on the next resolve since the header registry is in-memory.

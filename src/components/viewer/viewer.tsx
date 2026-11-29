@@ -1,12 +1,12 @@
 'use client';
 
 /**
- * Viewer shell: header (brand, search hint, playlist URL, check-all, status,
- * reload), sidebar + player layout (desktop side-by-side, mobile stacked),
- * dialogs, keyboard shortcut wiring, token flow and auto status checks.
+ * Viewer shell: header (brand, search hint, playlist URL, status, reload),
+ * sidebar + player layout (desktop side-by-side, mobile stacked), dialogs,
+ * keyboard shortcut wiring and token flow.
  */
 import { useCallback, useEffect, useRef } from 'react';
-import { Copy, ListTree, PanelLeftClose, RefreshCw, ShieldCheck } from 'lucide-react';
+import { Copy, ListTree, PanelLeftClose, RefreshCw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { useViewer, prefs } from '@/lib/store';
@@ -17,7 +17,6 @@ import { Player } from './player';
 import { ShareDialog } from './share-dialog';
 import { TokenDialog } from './token-dialog';
 import { ServerStatus } from './server-status';
-import { runChecks } from './checks';
 import { cn } from '@/lib/utils';
 
 export function Viewer() {
@@ -26,15 +25,10 @@ export function Viewer() {
   const setChannels = useViewer((s) => s.setChannels);
   const setLoading = useViewer((s) => s.setLoading);
   const setChannelsError = useViewer((s) => s.setChannelsError);
-  const patchChannel = useViewer((s) => s.patchChannel);
   const setTokenDialogOpen = useViewer((s) => s.setTokenDialogOpen);
   const listHidden = useViewer((s) => s.listHidden);
   const setListHidden = useViewer((s) => s.setListHidden);
-  const checkAllActive = useViewer((s) => s.checkAllActive);
-  const checkProgress = useViewer((s) => s.checkProgress);
-  const setCheckAll = useViewer((s) => s.setCheckAll);
 
-  const stopChecksRef = useRef(false);
   const bootstrappedRef = useRef(false);
 
   // ── token bootstrap: ?token= wins, localStorage remembered ────────────────
@@ -45,29 +39,6 @@ export function Viewer() {
     setTokenProvider(() => useViewer.getState().token);
   }, [setToken]);
 
-  // ── status checks (auto after load, manual via header button) ──────────
-  const checkAll = useCallback(async (ids: string[]) => {
-    if (ids.length === 0) return;
-    stopChecksRef.current = false;
-    setCheckAll(true, { done: 0, total: ids.length });
-    let done = 0;
-    const total = ids.length;
-    await runChecks(
-      ids,
-      4,
-      (result) => {
-        done += 1;
-        patchChannel(result.id, {
-          status: result.status,
-          lastChecked: new Date().toISOString(),
-        });
-        setCheckAll(true, { done, total });
-      },
-      () => stopChecksRef.current,
-    );
-    setCheckAll(false);
-  }, [patchChannel, setCheckAll]);
-
   // ── channel loading ───────────────────────────────────────────────────────
   const loadChannels = useCallback(
     async (opts: { withSkeleton?: boolean } = {}) => {
@@ -76,18 +47,6 @@ export function Viewer() {
         const data = await fetchChannels();
         setChannels(data.channels);
         setChannelsError(null);
-        // Auto-check small channel lists when nothing has a status yet, so the
-        // Online filter works out of the box (first load, after token save,
-        // after a fresh import).
-        const fresh = useViewer.getState().channels;
-        if (
-          fresh.length > 0 &&
-          fresh.length <= 60 &&
-          !useViewer.getState().checkAllActive &&
-          fresh.every((c) => c.status === 'unknown')
-        ) {
-          void checkAll(fresh.map((c) => c.id));
-        }
       } catch (err) {
         const e = err as ApiError;
         if (e instanceof ApiError && e.isAuthError) {
@@ -102,7 +61,7 @@ export function Viewer() {
         setLoading(false);
       }
     },
-    [setChannels, setChannelsError, setLoading, setTokenDialogOpen, checkAll],
+    [setChannels, setChannelsError, setLoading, setTokenDialogOpen],
   );
 
   // ── bootstrap ─────────────────────────────────────────────────────────────
@@ -111,7 +70,6 @@ export function Viewer() {
     bootstrappedRef.current = true;
     useViewer.setState({
       group: prefs.get('group') ?? '__all',
-      onlineOnly: prefs.get('onlineOnly') === '1',
       listHidden: prefs.get('listHidden') === '1',
     });
     void (async () => {
@@ -181,30 +139,6 @@ export function Viewer() {
             >
               <Copy className="h-4 w-4" />
               <span className="hidden sm:inline">Playlist URL</span>
-            </Button>
-            <Button
-              variant="ghost"
-              size="sm"
-              className="h-9 gap-1.5 px-2.5"
-              disabled={checkAllActive}
-              onClick={() => {
-                const ids = useViewer.getState().channels.map((c) => c.id);
-                if (ids.length === 0) {
-                  toast.error('No channels to check');
-                  return;
-                }
-                void checkAll(ids);
-              }}
-              title="Check every channel's online status"
-            >
-              {checkAllActive ? (
-                <RefreshCw className="h-4 w-4 animate-spin" />
-              ) : (
-                <ShieldCheck className="h-4 w-4" />
-              )}
-              <span className="hidden tabular-nums sm:inline">
-                {checkAllActive ? `${checkProgress.done}/${checkProgress.total}` : 'Check status'}
-              </span>
             </Button>
             <ServerStatus />
             <Button

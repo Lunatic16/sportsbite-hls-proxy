@@ -15,9 +15,6 @@ export interface Channel {
   headers?: Record<string, string>;
   /** Resolver-specific options. */
   options?: Record<string, unknown>;
-  /** 'online' | 'offline' | 'unknown' — maintained by status checks. */
-  status?: 'online' | 'offline' | 'unknown';
-  lastChecked?: string;
 }
 
 /** What resolve() produces. */

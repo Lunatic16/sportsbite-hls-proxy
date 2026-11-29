@@ -70,7 +70,7 @@ export function ServerStatus() {
           <div className="space-y-1 px-4 py-3 text-sm">
             <Row label="Version" value={`v${status.version} · Node ${status.node.replace(/^v/, '')}`} />
             <Row label="Uptime" value={fmtUptime(status.uptimeSec)} />
-            <Row label="Channels" value={`${status.online} online / ${status.channels} total`} />
+            <Row label="Channels" value={String(status.channels)} />
             <Row label="Memory" value={`${status.memory.rssMb} MB RSS · ${status.memory.heapMb} MB heap`} />
             <Separator className="my-2" />
             <Row label="Playlist cache" value={`${status.cache.playlists.entries} / ${status.cache.playlists.max}`} />

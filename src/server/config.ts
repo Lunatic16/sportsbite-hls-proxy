@@ -51,9 +51,13 @@ const schema = z.object({
   shareTokenRequired: z.boolean(),
   cacheTtlPlaylistMs: z.number().int().min(0),
   cacheTtlVodMs: z.number().int().min(0),
+  cacheTtlNegativeMs: z.number().int().min(0),
+  stalePlaylistGraceMs: z.number().int().min(0),
+  rateLimitCooldownMs: z.number().int().min(1000).max(60_000),
   playlistCacheMax: z.number().int().min(8),
   segCacheTtlMs: z.number().int().min(0),
   segCacheMaxMb: z.number().int().min(0),
+  segCacheObjMaxMb: z.number().int().min(1).max(512),
   requestTimeoutMs: z.number().int().min(1000),
   connectTimeoutMs: z.number().int().min(500),
   maxRetries: z.number().int().min(0).max(10),
@@ -70,8 +74,6 @@ const schema = z.object({
   upstreamMaxBodyMb: z.number().int().min(1).max(64),
   resolveTtlMs: z.number().int().min(1000),
   resolveTimeoutMs: z.number().int().min(1000),
-  checkConcurrency: z.number().int().min(1).max(16),
-  checkTimeoutMs: z.number().int().min(1000),
   /** Startup auto-import source ('' = disabled). See channels/bootstrap.ts. */
   channelsImportUrl: z.string(),
   channelsImportMode: z.enum(['once', 'always', 'off']),
@@ -149,11 +151,30 @@ function buildConfig(): Config {
     authToken: readSecret('AUTH_TOKEN'),
     shareTokenTtl: envInt('SHARE_TOKEN_TTL', 0),
     shareTokenRequired: envBool('SHARE_TOKEN_REQUIRED', false),
-    cacheTtlPlaylistMs: envInt('CACHE_TTL_PLAYLIST_MS', 1000),
+    // Live playlist TTL: hls.js re-polls every target duration (~2-6s), so a
+    // 1s TTL turned every viewer poll into an upstream fetch. 3s dedupes the
+    // overlap between viewers while staying well inside segment-token
+    // lifetimes (tokens rotate server-side on every refetch).
+    cacheTtlPlaylistMs: envInt('CACHE_TTL_PLAYLIST_MS', 3_000),
     cacheTtlVodMs: envInt('CACHE_TTL_VOD_MS', 60_000),
+    // Failed upstream fetches are cached this long so an outage/429 storm
+    // from N viewers produces ONE upstream hit per window, not N per poll.
+    cacheTtlNegativeMs: envInt('CACHE_TTL_NEGATIVE_MS', 3_000),
+    // When upstream fails (429 / 5xx / network), the last good playlist is
+    // served for up to this long so players ride out the hiccup.
+    stalePlaylistGraceMs: envInt('STALE_PLAYLIST_GRACE_MS', 30_000),
+    // Default per-host backoff after HTTP 429 when the upstream sends no
+    // Retry-After (Retry-After is honored and clamped to [1s, 60s]).
+    rateLimitCooldownMs: envInt('RATE_LIMIT_COOLDOWN_MS', 5_000),
     playlistCacheMax: envInt('PLAYLIST_CACHE_MAX', 256),
-    segCacheTtlMs: envInt('SEG_CACHE_TTL_MS', 0),
+    // Segment cache: 0 = off. Default 15s covers the multi-viewer overlap
+    // window (same segment URL requested by N viewers within ~one segment
+    // duration) — the single biggest upstream request multiplier.
+    segCacheTtlMs: envInt('SEG_CACHE_TTL_MS', 15_000),
     segCacheMaxMb: envInt('SEG_CACHE_MAX_MB', 256),
+    // Segments larger than this stream through instead of being buffered for
+    // the cache (keeps memory sane on very high-bitrate sources).
+    segCacheObjMaxMb: envInt('SEG_CACHE_OBJ_MAX_MB', 32),
     requestTimeoutMs: envInt('REQUEST_TIMEOUT_MS', 15_000),
     connectTimeoutMs: envInt('CONNECT_TIMEOUT_MS', 5_000),
     maxRetries: envInt('MAX_RETRIES', 2),
@@ -177,8 +198,6 @@ function buildConfig(): Config {
     upstreamMaxBodyMb: envInt('UPSTREAM_MAX_BODY_MB', 8),
     resolveTtlMs: envInt('RESOLVE_TTL_MS', 300_000),
     resolveTimeoutMs: envInt('RESOLVE_TIMEOUT_MS', 10_000),
-    checkConcurrency: envInt('CHECK_CONCURRENCY', 4),
-    checkTimeoutMs: envInt('CHECK_TIMEOUT_MS', 8_000),
     channelsImportUrl,
     channelsImportMode: (process.env.CHANNELS_IMPORT_MODE ?? 'once') as Config['channelsImportMode'],
     channelsImportReplace: (process.env.CHANNELS_IMPORT_REPLACE ?? 'auto') as Config['channelsImportReplace'],

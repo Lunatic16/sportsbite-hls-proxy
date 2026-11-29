@@ -1,5 +1,5 @@
 /** Typed API client: token attachment, structured errors, endpoint wrappers. */
-import type { ApiChannel, CheckResult, SharePayload, StatusInfo } from './types';
+import type { ApiChannel, SharePayload, StatusInfo } from './types';
 
 export class ApiError extends Error {
   constructor(
@@ -71,10 +71,6 @@ export function refreshDirect(channelId: string): Promise<{ ok: boolean }> {
 
 export function rotateToken(channelId: string): Promise<{ ok: boolean; live: string; m3u8: string }> {
   return api(`/api/channels/${encodeURIComponent(channelId)}/rotate-token`, { method: 'POST' });
-}
-
-export function checkChannel(channelId: string): Promise<CheckResult> {
-  return api<CheckResult>(`/api/channels/${encodeURIComponent(channelId)}/check`, { method: 'POST' });
 }
 
 export function reloadChannels(): Promise<{ ok: boolean; channels: number }> {

@@ -14,6 +14,7 @@
 import { Agent, request, type Dispatcher } from 'undici';
 import { loadConfig } from './config';
 import { assertUpstreamAllowed, createSafeLookup } from './ssrf';
+import { isCoolingDown, register429 } from './rateLimit';
 
 interface GlobalState {
   __iptvAgent?: Agent;
@@ -120,6 +121,11 @@ export interface FetchUpstreamOptions {
 /**
  * GET (or custom method) an upstream URL with SSRF validation on every hop,
  * manual redirects, and retry-with-backoff on transient errors / 5xx.
+ *
+ * Rate limiting: 429 is NEVER retried — it registers a host-wide cooldown
+ * (Retry-After honored) and throws immediately. While the host is cooling
+ * down, requests fail fast with UpstreamError(429) so the playlist layer can
+ * serve the last good copy instead of hammering the upstream.
  */
 export async function fetchUpstream(
   url: string,
@@ -133,6 +139,13 @@ export async function fetchUpstream(
   for (let attempt = 0; attempt <= cfg.maxRetries; attempt++) {
     assertUpstreamAllowed(currentUrl, cfg.allowPrivateUpstreams);
     const parsed = new URL(currentUrl);
+
+    // Cooldown short-circuit: this host just told us to back off. Fail fast
+    // (429) so callers can serve stale/cached data or surface Retry-After.
+    if (isCoolingDown(parsed.host)) {
+      throw new UpstreamError(`upstream ${parsed.host} is rate-limiting this proxy — backing off`, 429);
+    }
+
     const reqHeaders = buildRequestHeaders(
       parsed,
       options.headers,
@@ -191,7 +204,7 @@ export async function fetchUpstream(
       continue;
     }
 
-    if (res.statusCode >= 500 || res.statusCode === 429) {
+    if (res.statusCode >= 500) {
       const status = res.statusCode;
       await res.body.dump().catch(() => {});
       if (attempt < cfg.maxRetries) {
@@ -199,6 +212,17 @@ export async function fetchUpstream(
         continue;
       }
       throw new UpstreamError(`upstream returned ${status}`, status);
+    }
+
+    if (res.statusCode === 429) {
+      const retryAfter = Array.isArray(res.headers['retry-after'])
+        ? res.headers['retry-after'][0]
+        : res.headers['retry-after'];
+      await res.body.dump().catch(() => {});
+      // One strike puts the whole HOST on cooldown — a second request in the
+      // same window would only extend the limit. No retry here on purpose.
+      register429(new URL(currentUrl).host, retryAfter);
+      throw new UpstreamError('upstream rate limited (HTTP 429) — backing off', 429);
     }
 
     const flat: Record<string, string> = {};

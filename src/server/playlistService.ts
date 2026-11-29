@@ -1,7 +1,19 @@
 /**
  * Shared playlist pipeline used by every entry point (/stream/:id, /live/:id
- * and /proxy/playlist): fetch upstream (cached 1s for live, longer for VOD),
- * classify errors (JSON bodies, non-2xx), rewrite URIs to signed proxy URLs.
+ * and /proxy/playlist): fetch upstream (cached 3s for live, 60s for VOD and
+ * master playlists), classify errors (JSON bodies, non-2xx), rewrite URIs to
+ * signed proxy URLs.
+ *
+ * Rate-limit safety (the proxy is a single IP from the upstream's view, so
+ * request amplification here is what gets it 429'd):
+ *  - Single-flight: concurrent misses on the same playlist share ONE upstream
+ *    fetch (N viewers re-polling at the same moment → 1 request).
+ *  - Negative caching: failed fetches are cached briefly, so an upstream
+ *    outage produces one upstream hit per window instead of one per viewer
+ *    poll.
+ *  - Stale-on-error: on 429 / 5xx / network failure the last good playlist is
+ *    served (within STALE_PLAYLIST_GRACE_MS) so players ride out the hiccup
+ *    while the per-host cooldown (see rateLimit.ts) blocks new requests.
  *
  * The cache is memoized on globalThis so all route bundles share it.
  */
@@ -28,6 +40,8 @@ export interface PlaylistFetchResult {
   isMaster?: boolean;
   upstreamStatus?: number;
   error?: string;
+  /** True when served from the last-good copy after an upstream failure. */
+  stale?: boolean;
 }
 
 interface CacheEntry {
@@ -36,6 +50,10 @@ interface CacheEntry {
 
 interface GlobalState {
   __iptvPlaylistCache?: TtlLruCache<CacheEntry>;
+  /** In-flight upstream fetches, keyed like the cache (single-flight). */
+  __iptvPlaylistInflight?: Map<string, Promise<PlaylistFetchResult>>;
+  /** Last good result per key — served on failure within the grace window. */
+  __iptvPlaylistLastGood?: Map<string, { result: PlaylistFetchResult; fetchedAt: number }>;
 }
 
 const g = globalThis as unknown as GlobalState;
@@ -47,12 +65,24 @@ function cache(): TtlLruCache<CacheEntry> {
   return g.__iptvPlaylistCache;
 }
 
+function inflight(): Map<string, Promise<PlaylistFetchResult>> {
+  if (!g.__iptvPlaylistInflight) g.__iptvPlaylistInflight = new Map();
+  return g.__iptvPlaylistInflight;
+}
+
+function lastGood(): Map<string, { result: PlaylistFetchResult; fetchedAt: number }> {
+  if (!g.__iptvPlaylistLastGood) g.__iptvPlaylistLastGood = new Map();
+  return g.__iptvPlaylistLastGood;
+}
+
 export function playlistCacheKey(url: string, headersId: string): string {
   return `${headersId}|${url}`;
 }
 
 export function clearPlaylistCache(): void {
   cache().clear();
+  inflight().clear();
+  lastGood().clear();
 }
 
 export function playlistCacheStats(): { entries: number; max: number } {
@@ -74,12 +104,50 @@ export async function fetchAndRewritePlaylist(
   const cfg = loadConfig();
   const headersId = registerHeaders(options.headers);
   const key = playlistCacheKey(url, headersId);
+
   const cached = cache().get(key);
   if (cached) return cached.result;
 
-  const result = await fetchPlaylistUncached(url, options, headersId, cfg.upstreamMaxBodyMb * 1024 * 1024);
-  const ttl = result.isVod ? cfg.cacheTtlVodMs : cfg.cacheTtlPlaylistMs;
-  cache().set(key, { result }, ttl);
+  // Single-flight: N concurrent viewers hitting an expired cache share ONE
+  // upstream fetch. Without this, every cache expiry multiplies the upstream
+  // request rate by the viewer count.
+  let p = inflight().get(key);
+  if (!p) {
+    p = fetchPlaylistUncached(url, options, headersId, cfg.upstreamMaxBodyMb * 1024 * 1024)
+      .finally(() => inflight().delete(key));
+    inflight().set(key, p);
+  }
+  const result = await p;
+
+  if (result.ok) {
+    // Master playlists (and VOD) barely ever change — cache them for the VOD
+    // TTL instead of the live TTL. Media playlists keep the short live TTL:
+    // segment tokens rotate server-side and are re-issued on each refetch.
+    const ttl = result.isVod || result.isMaster ? cfg.cacheTtlVodMs : cfg.cacheTtlPlaylistMs;
+    cache().set(key, { result }, ttl);
+    lastGood().set(key, { result, fetchedAt: Date.now() });
+    return result;
+  }
+
+  // Failure path: prefer the last good copy so players keep playing through
+  // upstream 429s / 5xx / network blips instead of erroring out. Only for
+  // transient upstream trouble — 403/404/410 mean an expired/dead URL, which
+  // the resolver retry must see, not a stale mask.
+  const transient = result.upstreamStatus === 429 || (result.upstreamStatus !== undefined && result.upstreamStatus >= 500);
+  const lg = lastGood().get(key);
+  if (transient && lg && Date.now() - lg.fetchedAt < cfg.stalePlaylistGraceMs) {
+    getLogger().info(
+      { upstream: shortUpstream(url), upstreamStatus: result.upstreamStatus, ageMs: Date.now() - lg.fetchedAt },
+      'serving stale playlist after upstream failure',
+    );
+    return { ...lg.result, stale: true };
+  }
+
+  // Negative cache: an upstream outage must produce ONE upstream hit per
+  // window, not one per viewer poll.
+  if (cfg.cacheTtlNegativeMs > 0) {
+    cache().set(key, { result }, cfg.cacheTtlNegativeMs);
+  }
   return result;
 }
 

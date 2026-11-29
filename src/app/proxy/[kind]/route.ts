@@ -18,6 +18,7 @@ import {
 import { mimeForKey } from '@/server/mime';
 import { fetchAndRewritePlaylist, cacheControlFor } from '@/server/playlistService';
 import { fetchSegment, logSegmentError, SegmentUpstreamError } from '@/server/segmentService';
+import { cooldownRemainingMs } from '@/server/rateLimit';
 import { getLogger, shortUpstream } from '@/server/logger';
 
 export const runtime = 'nodejs';
@@ -58,7 +59,13 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ kind: strin
         origin: new URL(req.url).origin,
       });
       if (!result.ok) {
-        return jsonError(result.status, result.error ?? 'playlist fetch failed', { 'retry-after': '2' });
+        const rateLimited = result.upstreamStatus === 429;
+        const retryAfter = rateLimited
+          ? Math.max(1, Math.ceil(cooldownRemainingMs(new URL(target.url).host) / 1000))
+          : 2;
+        return jsonError(rateLimited ? 429 : result.status, result.error ?? 'playlist fetch failed', {
+          'retry-after': String(retryAfter),
+        });
       }
       return new Response(result.text, {
         status: 200,
@@ -73,7 +80,11 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ kind: strin
         return new Response(null, { status: 499, statusText: 'Client Closed Request' });
       }
       log.warn({ err: (err as Error).message, upstream: shortUpstream(target.url) }, 'proxy playlist error');
-      return jsonError(502, 'playlist fetch failed', { 'retry-after': '2' });
+      const rateLimited = err instanceof UpstreamError && err.status === 429;
+      const retryAfter = rateLimited
+        ? Math.max(1, Math.ceil(cooldownRemainingMs(new URL(target.url).host) / 1000))
+        : 2;
+      return jsonError(rateLimited ? 429 : 502, 'playlist fetch failed', { 'retry-after': String(retryAfter) });
     }
   }
 
@@ -101,7 +112,11 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ kind: strin
         return new Response(null, { status: 499, statusText: 'Client Closed Request' });
       }
       log.warn({ err: (err as Error).message, upstream: shortUpstream(target.url) }, 'proxy key error');
-      return jsonError(502, 'key fetch failed');
+      const rateLimited = err instanceof UpstreamError && err.status === 429;
+      const retryAfter = rateLimited
+        ? Math.max(1, Math.ceil(cooldownRemainingMs(new URL(target.url).host) / 1000))
+        : 2;
+      return jsonError(rateLimited ? 429 : 502, 'key fetch failed', { 'retry-after': String(retryAfter) });
     }
   }
 
@@ -120,7 +135,13 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ kind: strin
   } catch (err) {
     logSegmentError(target.url, err);
     if (err instanceof UpstreamError) {
-      return jsonError(502, `segment upstream returned ${err.status ?? 'error'}`, { 'retry-after': '2' });
+      const rateLimited = err.status === 429;
+      const retryAfter = rateLimited
+        ? Math.max(1, Math.ceil(cooldownRemainingMs(new URL(target.url).host) / 1000))
+        : 2;
+      return jsonError(rateLimited ? 429 : 502, `segment upstream returned ${err.status ?? 'error'}`, {
+        'retry-after': String(retryAfter),
+      });
     }
     if (err instanceof SegmentUpstreamError) {
       return jsonError(err.status ?? 502, err.message, { 'retry-after': '2' });

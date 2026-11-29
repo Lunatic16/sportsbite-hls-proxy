@@ -1,6 +1,6 @@
 {
   "name": "iptv-stream-proxy",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "engines": {
     "node": ">=22.19.0"
@@ -11,7 +11,6 @@
     "start": "NODE_ENV=production bun .next/standalone/server.js 2>&1 | tee server.log",
     "lint": "eslint .",
     "import": "tsx scripts/import.ts",
-    "check": "tsx scripts/check.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",

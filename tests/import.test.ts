@@ -49,10 +49,12 @@ describe('channelsFromSportsbiteCatalog', () => {
     ],
   });
 
-  it('imports online+playable channels with known prefixes, skipping dead upstream families', () => {
+  it('imports playable channels with known prefixes, skipping dead upstream families', () => {
     // t247-/cv- upstreams are dead (404/410) — skipped unless ALLOW_DEAD_SOURCES=true.
+    // Channel status is no longer tracked (the live-check feature was removed),
+    // so the catalog's own status field is ignored at import.
     const out = channelsFromSportsbiteCatalog(catalog);
-    expect(out.map((c) => c.id).sort()).toEqual(['247-beinsportsus']);
+    expect(out.map((c) => c.id).sort()).toEqual(['247-beinsportsus', '247-offline-ch']);
   });
 
   it('imports dead families again when ALLOW_DEAD_SOURCES=true', () => {
@@ -60,7 +62,7 @@ describe('channelsFromSportsbiteCatalog', () => {
     resetConfigForTests();
     try {
       const out = channelsFromSportsbiteCatalog(catalog);
-      expect(out.map((c) => c.id).sort()).toEqual(['247-beinsportsus', 'cv-ae-usa', 't247-abc']);
+      expect(out.map((c) => c.id).sort()).toEqual(['247-beinsportsus', '247-offline-ch', 'cv-ae-usa', 't247-abc']);
     } finally {
       delete process.env['ALLOW_DEAD_SOURCES'];
       resetConfigForTests();

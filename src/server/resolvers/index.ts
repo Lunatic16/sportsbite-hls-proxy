@@ -27,6 +27,8 @@ interface CacheEntry {
 interface GlobalState {
   __iptvResolverRegistry?: Map<string, Resolver>;
   __iptvResolutionCache?: Map<string, CacheEntry>;
+  /** In-flight resolutions per channel — single-flight for re-resolve storms. */
+  __iptvResolutionInflight?: Map<string, Promise<ResolvedStream>>;
 }
 
 const g = globalThis as unknown as GlobalState;
@@ -48,6 +50,11 @@ function cache(): Map<string, CacheEntry> {
   return g.__iptvResolutionCache;
 }
 
+function resolutionInflight(): Map<string, Promise<ResolvedStream>> {
+  if (!g.__iptvResolutionInflight) g.__iptvResolutionInflight = new Map();
+  return g.__iptvResolutionInflight;
+}
+
 /** Register your own resolver implementation at startup. */
 export function registerResolver(name: string, resolver: Resolver): void {
   registry().set(name, resolver);
@@ -59,6 +66,7 @@ export function invalidateResolution(channelId: string): void {
 
 export function clearResolutionCache(): void {
   cache().clear();
+  resolutionInflight().clear();
 }
 
 export function resolutionCacheStats(): { entries: number } {
@@ -74,6 +82,23 @@ export async function resolveChannel(channel: Channel): Promise<ResolvedStream> 
     return cached.resolved;
   }
 
+  // Single-flight: when a URL goes stale, resolveAndFetch() invalidates and
+  // re-resolves — without coalescing, N concurrent viewers would each drive
+  // the resolver chain (matchora = embed page + API call + renewal) against
+  // the upstream at the same moment.
+  const existing = resolutionInflight().get(key);
+  if (existing) return existing;
+
+  const p = doResolveChannel(channel, key, cfg).finally(() => resolutionInflight().delete(key));
+  resolutionInflight().set(key, p);
+  return p;
+}
+
+async function doResolveChannel(
+  channel: Channel,
+  key: string,
+  cfg: ReturnType<typeof loadConfig>,
+): Promise<ResolvedStream> {
   const resolverKind =
     channel.resolver === 'custom'
       ? String(channel.options?.['custom'] ?? '')

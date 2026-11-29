@@ -22,8 +22,6 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ id: string 
     logo: c.logo,
     tvgId: c.tvgId,
     resolver: c.resolver,
-    status: c.status ?? 'unknown',
-    lastChecked: c.lastChecked,
     stream: `${publicBase(req)}/stream/${encodeURIComponent(c.id)}.m3u8`,
     live: `${publicBase(req)}/live/${encodeURIComponent(c.id)}`,
   });

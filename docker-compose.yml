@@ -39,7 +39,23 @@ services:
       - CHANNELS_IMPORT_MODE=${CHANNELS_IMPORT_MODE:-once}
       - CHANNELS_IMPORT_REPLACE=${CHANNELS_IMPORT_REPLACE:-auto}
       - LOG_LEVEL=${LOG_LEVEL:-info}
-      - CHECK_CONCURRENCY=${CHECK_CONCURRENCY:-4}
+      # ── Rate-limit protection (v2.1.0) ────────────────────────────────────
+      # The defaults below are already tuned; override only if needed.
+      # Live playlist cache TTL (ms). 3s dedupes N viewers' re-polls into one
+      # upstream fetch per window without outliving segment tokens.
+      - CACHE_TTL_PLAYLIST_MS=${CACHE_TTL_PLAYLIST_MS:-3000}
+      # Failed fetches are cached this long so outages produce ONE upstream
+      # hit per window, not one per viewer poll.
+      - CACHE_TTL_NEGATIVE_MS=${CACHE_TTL_NEGATIVE_MS:-3000}
+      # When upstream 429s / 5xxs, the last good playlist is served for up to
+      # this long so players ride out the hiccup.
+      - STALE_PLAYLIST_GRACE_MS=${STALE_PLAYLIST_GRACE_MS:-30000}
+      # Per-host backoff after HTTP 429 when no Retry-After is sent.
+      - RATE_LIMIT_COOLDOWN_MS=${RATE_LIMIT_COOLDOWN_MS:-5000}
+      # Segment cache (ms). 15s covers the multi-viewer overlap window —
+      # N viewers watching one channel share one upstream segment fetch.
+      - SEG_CACHE_TTL_MS=${SEG_CACHE_TTL_MS:-15000}
+      - SEG_CACHE_MAX_MB=${SEG_CACHE_MAX_MB:-256}
       - TZ=${TZ:-UTC}
       # The entrypoint fixes ./data ownership on startup (no manual chown
       # needed) and then runs the server as this uid/gid. 1000 = the image's

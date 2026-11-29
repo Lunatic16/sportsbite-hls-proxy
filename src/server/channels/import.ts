@@ -27,7 +27,6 @@ interface SportsbiteCatalogChannel {
   name?: string;
   category?: string;
   country?: string;
-  status?: string;
   logo_url?: string;
   image?: string;
   source?: string;
@@ -71,7 +70,6 @@ export function channelsFromSportsbiteCatalog(raw: string): Channel[] {
   for (const entry of list) {
     if (!entry.id || !entry.name) continue;
     if (isDeadSourceId(entry.id)) continue;
-    if (entry.status && entry.status !== 'online') continue;
     if (entry.browser_playable === false) continue;
     const id = slugify(entry.id);
     try {
@@ -88,7 +86,6 @@ export function channelsFromSportsbiteCatalog(raw: string): Channel[] {
       tvgId: entry.id,
       resolver: 'custom',
       options: { custom: resolverForSportsbiteId(entry.id), sourceId: entry.id },
-      status: entry.status === 'online' ? 'unknown' : 'offline',
     });
   }
   return out;

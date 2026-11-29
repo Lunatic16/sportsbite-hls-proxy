@@ -24,8 +24,6 @@ export async function GET(req: NextRequest) {
       logo: c.logo,
       tvgId: c.tvgId,
       resolver: c.resolver,
-      status: c.status ?? 'unknown',
-      lastChecked: c.lastChecked,
     }));
     let out = channels;
     const group = q.get('group');

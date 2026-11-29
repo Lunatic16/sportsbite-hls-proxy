@@ -16,6 +16,7 @@ import { fetchAndRewritePlaylist, cacheControlFor, type PlaylistFetchResult } fr
 import { getLogger, shortUpstream } from './logger';
 import { publicBase } from './http';
 import { jsonError, corsHeaders } from './proxyVerify';
+import { cooldownRemainingMs } from './rateLimit';
 
 export function normalizeChannelId(rawId: string): string {
   return rawId.replace(/\.m3u8$/i, '');
@@ -51,7 +52,13 @@ export async function serveChannelPlaylist(req: NextRequest, rawChannelId: strin
         { channelId: channel.id, upstream: shortUpstream(resolved.url), status: r.upstreamStatus },
         'channel playlist unavailable',
       );
-      return jsonError(r.status, r.error ?? 'channel unavailable', { 'retry-after': '3' });
+      const rateLimited = r.upstreamStatus === 429;
+      const retryAfter = rateLimited
+        ? Math.max(1, Math.ceil(cooldownRemainingMs(new URL(resolved.url).host) / 1000))
+        : 3;
+      return jsonError(rateLimited ? 429 : r.status, r.error ?? 'channel unavailable', {
+        'retry-after': String(retryAfter),
+      });
     }
     return new Response(r.text, {
       status: 200,

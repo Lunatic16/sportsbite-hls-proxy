@@ -1,7 +1,5 @@
 /** Shared client/server types for the web viewer. */
 
-export type ChannelStatus = 'online' | 'offline' | 'unknown' | 'checking';
-
 export interface ApiChannel {
   id: string;
   name: string;
@@ -9,8 +7,6 @@ export interface ApiChannel {
   logo?: string;
   tvgId?: string;
   resolver: string;
-  status: ChannelStatus;
-  lastChecked?: string;
 }
 
 export interface DirectInfo {
@@ -31,21 +27,11 @@ export interface SharePayload {
   mpv: Record<string, string>;
 }
 
-export interface CheckResult {
-  id: string;
-  name: string;
-  ok: boolean;
-  detail: string;
-  ms: number;
-  status: Exclude<ChannelStatus, 'unknown' | 'checking'>;
-}
-
 export interface StatusInfo {
   version: string;
   node: string;
   uptimeSec: number;
   channels: number;
-  online: number;
   memory: { rssMb: number; heapMb: number };
   cache: {
     playlists: { entries: number; max: number };
