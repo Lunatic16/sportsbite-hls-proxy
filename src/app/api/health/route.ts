@@ -4,7 +4,7 @@ import { store } from '@/server/channels/store';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const PKG_VERSION = '2.0.0';
+const PKG_VERSION = '2.1.0';
 
 export async function GET() {
   let channelCount = 0;
