@@ -54,7 +54,17 @@ Plays channels in the browser with **hls.js** and serves **signed proxy URLs** t
 
 ## 📑 Contents
 
-[✨ Highlights](#-highlights) · [🚀 Quick start](#-quick-start) · [🖥️ Web UI](#-web-ui) · [📺 IPTV players](#-using-it-in-iptv-players) · [📥 Adding channels](#-adding-channels) · [⚙️ Configuration](#-configuration) · [🔗 Share panel](#-share-and-export-panel) · [🔌 API](#-api) · [🔒 Security](#-security-notes) · [🩺 Troubleshooting](#-troubleshooting) · [🛠️ Development](#-development) · [📄 License](#-license) · [🙏 Credits](#-credits)
+[✨ Highlights](#-highlights) · [📸 Screenshots](#-screenshots) · [🚀 Quick start](#-quick-start) · [🖥️ Web UI](#-web-ui) · [📺 IPTV players](#-using-it-in-iptv-players) · [📥 Adding channels](#-adding-channels) · [⚙️ Configuration](#-configuration) · [🔗 Share panel](#-share-and-export-panel) · [🔌 API](#-api) · [🔒 Security](#-security-notes) · [🩺 Troubleshooting](#-troubleshooting) · [🛠️ Development](#-development) · [📄 License](#-license) · [🙏 Credits](#-credits)
+
+## 📸 Screenshots
+
+| The viewer — searchable channel sidebar + HLS player | Playing a live channel |
+|---|---|
+| ![The viewer — searchable channel sidebar and HLS player](docs/screenshots/viewer.png) | ![Playing a live channel with the custom player controls](docs/screenshots/playing.png) |
+
+**Share & export** — every link a player or a friend needs, one dialog:
+
+![Share & export dialog — Live URL, M3U8 stream URL, direct URL, VLC command and QR code](docs/screenshots/share-dialog.png)
 
 ## 🚀 Quick start
 
@@ -349,6 +359,7 @@ Layout:
 - `src/server` — the proxy core: `config` (zod env), `auth`, `sign`, `proxyVerify`, `ssrf`, `fetchUpstream`, `parser` + `playlistService`, `segmentService`, `streamService`, `unwrap`, `resolvers/`, `channels/` (store + import + startup bootstrap), `headerRegistry`, `shareStore`, `rateLimit`, `m3u`, `mime`, `cache`, `http`, `logger`, `shellEscape`, `resolveUri`
 - `scripts/import.ts` — CLI wrapper around the same core
 - `tests/` — vitest suites (node environment, `@` aliased to `src`)
+- `.github/workflows/ci.yml` — CI: typecheck + lint + unit tests + standalone build + a server smoke test (Node 22 & 24 matrix), then a Docker image build; the badge in the header tracks it
 - `docker-compose.yml` (production) · `compose.dev.yml` (explicit containerized dev) · `Dockerfile` · `Caddyfile` / `deploy/Caddyfile`
 
 Design decisions worth knowing:
