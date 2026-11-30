@@ -416,8 +416,8 @@ export function Player() {
               {overlay.kind === 'idle' && (
                 <>
                   { }
-                  <img src="/favicon.svg" alt="" className="mx-auto h-20 w-20 rounded-2xl" />
-                  <p className="text-xl font-bold">Pick a channel</p>
+                  <img src="/favicon.svg" alt="" className="mx-auto h-14 w-14 rounded-2xl sm:h-20 sm:w-20" />
+                  <p className="text-lg font-bold sm:text-xl">Pick a channel</p>
                   <p className="text-sm text-muted-foreground">
                     {overlay.detail ?? 'Choose one from the list, or press ↑ / ↓.'}
                   </p>
