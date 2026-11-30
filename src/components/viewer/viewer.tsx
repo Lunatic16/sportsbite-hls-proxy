@@ -160,15 +160,15 @@ export function Viewer() {
         </header>
 
         {/* ── body ── */}
-        <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
-          <main className="order-1 flex min-h-0 min-w-0 flex-1 flex-col justify-start gap-3 p-3 lg:order-2 lg:justify-center lg:p-4">
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto lg:flex-row lg:overflow-visible">
+          <main className="order-1 flex min-h-0 min-w-0 flex-none flex-col justify-start gap-3 p-3 lg:order-2 lg:flex-1 lg:justify-center lg:p-4">
             <div className="mx-auto w-full max-w-[min(100%,calc((100dvh-var(--header-h,56px)-120px)*16/9))]">
               <Player />
             </div>
           </main>
           <aside
             className={cn(
-              'order-2 flex min-h-0 flex-col gap-2.5 border-t p-3 lg:order-1 lg:w-[360px] lg:shrink-0 lg:border-r lg:border-t-0 lg:p-4',
+              'order-2 flex min-h-[45dvh] flex-1 flex-col gap-2.5 border-t p-3 lg:order-1 lg:w-[360px] lg:min-h-0 lg:flex-none lg:shrink-0 lg:border-r lg:border-t-0 lg:p-4',
               listHidden && 'hidden',
             )}
           >
