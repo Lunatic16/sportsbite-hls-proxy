@@ -6,10 +6,10 @@
 #  `docker compose up` — a classic "why is production running tsx watch?" trap)
 
 services:
-  iptv-proxy:
+  sportsbite-proxy:
     build: .
-    image: iptv-stream-proxy:latest
-    container_name: iptv-stream-proxy
+    image: sportsbite-stream-proxy:latest
+    container_name: sportsbite-stream-proxy
     restart: unless-stopped
     ports:
       # Host port only. The container always listens on 3000 internally,
@@ -102,7 +102,7 @@ services:
     container_name: iptv-caddy
     restart: unless-stopped
     depends_on:
-      - iptv-proxy
+      - sportsbite-proxy
     ports:
       - "80:80"
       - "443:443"
