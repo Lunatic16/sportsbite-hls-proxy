@@ -106,15 +106,17 @@ export function channelsFromM3u(
     seen.add(id);
 
     const url = entry.url;
-    const isSportsbite = /^https?:\/\/[^/]*sportsbite\.org\/(247|t247|cv)\//i.test(url)
-      || /^https?:\/\/[^/]*sportsbite\.org\/xm-embed\/embed\//i.test(url);
+    const isSportsbite = /^https?:\/\/[^/]*sportsbite\.org\/(247|t247|cv|tsc|mtc)\//i.test(url)
+      || /^https?:\/\/[^/]*sportsbite\.org\/(xm|mtc|tsc)-embed\/embed\//i.test(url);
     if (isSportsbite) {
-      const m247 = url.match(/\/(247|t247|cv)\/([^/?#]+)/i);
-      const mxm = url.match(/\/xm-embed\/embed\/([^/?#]+)/i);
-      // xm-embed pages carry the numeric matchora id; 247-embed pages are only
-      // wrappers around the same /247/<slug> URL the sportsbite resolver builds.
+      const m247 = url.match(/\/(247|t247|cv|tsc|mtc)\/([^/?#]+)/i);
+      const mxm = url.match(/\/(xm|mtc|tsc)-embed\/embed\/([^/?#]+)/i);
+      // Embed pages (xm/mtc/tsc) carry the catalog id in the last path
+      // segment — rebuild `<family>-<id>` (xm- stays matchora, mtc-/tsc- map
+      // to the direct /mtc//tsc/ manifests); 247-style direct URLs keep the
+      // same /<family>/<id> shape the sportsbite resolver derives.
       const catId = mxm
-        ? `xm-${mxm[1]}`
+        ? `${mxm[1].toLowerCase()}-${mxm[2]}`
         : m247
           ? `${m247[1].toLowerCase()}-${m247[2]}`
           : '';

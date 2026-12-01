@@ -1,8 +1,10 @@
 /**
  * Sportsbite resolver (the documented "custom" example).
  *
- * Derivation rules (verified 2026-11-18 against sportsbite.org):
+ * Derivation rules (verified 2026-12-01 against sportsbite.org):
  *
+ *   id prefix `tsc-`  → https://sportsbite.org/tsc/<slug>   (direct M3U8)
+ *   id prefix `mtc-`  → https://sportsbite.org/mtc/<digits> (direct M3U8)
  *   id prefix `247-`  → https://sportsbite.org/247/<slug>   (direct M3U8)
  *   id prefix `t247-` → https://sportsbite.org/t247/<slug>  (timst — DEAD upstream,
  *                                                      now 404 "not found";
@@ -10,18 +12,28 @@
  *   id prefix `cv-`   → https://sportsbite.org/cv/<slug>    (cinevid — DEAD upstream,
  *                                                      now 410 "source removed";
  *                                                      skipped at import)
- *   id prefix `xm-`   → matchora resolver (see ./matchora) — the `xm-*`
- *                                                      family is played through
- *                                                      matchora.to embed pages
+ *   id prefix `xm-`   → matchora resolver (see ./matchora) — legacy; the live
+ *                                                      catalog no longer lists
+ *                                                      xm-* channels but old
+ *                                                      channels.json entries
+ *                                                      keep working
  *
- * The `247-` stream URL is stable and needs no tokens client-side; short-lived
+ * 2026-12-01: the catalog swapped its id scheme — the old 247/t247/cv/xm
+ * families were replaced by `tsc-<slug>` (153 channels) and `mtc-<digits>`
+ * (20 channels), both exposed as DIRECT M3U8 manifests at /tsc/<slug> and
+ * /mtc/<digits> (the catalog JSON's manifest_url points at the embed pages,
+ * but the direct manifest path follows the same /<family>/<id> pattern as
+ * the old /247/<slug> endpoints). tsc/mtc keep the header rules of the old
+ * 247- family: a browser-like User-Agent is required (nginx 403s an empty
+ * one) and no Referer is needed.
+ *
+ * The stream URL is stable and needs no tokens client-side; short-lived
  * tokens live inside segment URLs and are refreshed by the proxy re-fetching
- * the playlist on every request (live players re-poll anyway). The upstream
- * requires a browser-like User-Agent (nginx 403s an empty one).
+ * the playlist on every request (live players re-poll anyway).
  *
- * Header rules:
- *  - A plain Firefox UA is enough for the `247-` family.
- *  - NO Referer for the `247-` family; TikTok's CDN (old timst segments) 403s
+ * Header rules (same for the 247-/tsc-/mtc- families):
+ *  - A plain Firefox UA is enough (the upstream 403s an empty UA).
+ *  - NO Referer; TikTok's CDN (old timst segments) 403s
  *    any request that carries one. The proxy additionally strips Referer
  *    per-host via STRIP_REFERER_HOSTS (default includes "tiktokcdn").
  *  - The `xm-` family is resolved (and streamed) through the matchora chain —
@@ -35,6 +47,12 @@ import { matchoraResolver } from './matchora';
 const BASE = 'https://sportsbite.org';
 
 const PREFIXES: Array<[prefix: string, path: string]> = [
+  ['tsc-', 'tsc'],
+  ['mtc-', 'mtc'],
+  // Legacy families: 247 was the original direct-manifest upstream; t247/cv
+  // upstreams are dead but old channels.json entries still derive a URL (and
+  // fail at play time with a clear upstream error instead of an unknown-prefix
+  // one).
   ['247-', '247'],
   ['t247-', 't247'],
   ['cv-', 'cv'],
@@ -58,7 +76,10 @@ export function deriveSportsbiteStreamUrl(channelId: string): string {
       return `${BASE}/${path}/${encodeURIComponent(slug)}`;
     }
   }
-  throw new ResolverError(`unknown sportsbite id prefix: "${channelId}" (expected 247- / t247- / cv- / xm-)`, false);
+  throw new ResolverError(
+    `unknown sportsbite id prefix: "${channelId}" (expected tsc- / mtc- / 247- / t247- / cv- / xm-)`,
+    false,
+  );
 }
 
 /** Long-ish TTL: the playlist URL is stable; segments rotate server-side. */
@@ -83,7 +104,12 @@ export const sportsbiteResolver: Resolver = {
     if (/^xm-\d+/i.test(channel.id) || /^xm-\d+/i.test(channel.tvgId ?? '')) {
       return matchoraResolver.resolve(channel);
     }
-    const url = deriveSportsbiteStreamUrl(channel.id);
+    // M3U imports record the catalog id (e.g. "mtc-396314") in options.sourceId
+    // when the entry had no usable tvg-id — prefer it over the slugified name.
+    const srcId = channel.options?.['sourceId'];
+    const deriveId =
+      typeof srcId === 'string' && /^(tsc|mtc|247|t247|cv)-/i.test(srcId) ? srcId : channel.id;
+    const url = deriveSportsbiteStreamUrl(deriveId);
     const resolved: ResolvedStream = {
       url,
       headers: { 'user-agent': defaultUa(channel) },

@@ -18,6 +18,8 @@ describe('slugify', () => {
 
 describe('sportsbite derivation', () => {
   it('maps every documented prefix', () => {
+    expect(deriveSportsbiteStreamUrl('tsc-acc-network')).toBe('https://sportsbite.org/tsc/acc-network');
+    expect(deriveSportsbiteStreamUrl('mtc-396314')).toBe('https://sportsbite.org/mtc/396314');
     expect(deriveSportsbiteStreamUrl('247-beinsportsus')).toBe('https://sportsbite.org/247/beinsportsus');
     expect(deriveSportsbiteStreamUrl('t247-abc')).toBe('https://sportsbite.org/t247/abc');
     expect(deriveSportsbiteStreamUrl('cv-ae-usa')).toBe('https://sportsbite.org/cv/ae-usa');
@@ -43,6 +45,8 @@ describe('channelsFromSportsbiteCatalog', () => {
       },
       { id: 't247-abc', name: 'ABC', category: 'Entertainment', status: 'online', browser_playable: true },
       { id: 'cv-ae-usa', name: 'AE USA (dead)', category: 'Sports', status: 'online', browser_playable: true },
+      { id: 'tsc-acc-network', name: 'ACC Network', category: 'Sports', status: 'online', browser_playable: true },
+      { id: 'mtc-396314', name: 'Disney Channel', category: 'Kids', status: 'online', browser_playable: true },
       { id: '247-offline-ch', name: 'Offline', status: 'offline', browser_playable: true },
       { id: '247-notplayable', name: 'Not playable', status: 'online', browser_playable: false },
       { id: 'weird-unknown-prefix', name: 'Unknown', status: 'online', browser_playable: true },
@@ -54,7 +58,14 @@ describe('channelsFromSportsbiteCatalog', () => {
     // Channel status is no longer tracked (the live-check feature was removed),
     // so the catalog's own status field is ignored at import.
     const out = channelsFromSportsbiteCatalog(catalog);
-    expect(out.map((c) => c.id).sort()).toEqual(['247-beinsportsus', '247-offline-ch']);
+    expect(out.map((c) => c.id).sort()).toEqual(
+      ['247-beinsportsus', '247-offline-ch', 'mtc-396314', 'tsc-acc-network'],
+    );
+    // The current catalog families (tsc-/mtc-) resolve through the direct
+    // /tsc/<slug> and /mtc/<digits> manifests via the sportsbite resolver.
+    const mtc = out.find((c) => c.id === 'mtc-396314')!;
+    expect(mtc.options?.['custom']).toBe('sportsbite');
+    expect(mtc.options?.['sourceId']).toBe('mtc-396314');
   });
 
   it('imports dead families again when ALLOW_DEAD_SOURCES=true', () => {
@@ -62,7 +73,9 @@ describe('channelsFromSportsbiteCatalog', () => {
     resetConfigForTests();
     try {
       const out = channelsFromSportsbiteCatalog(catalog);
-      expect(out.map((c) => c.id).sort()).toEqual(['247-beinsportsus', '247-offline-ch', 'cv-ae-usa', 't247-abc']);
+      expect(out.map((c) => c.id).sort()).toEqual(
+        ['247-beinsportsus', '247-offline-ch', 'cv-ae-usa', 'mtc-396314', 't247-abc', 'tsc-acc-network'],
+      );
     } finally {
       delete process.env['ALLOW_DEAD_SOURCES'];
       resetConfigForTests();
@@ -86,6 +99,8 @@ describe('channelsFromM3u', () => {
     '#EXTM3U',
     '#EXTINF:-1 tvg-id="247-beinsportsus" tvg-name="beIN SPORTS USA" group-title="Sports" tvg-logo="http://l/b.png",beIN SPORTS USA',
     'https://sportsbite.org/247/beinsportsus',
+    '#EXTINF:-1 group-title="Kids",Disney Channel',
+    'https://sportsbite.org/mtc-embed/embed/396314',
     '#EXTINF:-1 tvg-id="tok-1" tvg-name="Token Channel" group-title="News",Token Channel',
     'https://cdn.example/live/tok.m3u8?token=abc&expires=123',
     '#EXTINF:-1 tvg-id="plain-1" tvg-name="Plain",Plain Channel',
@@ -98,6 +113,10 @@ describe('channelsFromM3u', () => {
     expect(bein.resolver).toBe('custom');
     expect(bein.options?.['custom']).toBe('sportsbite');
     expect(bein.group).toBe('Sports');
+    // mtc-embed URLs rebuild the mtc-<digits> catalog id even without tvg-id.
+    const mtc = out.find((c) => c.name === 'Disney Channel')!;
+    expect(mtc.options?.['custom']).toBe('sportsbite');
+    expect(mtc.options?.['sourceId']).toBe('mtc-396314');
   });
 
   it('creates static channels and flags tokenized URLs with a TTL', () => {
