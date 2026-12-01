@@ -81,6 +81,44 @@ function makeTiktikpxPng(ts: Buffer): Buffer {
   ]);
 }
 
+/** Build the 2026-12-01 KWP1 pixel PNG: RGB, `KWP1` + u32 BE length + raw TS + 0xff padding. */
+function makeKwp1Png(ts: Buffer): Buffer {
+  const payload = Buffer.concat([
+    Buffer.from('KWP1', 'ascii'),
+    (() => {
+      const l = Buffer.alloc(4);
+      l.writeUInt32BE(ts.length, 0);
+      return l;
+    })(),
+    ts,
+  ]);
+  const width = 64;
+  const bpp = 3; // RGB — matches the real-world sample
+  const stride = width * bpp;
+  const height = Math.ceil(payload.length / stride);
+  const padded = Buffer.alloc(stride * height, 0xff); // 0xff padding fills the image
+  payload.copy(padded);
+
+  const raw = Buffer.alloc((stride + 1) * height);
+  for (let y = 0; y < height; y++) {
+    raw[y * (stride + 1)] = 0; // filter: None
+    padded.copy(raw, y * (stride + 1) + 1, y * stride, (y + 1) * stride);
+  }
+
+  const ihdr = Buffer.alloc(13);
+  ihdr.writeUInt32BE(width, 0);
+  ihdr.writeUInt32BE(height, 4);
+  ihdr[8] = 8; // bit depth
+  ihdr[9] = 2; // color type RGB
+  const sig = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  return Buffer.concat([
+    sig,
+    pngChunk('IHDR', ihdr),
+    pngChunk('IDAT', deflateSync(raw)),
+    pngChunk('IEND', Buffer.alloc(0)),
+  ]);
+}
+
 describe('detectSegmentKind', () => {
   it('classifies raw TS', () => {
     const ts = makeTsPackets(2);
@@ -118,6 +156,32 @@ describe('stripFakeImageHeader', () => {
 
   it('throws on garbage without TS sync', () => {
     expect(() => stripFakeImageHeader(Buffer.alloc(1000, 0x41))).toThrow();
+  });
+});
+
+describe('decodePixelPng (KWP1, 2026-12-01 disguise)', () => {
+  it('decodes a KWP1 pixel PNG (raw TS + 0xff padding) back to the TS payload', () => {
+    const ts = makeTsPackets(20);
+    const png = makeKwp1Png(ts);
+    expect(detectSegmentKind(png.subarray(0, 64))).toBe('image-wrapped');
+    const decoded = decodePixelPng(png);
+    expect(decoded.equals(ts)).toBe(true);
+  });
+
+  it('routes a KWP1 segment through decodeSegment (iTXt and TIKTIKPX both fail first)', () => {
+    const ts = makeTsPackets(20);
+    const decoded = decodeSegment(makeKwp1Png(ts));
+    expect(decoded.equals(ts)).toBe(true);
+  });
+
+  it('rejects a KWP1 PNG whose payload is not TS', () => {
+    const png = makeKwp1Png(Buffer.alloc(188 * 4, 0x41)); // no 0x47 sync
+    expect(() => decodePixelPng(png)).toThrow(/KWP1 payload/);
+  });
+
+  it('rejects a truncated pixel PNG', () => {
+    const png = makeKwp1Png(makeTsPackets(4));
+    expect(() => decodePixelPng(png.subarray(0, 8))).toThrow();
   });
 });
 

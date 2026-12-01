@@ -6,8 +6,10 @@
  * wrapper is detected PER RESPONSE, never per channel:
  *   1. raw TS            — first byte 0x47 → passthrough (streamed)
  *   2. fake image header — PNG/JPEG/RIFF magic + raw TS (scan for sync)
- *   3. pixel PNG         — real PNG whose pixel data holds
- *                          b'TIKTIKPX' + u32 BE length + gzip(TS)
+ *   3. pixel PNG         — real PNG whose pixel data holds either
+ *                          b'TIKTIKPX' + u32 BE length + gzip(TS)  (legacy) or
+ *                          b'KWP1' + u32 BE length + raw TS + 0xff padding
+ *                          (observed 2026-12-01 on the tsc-/mtc- families)
  *   4. iTXt payload PNG  — real PNG whose `iTXt` chunks (`payload-NNNN`) hold
  *                          per-chunk zlib streams; concatenated output is
  *                          base64 ASCII whose decoding is MPEG-TS
@@ -85,9 +87,13 @@ function parsePng(seg: Buffer): PngInfo {
 }
 
 /**
- * New disguise: a real PNG whose raw (unfiltered) pixel data starts with
- * ASCII `TIKTIKPX` + u32 BE length + gzip(TS). Implements PNG scanline
- * unfiltering (filters 0–4) for bit depth 8, color type 2 (RGB) / 6 (RGBA).
+ * Pixel-PNG disguise: a real PNG whose raw (unfiltered) pixel data hides the
+ * TS. Two payload formats are known:
+ *  - legacy: ASCII `TIKTIKPX` + u32 BE length + gzip(TS)
+ *  - 2026-12-01 (tsc-/mtc- sources): ASCII `KWP1` + u32 BE length + raw TS,
+ *    0xff-padded to fill the image
+ * Implements PNG scanline unfiltering (filters 0–4) for bit depth 8,
+ * color type 2 (RGB) / 6 (RGBA).
  */
 export function decodePixelPng(seg: Buffer): Buffer {
   const { width, height, colorType, idat } = parsePng(seg);
@@ -131,11 +137,23 @@ export function decodePixelPng(seg: Buffer): Buffer {
       out[dst + i] = x;
     }
   }
-  if (out.subarray(0, 8).toString('ascii') !== 'TIKTIKPX') {
-    throw new Error('not a TIKTIKPX pixel PNG');
+  const magic = out.subarray(0, 8).toString('ascii');
+  if (magic === 'TIKTIKPX') {
+    const len = out.readUInt32BE(8);
+    return gunzipSync(out.subarray(12, 12 + len));
   }
-  const len = out.readUInt32BE(8);
-  return gunzipSync(out.subarray(12, 12 + len));
+  if (magic.slice(0, 4) === 'KWP1') {
+    const len = out.readUInt32BE(4);
+    if (len < 376 || 8 + len > out.length) {
+      throw new Error(`KWP1 length ${len} out of range (pixels ${out.length})`);
+    }
+    const ts = out.subarray(8, 8 + len);
+    if (ts[0] !== 0x47 || ts[188] !== 0x47 || ts[376] !== 0x47) {
+      throw new Error('KWP1 payload did not decode to MPEG-TS');
+    }
+    return ts;
+  }
+  throw new Error(`not a TIKTIKPX/KWP1 pixel PNG (magic "${magic}")`);
 }
 
 /**
