@@ -49,6 +49,12 @@ export function Player() {
 
   const current = channels.find((c) => c.id === currentId) ?? null;
 
+  // Embed-mode channels (tim-/dl- families) play through their upstream player
+  // page framed in-place: the upstream manifest hosts bind responses to a
+  // shoewiki/thedaddy Referer that the app cannot set on its own requests.
+  const embedSrc =
+    current?.playback === 'embed' && current.embedUrl ? current.embedUrl : null;
+
   // ── stream URL + token ────────────────────────────────────────────────────
   const streamUrl = useCallback(
     (id: string): string => {
@@ -99,9 +105,17 @@ export function Player() {
       setCurrent(channel.id);
       stopPlayback();
       setNpStatus('');
-      setOverlay({ kind: 'loading', title: channel.name });
       setUiOn(true);
       document.title = `${channel.name} · StreamProxy IPTV`;
+
+      const target = useViewer.getState().channels.find((c) => c.id === channel.id);
+      if (target?.playback === 'embed' && target.embedUrl) {
+        // Framed upstream player — no hls.js involvement.
+        setOverlay({ kind: 'idle' });
+        return;
+      }
+
+      setOverlay({ kind: 'loading', title: channel.name });
 
       const supported = await import('hls.js').then(
         (m) => m.default.isSupported() || videoRef.current?.canPlayType('application/vnd.apple.mpegurl'),
@@ -388,17 +402,32 @@ export function Player() {
         onPointerMove={showUi}
         onDoubleClick={toggleFullscreen}
       >
-        <video ref={videoRef} playsInline className="h-full w-full" onClick={() => { if (currentId) togglePlay(); showUi(); }} />
+        <video ref={videoRef} playsInline className="h-full w-full" onClick={() => { if (currentId) togglePlay(); showUi(); }} hidden={Boolean(embedSrc)} />
+
+        {/* framed upstream player for embed-mode channels. Deliberately NOT
+            sandboxed: the upstream players detect the iframe sandbox attribute
+            and refuse to start playback ("Remove sandbox attributes..."). */}
+        {embedSrc && (
+          <iframe
+            key={embedSrc}
+            src={embedSrc}
+            title={current?.name ?? 'Embedded player'}
+            className="absolute inset-0 h-full w-full border-0 bg-black"
+            allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+            allowFullScreen
+            referrerPolicy="origin"
+          />
+        )}
 
         {/* buffering spinner */}
-        {buffering && overlay.kind !== 'loading' && (
+        {buffering && !embedSrc && overlay.kind !== 'loading' && (
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" role="status" aria-label="Buffering">
             <div className="h-10 w-10 animate-spin rounded-full border-4 border-white/15 border-t-primary" />
           </div>
         )}
 
-        {/* overlay: idle / loading / error */}
-        {(overlay.kind !== 'idle' || !currentId) && (
+        {/* overlay: idle / loading / error — only for proxied playback */}
+        {!embedSrc && (overlay.kind !== 'idle' || !currentId) && (
           <div
             className={cn(
               'absolute inset-0 z-10 grid place-items-center p-4 text-center',
@@ -445,7 +474,7 @@ export function Player() {
         <div
           className={cn(
             'absolute inset-x-0 bottom-0 z-20 flex flex-wrap items-center gap-2 bg-gradient-to-t from-black/90 to-transparent px-3 pb-2 pt-10 transition-opacity duration-200',
-            uiOn ? 'opacity-100' : 'pointer-events-none opacity-0',
+            uiOn && !embedSrc ? 'opacity-100' : 'pointer-events-none opacity-0',
           )}
         >
           <ControlButton title="Play / Pause (space)" onClick={togglePlay} disabled={!currentId}>

@@ -1,0 +1,4903 @@
+[
+  {
+    "id": "mc-49226",
+    "name": "beIN Sport 1 EN UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-1-english-mea.png",
+    "tvgId": "mc-49226",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-49226",
+      "embedUrl": "https://matchora.st/embed/channel/49226"
+    }
+  },
+  {
+    "id": "mc-49225",
+    "name": "beIN Sport 2 EN UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-2-english-mea.png",
+    "tvgId": "mc-49225",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-49225",
+      "embedUrl": "https://matchora.st/embed/channel/49225"
+    }
+  },
+  {
+    "id": "mc-238265",
+    "name": "beIN Sports 1 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-1-mea.png",
+    "tvgId": "mc-238265",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238265",
+      "embedUrl": "https://matchora.st/embed/channel/238265"
+    }
+  },
+  {
+    "id": "mc-177356",
+    "name": "beIN Sports 1 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-1-mea.png",
+    "tvgId": "mc-177356",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-177356",
+      "embedUrl": "https://matchora.st/embed/channel/177356"
+    }
+  },
+  {
+    "id": "mc-238261",
+    "name": "beIN Sports 1 Premium UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-1-mea.png",
+    "tvgId": "mc-238261",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238261",
+      "embedUrl": "https://matchora.st/embed/channel/238261"
+    }
+  },
+  {
+    "id": "mc-238264",
+    "name": "beIN Sports 2 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-2-us.png",
+    "tvgId": "mc-238264",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238264",
+      "embedUrl": "https://matchora.st/embed/channel/238264"
+    }
+  },
+  {
+    "id": "mc-177357",
+    "name": "beIN Sports 2 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-2-us.png",
+    "tvgId": "mc-177357",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-177357",
+      "embedUrl": "https://matchora.st/embed/channel/177357"
+    }
+  },
+  {
+    "id": "mc-238262",
+    "name": "beIN Sports 2 Premium UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-2-us.png",
+    "tvgId": "mc-238262",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238262",
+      "embedUrl": "https://matchora.st/embed/channel/238262"
+    }
+  },
+  {
+    "id": "mc-238266",
+    "name": "beIN Sports 3 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-3-us.png",
+    "tvgId": "mc-238266",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238266",
+      "embedUrl": "https://matchora.st/embed/channel/238266"
+    }
+  },
+  {
+    "id": "mc-238263",
+    "name": "beIN Sports 3 Premium UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-3-us.png",
+    "tvgId": "mc-238263",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238263",
+      "embedUrl": "https://matchora.st/embed/channel/238263"
+    }
+  },
+  {
+    "id": "mc-238267",
+    "name": "beIN Sports 4 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-4-us.png",
+    "tvgId": "mc-238267",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238267",
+      "embedUrl": "https://matchora.st/embed/channel/238267"
+    }
+  },
+  {
+    "id": "mc-177358",
+    "name": "beIN Sports 4 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-4-us.png",
+    "tvgId": "mc-177358",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-177358",
+      "embedUrl": "https://matchora.st/embed/channel/177358"
+    }
+  },
+  {
+    "id": "mc-238268",
+    "name": "beIN Sports 5 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-5-us.png",
+    "tvgId": "mc-238268",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238268",
+      "embedUrl": "https://matchora.st/embed/channel/238268"
+    }
+  },
+  {
+    "id": "mc-177359",
+    "name": "beIN Sports 5 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-5-us.png",
+    "tvgId": "mc-177359",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-177359",
+      "embedUrl": "https://matchora.st/embed/channel/177359"
+    }
+  },
+  {
+    "id": "mc-238269",
+    "name": "beIN Sports 6 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-6-us.png",
+    "tvgId": "mc-238269",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238269",
+      "embedUrl": "https://matchora.st/embed/channel/238269"
+    }
+  },
+  {
+    "id": "mc-238270",
+    "name": "beIN Sports 7 UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-7-us.png",
+    "tvgId": "mc-238270",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-238270",
+      "embedUrl": "https://matchora.st/embed/channel/238270"
+    }
+  },
+  {
+    "id": "mc-1221178",
+    "name": "DAZN UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/dazn-us.png",
+    "tvgId": "mc-1221178",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-1221178",
+      "embedUrl": "https://matchora.st/embed/channel/1221178"
+    }
+  },
+  {
+    "id": "mc-317036",
+    "name": "DAZN 1 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/dazn1-uk.png",
+    "tvgId": "mc-317036",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-317036",
+      "embedUrl": "https://matchora.st/embed/channel/317036"
+    }
+  },
+  {
+    "id": "mc-317037",
+    "name": "DAZN 2 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/international/dazn2-int.png",
+    "tvgId": "mc-317037",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-317037",
+      "embedUrl": "https://matchora.st/embed/channel/317037"
+    }
+  },
+  {
+    "id": "mc-317038",
+    "name": "DAZN 3 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/spain/dazn-3-es.png",
+    "tvgId": "mc-317038",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-317038",
+      "embedUrl": "https://matchora.st/embed/channel/317038"
+    }
+  },
+  {
+    "id": "mc-317039",
+    "name": "DAZN 4 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/spain/dazn-4-es.png",
+    "tvgId": "mc-317039",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-317039",
+      "embedUrl": "https://matchora.st/embed/channel/317039"
+    }
+  },
+  {
+    "id": "mc-317040",
+    "name": "DAZN 5 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/belgium/dazn-5-be.png",
+    "tvgId": "mc-317040",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-317040",
+      "embedUrl": "https://matchora.st/embed/channel/317040"
+    }
+  },
+  {
+    "id": "mc-317041",
+    "name": "DAZN 6 CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/belgium/dazn-6-be.png",
+    "tvgId": "mc-317041",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-317041",
+      "embedUrl": "https://matchora.st/embed/channel/317041"
+    }
+  },
+  {
+    "id": "mc-646974",
+    "name": "ESPN AU HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/espn-au.png",
+    "tvgId": "mc-646974",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-646974",
+      "embedUrl": "https://matchora.st/embed/channel/646974"
+    }
+  },
+  {
+    "id": "mc-45578",
+    "name": "ESPNews US HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espnews-us.png",
+    "tvgId": "mc-45578",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-45578",
+      "embedUrl": "https://matchora.st/embed/channel/45578"
+    }
+  },
+  {
+    "id": "mc-646965",
+    "name": "FOX Sports 507 AU HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/fox-sports-507-au.png",
+    "tvgId": "mc-646965",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-646965",
+      "embedUrl": "https://matchora.st/embed/channel/646965"
+    }
+  },
+  {
+    "id": "mc-163610",
+    "name": "LaLiga TV UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/laliga-tv-uk.png",
+    "tvgId": "mc-163610",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-163610",
+      "embedUrl": "https://matchora.st/embed/channel/163610"
+    }
+  },
+  {
+    "id": "mc-997056",
+    "name": "Sky Sports Box Office UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-box-office-uk.png",
+    "tvgId": "mc-997056",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-997056",
+      "embedUrl": "https://matchora.st/embed/channel/997056"
+    }
+  },
+  {
+    "id": "mc-177355",
+    "name": "Sportsnet World CA HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-ca.png",
+    "tvgId": "mc-177355",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-177355",
+      "embedUrl": "https://matchora.st/embed/channel/177355"
+    }
+  },
+  {
+    "id": "mc-554982",
+    "name": "SuperSport Blitz Africa HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-blitz-za.png",
+    "tvgId": "mc-554982",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-554982",
+      "embedUrl": "https://matchora.st/embed/channel/554982"
+    }
+  },
+  {
+    "id": "mc-144417",
+    "name": "SuperSport Football Africa FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-football-za.png",
+    "tvgId": "mc-144417",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-144417",
+      "embedUrl": "https://matchora.st/embed/channel/144417"
+    }
+  },
+  {
+    "id": "mc-144413",
+    "name": "SuperSport Grandstand Africa HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-grandstand-za.png",
+    "tvgId": "mc-144413",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-144413",
+      "embedUrl": "https://matchora.st/embed/channel/144413"
+    }
+  },
+  {
+    "id": "mc-144410",
+    "name": "SuperSport Liga Africa HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-za.png",
+    "tvgId": "mc-144410",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-144410",
+      "embedUrl": "https://matchora.st/embed/channel/144410"
+    }
+  },
+  {
+    "id": "mc-144412",
+    "name": "SuperSport PL Africa HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-za.png",
+    "tvgId": "mc-144412",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-144412",
+      "embedUrl": "https://matchora.st/embed/channel/144412"
+    }
+  },
+  {
+    "id": "mc-144420",
+    "name": "SuperSport Rugby Africa HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-rugby-za.png",
+    "tvgId": "mc-144420",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-144420",
+      "embedUrl": "https://matchora.st/embed/channel/144420"
+    }
+  },
+  {
+    "id": "mc-30564",
+    "name": "TNT Sports ESPN UK FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-1-uk.png",
+    "tvgId": "mc-30564",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-30564",
+      "embedUrl": "https://matchora.st/embed/channel/30564"
+    }
+  },
+  {
+    "id": "mc-904216",
+    "name": "TSN1 CA FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-1-ca.png",
+    "tvgId": "mc-904216",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-904216",
+      "embedUrl": "https://matchora.st/embed/channel/904216"
+    }
+  },
+  {
+    "id": "mc-904215",
+    "name": "TSN2 CA FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-2-ca.png",
+    "tvgId": "mc-904215",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-904215",
+      "embedUrl": "https://matchora.st/embed/channel/904215"
+    }
+  },
+  {
+    "id": "mc-904214",
+    "name": "TSN3 CA FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-3-ca.png",
+    "tvgId": "mc-904214",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-904214",
+      "embedUrl": "https://matchora.st/embed/channel/904214"
+    }
+  },
+  {
+    "id": "mc-904213",
+    "name": "TSN4 CA FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-4-ca.png",
+    "tvgId": "mc-904213",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-904213",
+      "embedUrl": "https://matchora.st/embed/channel/904213"
+    }
+  },
+  {
+    "id": "mc-904212",
+    "name": "TSN5 CA FHD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-5-ca.png",
+    "tvgId": "mc-904212",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-904212",
+      "embedUrl": "https://matchora.st/embed/channel/904212"
+    }
+  },
+  {
+    "id": "mc-825538",
+    "name": "UFC UK HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-us.png",
+    "tvgId": "mc-825538",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-825538",
+      "embedUrl": "https://matchora.st/embed/channel/825538"
+    }
+  },
+  {
+    "id": "mc-45462",
+    "name": "WWE US HD",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/wwe-us.png",
+    "tvgId": "mc-45462",
+    "resolver": "custom",
+    "options": {
+      "custom": "matchora",
+      "sourceId": "mc-45462",
+      "embedUrl": "https://matchora.st/embed/channel/45462"
+    }
+  },
+  {
+    "id": "tim-abc",
+    "name": "ABC",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/abc-us.png",
+    "tvgId": "tim-abc",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-abc",
+      "embedUrl": "https://shoewiki.click/nhmzkzez-3028"
+    }
+  },
+  {
+    "id": "tim-acc-network",
+    "name": "ACC Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/acc-network-us.png",
+    "tvgId": "tim-acc-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-acc-network",
+      "embedUrl": "https://shoewiki.click/aqwidk96-2985"
+    }
+  },
+  {
+    "id": "tim-ae-network",
+    "name": "AE",
+    "group": "Entertainment",
+    "logo": "https://deadline.com/wp-content/uploads/2016/12/ae-network-logo.jpg?w=630&h=383&crop=1",
+    "tvgId": "tim-ae-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-ae-network",
+      "embedUrl": "https://shoewiki.click/mpmo2rq6-2243"
+    }
+  },
+  {
+    "id": "tim-amc",
+    "name": "AMC",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/amc-us.png",
+    "tvgId": "tim-amc",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-amc",
+      "embedUrl": "https://shoewiki.click/q4o68v8x-1092"
+    }
+  },
+  {
+    "id": "tim-american-heroes-channel",
+    "name": "American Heroes Channel",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/american-heroes-channel-us.png",
+    "tvgId": "tim-american-heroes-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-american-heroes-channel",
+      "embedUrl": "https://shoewiki.click/yebuybr2-6867"
+    }
+  },
+  {
+    "id": "tim-animal-planet",
+    "name": "Animal Planet",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/animal-planet-us.png",
+    "tvgId": "tim-animal-planet",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-animal-planet",
+      "embedUrl": "https://shoewiki.click/wmsxcqty-6769"
+    }
+  },
+  {
+    "id": "tim-axs-tv",
+    "name": "AXS TV",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/axs-tv-us.png",
+    "tvgId": "tim-axs-tv",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-axs-tv",
+      "embedUrl": "https://shoewiki.click/5evzdk49-4997"
+    }
+  },
+  {
+    "id": "tim-bbc-america",
+    "name": "BBC America",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bbc-america-us.png",
+    "tvgId": "tim-bbc-america",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bbc-america",
+      "embedUrl": "https://shoewiki.click/ha5xbugi-7768"
+    }
+  },
+  {
+    "id": "tim-bbc-news",
+    "name": "BBC News",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/bbc-news-uk.png",
+    "tvgId": "tim-bbc-news",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bbc-news",
+      "embedUrl": "https://shoewiki.click/2hiftim8-7030"
+    }
+  },
+  {
+    "id": "tim-bbc-one-london",
+    "name": "BBC One London",
+    "group": "Entertainment",
+    "logo": "https://ichef.bbci.co.uk/images/ic/1200x675/p0dkt7rv.jpg",
+    "tvgId": "tim-bbc-one-london",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bbc-one-london",
+      "embedUrl": "https://shoewiki.click/evqaao47-8923"
+    }
+  },
+  {
+    "id": "tim-bbc-two",
+    "name": "BBC Two",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/bbc-two-uk.png",
+    "tvgId": "tim-bbc-two",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bbc-two",
+      "embedUrl": "https://shoewiki.click/i1999ji2-8495"
+    }
+  },
+  {
+    "id": "tim-bein-sports",
+    "name": "beIN Sports",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-us.png",
+    "tvgId": "tim-bein-sports",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports",
+      "embedUrl": "https://shoewiki.click/9shjacii-7101"
+    }
+  },
+  {
+    "id": "tim-bein-sports-francais-1",
+    "name": "beIN Sports Francais 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/beinsports.png",
+    "tvgId": "tim-bein-sports-francais-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-francais-1",
+      "embedUrl": "https://shoewiki.click/gbw09ann-983"
+    }
+  },
+  {
+    "id": "tim-bein-sports-francais-2",
+    "name": "beIN Sports Francais 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/beinsports.png",
+    "tvgId": "tim-bein-sports-francais-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-francais-2",
+      "embedUrl": "https://shoewiki.click/ahl77cgo-3597"
+    }
+  },
+  {
+    "id": "tim-bein-sports-francais-3",
+    "name": "beIN Sports Francais 3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/beinsports.png",
+    "tvgId": "tim-bein-sports-francais-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-francais-3",
+      "embedUrl": "https://shoewiki.click/fcxpeb2i-9275"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-1",
+    "name": "beIN Sports MENA 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-1",
+      "embedUrl": "https://shoewiki.click/gh9m7u89-8471"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-2",
+    "name": "beIN Sports MENA 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-2",
+      "embedUrl": "https://shoewiki.click/klk0j7p2-3347"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-3",
+    "name": "beIN Sports MENA 3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-3",
+      "embedUrl": "https://shoewiki.click/ketbclv0-4795"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-4",
+    "name": "beIN Sports MENA 4",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-4",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-4",
+      "embedUrl": "https://shoewiki.click/pxx4l615-6526"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-5",
+    "name": "beIN Sports MENA 5",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-5",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-5",
+      "embedUrl": "https://shoewiki.click/59b89cub-6825"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-6",
+    "name": "beIN Sports MENA 6",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-6",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-6",
+      "embedUrl": "https://shoewiki.click/5u81h0on-8286"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-7",
+    "name": "beIN Sports MENA 7",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-7",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-7",
+      "embedUrl": "https://shoewiki.click/mmww1kss-3568"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-8",
+    "name": "beIN Sports MENA 8",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-8",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-8",
+      "embedUrl": "https://shoewiki.click/80ynbnuv-5382"
+    }
+  },
+  {
+    "id": "tim-bein-sports-mena-9",
+    "name": "beIN Sports MENA 9",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/images/beIN%20SPORTS%20Portada.jpg",
+    "tvgId": "tim-bein-sports-mena-9",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bein-sports-mena-9",
+      "embedUrl": "https://shoewiki.click/ltcqnszh-6218"
+    }
+  },
+  {
+    "id": "tim-big-ten-network",
+    "name": "Big Ten Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/big-ten-network-us.png",
+    "tvgId": "tim-big-ten-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-big-ten-network",
+      "embedUrl": "https://shoewiki.click/tkdttav3-2582"
+    }
+  },
+  {
+    "id": "tim-boomerang",
+    "name": "Boomerang",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/boomerang-us.png",
+    "tvgId": "tim-boomerang",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-boomerang",
+      "embedUrl": "https://shoewiki.click/riwrf6tw-8417"
+    }
+  },
+  {
+    "id": "tim-bravo",
+    "name": "Bravo",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bravo-us.png",
+    "tvgId": "tim-bravo",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-bravo",
+      "embedUrl": "https://shoewiki.click/uzqsbyl8-4700"
+    }
+  },
+  {
+    "id": "tim-canal-extra-1",
+    "name": "CANAL+ Extra 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/canalextra.png",
+    "tvgId": "tim-canal-extra-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-extra-1",
+      "embedUrl": "https://shoewiki.click/9nllxks8-4883"
+    }
+  },
+  {
+    "id": "tim-canal-extra-2",
+    "name": "CANAL+ Extra 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/canalextra.png",
+    "tvgId": "tim-canal-extra-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-extra-2",
+      "embedUrl": "https://shoewiki.click/fudllnwj-3516"
+    }
+  },
+  {
+    "id": "tim-canal-sport-2-pl",
+    "name": "CANAL+ Sport 2 PL",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/poland/canal-plus-sport-2-pl.png",
+    "tvgId": "tim-canal-sport-2-pl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-2-pl",
+      "embedUrl": "https://shoewiki.click/vz0b8dai-3533"
+    }
+  },
+  {
+    "id": "tim-canal-sport-3-pl",
+    "name": "CANAL+ Sport 3 PL",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/poland/canal-plus-sport-3-pl.png",
+    "tvgId": "tim-canal-sport-3-pl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-3-pl",
+      "embedUrl": "https://shoewiki.click/f9q2whgc-7787"
+    }
+  },
+  {
+    "id": "tim-canal-sport-4-pl",
+    "name": "CANAL+ Sport 4 PL",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/poland/canal-plus-sport-4-pl.png",
+    "tvgId": "tim-canal-sport-4-pl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-4-pl",
+      "embedUrl": "https://shoewiki.click/rcbsp9o1-5913"
+    }
+  },
+  {
+    "id": "tim-canal-sport-5-pl",
+    "name": "CANAL+ Sport 5 PL",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/poland/canal-plus-sport-5-pl.png",
+    "tvgId": "tim-canal-sport-5-pl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-5-pl",
+      "embedUrl": "https://shoewiki.click/ayehdrp1-4306"
+    }
+  },
+  {
+    "id": "tim-canal-sport-6-pl",
+    "name": "CANAL+ Sport 6 PL",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/france/canal-plus-sport-fr.png",
+    "tvgId": "tim-canal-sport-6-pl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-6-pl",
+      "embedUrl": "https://shoewiki.click/qrmke5x4-2028"
+    }
+  },
+  {
+    "id": "tim-canal-sport-360-france",
+    "name": "CANAL+ Sport 360 FRANCE",
+    "group": "Sports",
+    "logo": "https://alloforfait.fr/wp-content/uploads/2026/10/Sport-1200x675.jpg",
+    "tvgId": "tim-canal-sport-360-france",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-360-france",
+      "embedUrl": "https://shoewiki.click/d66um4yn-1266"
+    }
+  },
+  {
+    "id": "tim-canal-sport-pl",
+    "name": "CANAL+ Sport PL",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/france/canal-plus-sport-fr.png",
+    "tvgId": "tim-canal-sport-pl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-canal-sport-pl",
+      "embedUrl": "https://shoewiki.click/jr4cynbo-9272"
+    }
+  },
+  {
+    "id": "tim-cartoon-network",
+    "name": "Cartoon Network",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cartoon-network-us.png",
+    "tvgId": "tim-cartoon-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cartoon-network",
+      "embedUrl": "https://shoewiki.click/b3sfc94n-2399"
+    }
+  },
+  {
+    "id": "tim-cbeebies",
+    "name": "CBeebies",
+    "group": "Cartoons",
+    "logo": "https://static.files.bbci.co.uk/core/website/assets/static/childrens-web/images/metadata/cbeebies-poster-1024x576.8eb27aa32e.png",
+    "tvgId": "tim-cbeebies",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cbeebies",
+      "embedUrl": "https://shoewiki.click/t38chq57-470"
+    }
+  },
+  {
+    "id": "tim-cbs",
+    "name": "CBS",
+    "group": "Entertainment",
+    "logo": "https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg",
+    "tvgId": "tim-cbs",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cbs",
+      "embedUrl": "https://shoewiki.click/ngmu9mth-4214"
+    }
+  },
+  {
+    "id": "tim-cbs-sports-network",
+    "name": "CBS Sports Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cbs-sports-network-us.png",
+    "tvgId": "tim-cbs-sports-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cbs-sports-network",
+      "embedUrl": "https://shoewiki.click/9c2jwr40-3407"
+    }
+  },
+  {
+    "id": "tim-cnbc",
+    "name": "CNBC",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cnbc-us.png",
+    "tvgId": "tim-cnbc",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cnbc",
+      "embedUrl": "https://shoewiki.click/575o95wh-4336"
+    }
+  },
+  {
+    "id": "tim-cnn",
+    "name": "CNN",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cnn-us.png",
+    "tvgId": "tim-cnn",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cnn",
+      "embedUrl": "https://shoewiki.click/jmbt4tra-3346"
+    }
+  },
+  {
+    "id": "tim-comedy-central",
+    "name": "Comedy Central",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/comedy-central-us.png",
+    "tvgId": "tim-comedy-central",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-comedy-central",
+      "embedUrl": "https://shoewiki.click/aoeb77xq-9510"
+    }
+  },
+  {
+    "id": "tim-cw",
+    "name": "CW",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cw-us.png",
+    "tvgId": "tim-cw",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-cw",
+      "embedUrl": "https://shoewiki.click/8x015102-6452"
+    }
+  },
+  {
+    "id": "tim-dazn-1-germany",
+    "name": "DAZN 1 Germany",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=12dpnhddhmpm71228raanhyxs2_image-header_pDach_1723627450000&amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=70",
+    "tvgId": "tim-dazn-1-germany",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-1-germany",
+      "embedUrl": "https://shoewiki.click/3dk8rxui-6212"
+    }
+  },
+  {
+    "id": "tim-dazn-1-italia",
+    "name": "DAZN 1 Italia",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=pterrit4f2xu1pa2r6x87y5e9_image-header_pIt_1724315365000&amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=70",
+    "tvgId": "tim-dazn-1-italia",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-1-italia",
+      "embedUrl": "https://shoewiki.click/gmoqoz7b-4945"
+    }
+  },
+  {
+    "id": "tim-dazn-1-portugal",
+    "name": "DAZN 1 Portugal",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=1o4eamzb4env61ddc8wv4ra06l_image-header_pRow_1720521601000&amp;amp;amp;amp;amp;amp;amp;amp;quality=70",
+    "tvgId": "tim-dazn-1-portugal",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-1-portugal",
+      "embedUrl": "https://shoewiki.click/3zhczzbl-9086"
+    }
+  },
+  {
+    "id": "tim-dazn-1-spain",
+    "name": "DAZN 1 Spain",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=hn9vkic8rbfi1ndrym8sw2qh7_image-header_pEs_1723035920000",
+    "tvgId": "tim-dazn-1-spain",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-1-spain",
+      "embedUrl": "https://shoewiki.click/sq26inyf-2660"
+    }
+  },
+  {
+    "id": "tim-dazn-1-usa",
+    "name": "DAZN 1 USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/dazn1-uk.png",
+    "tvgId": "tim-dazn-1-usa",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-1-usa",
+      "embedUrl": "https://shoewiki.click/jyqzet0b-2901"
+    }
+  },
+  {
+    "id": "tim-dazn-2-germany",
+    "name": "DAZN 2 Germany",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=1ni1lpwjtnxmr1xklfoptrt2mz_image-header_pDach_1723628653000",
+    "tvgId": "tim-dazn-2-germany",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-2-germany",
+      "embedUrl": "https://shoewiki.click/tnifspj6-852"
+    }
+  },
+  {
+    "id": "tim-dazn-2-spain",
+    "name": "DAZN 2 Spain",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=2ouwtae8ad7l1fxviow9bowpk_image-header_pEs_1723118632000&amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=70",
+    "tvgId": "tim-dazn-2-spain",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-2-spain",
+      "embedUrl": "https://shoewiki.click/0o3vlabk-4088"
+    }
+  },
+  {
+    "id": "tim-dazn-f1",
+    "name": "DAZN F1",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=14ln25pmjdv031ejxsmg8dczsu_image-header_pEs_1723117975000&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=70",
+    "tvgId": "tim-dazn-f1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-f1",
+      "embedUrl": "https://shoewiki.click/5rvazszz-6983"
+    }
+  },
+  {
+    "id": "tim-dazn-laliga",
+    "name": "DAZN LaLiga",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=1weziux6zy5mb16pev002ax1yu_image-header_pEs_1723118324000",
+    "tvgId": "tim-dazn-laliga",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dazn-laliga",
+      "embedUrl": "https://shoewiki.click/fw2jrum9-448"
+    }
+  },
+  {
+    "id": "tim-dirtvision-now-24-7",
+    "name": "Dirtvision Now 24/7",
+    "group": "Sports",
+    "logo": "https://dirtvision.asset.viewlift.com/images/2025/10/17/1715300867054-64c720a301f24f34820b4c7143ff5bd2-1737996577673-1742219029838-1760724870716.webp",
+    "tvgId": "tim-dirtvision-now-24-7",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-dirtvision-now-24-7",
+      "embedUrl": "https://shoewiki.click/2uhz8pq7-2322"
+    }
+  },
+  {
+    "id": "tim-discovery-channel",
+    "name": "Discovery Channel",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/discovery-channel-us.png",
+    "tvgId": "tim-discovery-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-discovery-channel",
+      "embedUrl": "https://shoewiki.click/5hibihrx-459"
+    }
+  },
+  {
+    "id": "tim-discovery-family",
+    "name": "Discovery Family",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/discovery-family-us.png",
+    "tvgId": "tim-discovery-family",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-discovery-family",
+      "embedUrl": "https://shoewiki.click/mcop8cbp-4"
+    }
+  },
+  {
+    "id": "tim-discovery-turbo",
+    "name": "Discovery Turbo",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/discovery-turbo-us.png",
+    "tvgId": "tim-discovery-turbo",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-discovery-turbo",
+      "embedUrl": "https://shoewiki.click/hgf4qg78-649"
+    }
+  },
+  {
+    "id": "tim-disney-channel",
+    "name": "Disney Channel",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/disney-channel-us.png",
+    "tvgId": "tim-disney-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-disney-channel",
+      "embedUrl": "https://shoewiki.click/epuze5e9-1777"
+    }
+  },
+  {
+    "id": "tim-disney-junior",
+    "name": "Disney Junior",
+    "group": "Cartoons",
+    "logo": "https://thewaltdisneycompany.com/app/uploads/2021/02/021221_Disney-Junior-10th-Anniversary-00.jpg",
+    "tvgId": "tim-disney-junior",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-disney-junior",
+      "embedUrl": "https://shoewiki.click/mxh9xhyk-6349"
+    }
+  },
+  {
+    "id": "tim-disney-xd",
+    "name": "Disney XD",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/disney-xd-us.png",
+    "tvgId": "tim-disney-xd",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-disney-xd",
+      "embedUrl": "https://shoewiki.click/6czz80kp-2326"
+    }
+  },
+  {
+    "id": "tim-eleven-sports-1",
+    "name": "Eleven Sports 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/international/eleven-sports-1-int.png",
+    "tvgId": "tim-eleven-sports-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-eleven-sports-1",
+      "embedUrl": "https://shoewiki.click/gg28wwh4-6849"
+    }
+  },
+  {
+    "id": "tim-eleven-sports-2",
+    "name": "Eleven Sports 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/international/eleven-sports-2-int.png",
+    "tvgId": "tim-eleven-sports-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-eleven-sports-2",
+      "embedUrl": "https://shoewiki.click/pw0y0gzx-7614"
+    }
+  },
+  {
+    "id": "tim-eleven-sports-3",
+    "name": "Eleven Sports 3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/international/eleven-sports-3-int.png",
+    "tvgId": "tim-eleven-sports-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-eleven-sports-3",
+      "embedUrl": "https://shoewiki.click/ytjrtde4-6087"
+    }
+  },
+  {
+    "id": "tim-eleven-sports-4",
+    "name": "Eleven Sports 4",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/international/eleven-sports-4-int.png",
+    "tvgId": "tim-eleven-sports-4",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-eleven-sports-4",
+      "embedUrl": "https://shoewiki.click/boc7cv4y-6161"
+    }
+  },
+  {
+    "id": "tim-espn",
+    "name": "ESPN",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-us.png",
+    "tvgId": "tim-espn",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-espn",
+      "embedUrl": "https://shoewiki.click/o9bl8cai-7223"
+    }
+  },
+  {
+    "id": "tim-espn-deportes",
+    "name": "ESPN Deportes",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-deportes-us.png",
+    "tvgId": "tim-espn-deportes",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-espn-deportes",
+      "embedUrl": "https://shoewiki.click/6trsant7-1421"
+    }
+  },
+  {
+    "id": "tim-espn2",
+    "name": "ESPN2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-2-us.png",
+    "tvgId": "tim-espn2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-espn2",
+      "embedUrl": "https://shoewiki.click/33jhpzfr-936"
+    }
+  },
+  {
+    "id": "tim-espnews",
+    "name": "ESPNEWS",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espnews-us.png",
+    "tvgId": "tim-espnews",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-espnews",
+      "embedUrl": "https://shoewiki.click/mftslez4-3364"
+    }
+  },
+  {
+    "id": "tim-espnu",
+    "name": "ESPNU",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-u-us.png",
+    "tvgId": "tim-espnu",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-espnu",
+      "embedUrl": "https://shoewiki.click/u2zt5c5h-1214"
+    }
+  },
+  {
+    "id": "tim-food-network",
+    "name": "Food Network",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/food-network-us.png",
+    "tvgId": "tim-food-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-food-network",
+      "embedUrl": "https://shoewiki.click/cnomxno0-1987"
+    }
+  },
+  {
+    "id": "tim-fox",
+    "name": "Fox",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-us.png",
+    "tvgId": "tim-fox",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox",
+      "embedUrl": "https://shoewiki.click/bhg7rkug-6924"
+    }
+  },
+  {
+    "id": "tim-fox-deportes",
+    "name": "Fox Deportes",
+    "group": "Entertainment",
+    "logo": "https://foxsports-wordpress-www-prsupports-prod.s3.amazonaws.com/uploads/sites/2/2016/12/LOGO-DEPORTES-1040x585.jpg",
+    "tvgId": "tim-fox-deportes",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-deportes",
+      "embedUrl": "https://shoewiki.click/8p0wjr6t-3317"
+    }
+  },
+  {
+    "id": "tim-fox-news",
+    "name": "Fox News",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-news-us.png",
+    "tvgId": "tim-fox-news",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-news",
+      "embedUrl": "https://shoewiki.click/mtyz736v-1199"
+    }
+  },
+  {
+    "id": "tim-fox-sports-1",
+    "name": "Fox Sports 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-1-us.png",
+    "tvgId": "tim-fox-sports-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-1",
+      "embedUrl": "https://shoewiki.click/f4ijr4sl-187"
+    }
+  },
+  {
+    "id": "tim-fox-sports-2",
+    "name": "Fox Sports 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-2-us.png",
+    "tvgId": "tim-fox-sports-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-2",
+      "embedUrl": "https://shoewiki.click/p5562bwm-3285"
+    }
+  },
+  {
+    "id": "tim-fox-sports-501-cricket",
+    "name": "Fox Sports 501 (Cricket)",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-us.png",
+    "tvgId": "tim-fox-sports-501-cricket",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-501-cricket",
+      "embedUrl": "https://shoewiki.click/imifneoj-1417"
+    }
+  },
+  {
+    "id": "tim-fox-sports-502-league",
+    "name": "Fox Sports 502 (League)",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-us.png",
+    "tvgId": "tim-fox-sports-502-league",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-502-league",
+      "embedUrl": "https://shoewiki.click/caxq9d5g-1854"
+    }
+  },
+  {
+    "id": "tim-fox-sports-503",
+    "name": "Fox Sports 503",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/fox-sports-503-au.png",
+    "tvgId": "tim-fox-sports-503",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-503",
+      "embedUrl": "https://shoewiki.click/t1ilns5i-746"
+    }
+  },
+  {
+    "id": "tim-fox-sports-504-footy",
+    "name": "Fox Sports 504 (Footy)",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-us.png",
+    "tvgId": "tim-fox-sports-504-footy",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-504-footy",
+      "embedUrl": "https://shoewiki.click/m5ys2t2z-7410"
+    }
+  },
+  {
+    "id": "tim-fox-sports-505",
+    "name": "Fox Sports 505",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/fox-sports-505-au.png",
+    "tvgId": "tim-fox-sports-505",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-505",
+      "embedUrl": "https://shoewiki.click/p0jkpm12-1140"
+    }
+  },
+  {
+    "id": "tim-fox-sports-506",
+    "name": "Fox Sports 506",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/fox-sports-506-au.png",
+    "tvgId": "tim-fox-sports-506",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-506",
+      "embedUrl": "https://shoewiki.click/9hg9rzzh-2937"
+    }
+  },
+  {
+    "id": "tim-fox-sports-507",
+    "name": "Fox Sports 507",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/australia/fox-sports-507-au.png",
+    "tvgId": "tim-fox-sports-507",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fox-sports-507",
+      "embedUrl": "https://shoewiki.click/s1npqmod-9335"
+    }
+  },
+  {
+    "id": "tim-freeform",
+    "name": "Freeform",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/freeform-us.png",
+    "tvgId": "tim-freeform",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-freeform",
+      "embedUrl": "https://shoewiki.click/cex5ctvv-7743"
+    }
+  },
+  {
+    "id": "tim-fx",
+    "name": "FX",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fx-us.png",
+    "tvgId": "tim-fx",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fx",
+      "embedUrl": "https://shoewiki.click/fn3pa1gb-93"
+    }
+  },
+  {
+    "id": "tim-fxm",
+    "name": "FXM",
+    "group": "Entertainment",
+    "logo": "https://www.awn.com/sites/default/files/styles/original/public/image/featured/50716-buster-creates-brand-id-new-fxm-programming-block_0.jpg",
+    "tvgId": "tim-fxm",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fxm",
+      "embedUrl": "https://shoewiki.click/af5nt902-6744"
+    }
+  },
+  {
+    "id": "tim-fxx",
+    "name": "FXX",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fxx-us.png",
+    "tvgId": "tim-fxx",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-fxx",
+      "embedUrl": "https://shoewiki.click/8lysgd83-4863"
+    }
+  },
+  {
+    "id": "tim-golf-channel",
+    "name": "GOLF Channel",
+    "group": "Sports",
+    "logo": "https://corporate.comcast.com/media/img/1000w/2020/01/corporate_golf-channel-16x9-social.jpg",
+    "tvgId": "tim-golf-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-golf-channel",
+      "embedUrl": "https://shoewiki.click/p8wos5q1-1333"
+    }
+  },
+  {
+    "id": "tim-hbo",
+    "name": "HBO",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hbo-us.png",
+    "tvgId": "tim-hbo",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-hbo",
+      "embedUrl": "https://shoewiki.click/ot03jqpb-4126"
+    }
+  },
+  {
+    "id": "tim-hbo-comedy",
+    "name": "HBO Comedy",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hbo-comedy-us.png",
+    "tvgId": "tim-hbo-comedy",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-hbo-comedy",
+      "embedUrl": "https://shoewiki.click/g8rltva2-1155"
+    }
+  },
+  {
+    "id": "tim-hbo-drama",
+    "name": "HBO Drama",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hbo-drama-us.png",
+    "tvgId": "tim-hbo-drama",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-hbo-drama",
+      "embedUrl": "https://shoewiki.click/30owqrck-7840"
+    }
+  },
+  {
+    "id": "tim-hbo-latino",
+    "name": "HBO Latino",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hbo-latino-us.png",
+    "tvgId": "tim-hbo-latino",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-hbo-latino",
+      "embedUrl": "https://shoewiki.click/ym6y4zya-9910"
+    }
+  },
+  {
+    "id": "tim-hbo-movies",
+    "name": "HBO Movies",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hbo-movies-us.png",
+    "tvgId": "tim-hbo-movies",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-hbo-movies",
+      "embedUrl": "https://shoewiki.click/uionhys2-461"
+    }
+  },
+  {
+    "id": "tim-hgtv",
+    "name": "HGTV",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hgtv-us.png",
+    "tvgId": "tim-hgtv",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-hgtv",
+      "embedUrl": "https://shoewiki.click/okj3w6e7-7294"
+    }
+  },
+  {
+    "id": "tim-mlb-network",
+    "name": "MLB Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/mlb-network-us.png",
+    "tvgId": "tim-mlb-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-mlb-network",
+      "embedUrl": "https://shoewiki.click/kbrqp0d5-1689"
+    }
+  },
+  {
+    "id": "tim-motogp-channel",
+    "name": "MotoGP Channel",
+    "group": "Sports",
+    "logo": "https://sportbikesincmag.com/wp-content/uploads/2024/11/New-MotoGP-Logo-sportbikesincmag.com-4.jpg",
+    "tvgId": "tim-motogp-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-motogp-channel",
+      "embedUrl": "https://shoewiki.click/sv7a4sfc-9210"
+    }
+  },
+  {
+    "id": "tim-movistar-deportes",
+    "name": "Movistar Deportes",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistardeportes.png",
+    "tvgId": "tim-movistar-deportes",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-movistar-deportes",
+      "embedUrl": "https://shoewiki.click/gzli3jta-570"
+    }
+  },
+  {
+    "id": "tim-movistar-deportes-2",
+    "name": "Movistar Deportes 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistardeportes.png",
+    "tvgId": "tim-movistar-deportes-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-movistar-deportes-2",
+      "embedUrl": "https://shoewiki.click/1gv2rhxc-4292"
+    }
+  },
+  {
+    "id": "tim-movistar-deportes-3",
+    "name": "Movistar Deportes 3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistardeportes.png",
+    "tvgId": "tim-movistar-deportes-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-movistar-deportes-3",
+      "embedUrl": "https://shoewiki.click/wtnngz3p-4867"
+    }
+  },
+  {
+    "id": "tim-movistar-laliga",
+    "name": "Movistar LaLiga",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/movistarlaliga.png",
+    "tvgId": "tim-movistar-laliga",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-movistar-laliga",
+      "embedUrl": "https://shoewiki.click/vowrwhdn-2491"
+    }
+  },
+  {
+    "id": "tim-movistar-plus",
+    "name": "Movistar Plus",
+    "group": "Entertainment",
+    "logo": "https://imagenes.hobbyconsolas.com/uploads/imagenes/2026/05/11/6a01f2422d3b19-96205427.jpeg",
+    "tvgId": "tim-movistar-plus",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-movistar-plus",
+      "embedUrl": "https://shoewiki.click/b6a3cjbx-9022"
+    }
+  },
+  {
+    "id": "tim-mtv",
+    "name": "MTV",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/mtv-us.png",
+    "tvgId": "tim-mtv",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-mtv",
+      "embedUrl": "https://shoewiki.click/m7dxbt6s-6381"
+    }
+  },
+  {
+    "id": "tim-nba-tv",
+    "name": "NBA TV",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-tv-us.png",
+    "tvgId": "tim-nba-tv",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nba-tv",
+      "embedUrl": "https://shoewiki.click/8tl2ksef-2775"
+    }
+  },
+  {
+    "id": "tim-nbc",
+    "name": "NBC",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nbc-us.png",
+    "tvgId": "tim-nbc",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nbc",
+      "embedUrl": "https://shoewiki.click/bdl7my34-1862"
+    }
+  },
+  {
+    "id": "tim-nbc-sports-bay-area",
+    "name": "NBC Sports Bay Area",
+    "group": "Sports",
+    "logo": "https://cdn.mos.cms.futurecdn.net/d7jWexxhtezRZ6ryLHyKmd.jpeg",
+    "tvgId": "tim-nbc-sports-bay-area",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nbc-sports-bay-area",
+      "embedUrl": "https://shoewiki.click/soipf80d-8441"
+    }
+  },
+  {
+    "id": "tim-nbc-sports-boston",
+    "name": "NBC Sports Boston",
+    "group": "Sports",
+    "logo": "https://media.nbcsportsboston.com/2023/04/Boston-Landmark.png",
+    "tvgId": "tim-nbc-sports-boston",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nbc-sports-boston",
+      "embedUrl": "https://shoewiki.click/rw4ni5vo-5348"
+    }
+  },
+  {
+    "id": "tim-nbc-sports-philadelphia",
+    "name": "NBC Sports Philadelphia",
+    "group": "Sports",
+    "logo": "https://media.nbcsportsphiladelphia.com/2023/04/Philly-Landmark.png?resize=1200%2C675&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;quality=85&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;strip=all",
+    "tvgId": "tim-nbc-sports-philadelphia",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nbc-sports-philadelphia",
+      "embedUrl": "https://shoewiki.click/03uxmg2p-8674"
+    }
+  },
+  {
+    "id": "tim-nfl-network",
+    "name": "NFL Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nfl-network-us.png",
+    "tvgId": "tim-nfl-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nfl-network",
+      "embedUrl": "https://shoewiki.click/a40czx8e-4022"
+    }
+  },
+  {
+    "id": "tim-nhl-network",
+    "name": "NHL Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nhl-network-us.png",
+    "tvgId": "tim-nhl-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nhl-network",
+      "embedUrl": "https://shoewiki.click/kelcwql2-1938"
+    }
+  },
+  {
+    "id": "tim-nick-jr",
+    "name": "Nick Jr.",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nick-jr-us.png",
+    "tvgId": "tim-nick-jr",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nick-jr",
+      "embedUrl": "https://shoewiki.click/mkq4q2a4-9321"
+    }
+  },
+  {
+    "id": "tim-nickelodeon",
+    "name": "Nickelodeon",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nickelodeon-us.png",
+    "tvgId": "tim-nickelodeon",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nickelodeon",
+      "embedUrl": "https://shoewiki.click/81giyo7o-5495"
+    }
+  },
+  {
+    "id": "tim-nicktoons",
+    "name": "Nicktoons",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nick-toons-us.png",
+    "tvgId": "tim-nicktoons",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-nicktoons",
+      "embedUrl": "https://shoewiki.click/yrqvb007-1124"
+    }
+  },
+  {
+    "id": "tim-polsat",
+    "name": "Polsat",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/poland/polsat-pl.png",
+    "tvgId": "tim-polsat",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-polsat",
+      "embedUrl": "https://shoewiki.click/dnr1b6k5-3961"
+    }
+  },
+  {
+    "id": "tim-polsat-sport-1",
+    "name": "Polsat Sport 1",
+    "group": "Sports",
+    "logo": "https://staticeu.sweet.tv/images/cache/v2/channel_banner/COEd/3809-polsat-sport-1-hd.png",
+    "tvgId": "tim-polsat-sport-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-polsat-sport-1",
+      "embedUrl": "https://shoewiki.click/pi5dqsjd-8964"
+    }
+  },
+  {
+    "id": "tim-polsat-sport-2",
+    "name": "Polsat Sport 2",
+    "group": "Sports",
+    "logo": "https://staticeu.sweet.tv/images/cache/v2/channel_banner/COId/3810-polsat-sport-2-hd.png",
+    "tvgId": "tim-polsat-sport-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-polsat-sport-2",
+      "embedUrl": "https://shoewiki.click/njs5pc6k-5347"
+    }
+  },
+  {
+    "id": "tim-polsat-sport-3",
+    "name": "Polsat Sport 3",
+    "group": "Sports",
+    "logo": "https://staticeu.sweet.tv/images/cache/v2/channel_banner/COMd/3811-polsat-sport-3-hd.png",
+    "tvgId": "tim-polsat-sport-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-polsat-sport-3",
+      "embedUrl": "https://shoewiki.click/r1ehwgde-9139"
+    }
+  },
+  {
+    "id": "tim-polsat-sport-fight",
+    "name": "Polsat Sport Fight",
+    "group": "Sports",
+    "logo": "https://staticeu.sweet.tv/images/cache/v2/channel_banner/COUd/3813-polsat-sport-fight-hd.png",
+    "tvgId": "tim-polsat-sport-fight",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-polsat-sport-fight",
+      "embedUrl": "https://shoewiki.click/mkr6nvqt-4662"
+    }
+  },
+  {
+    "id": "tim-premier-sports-1-ie",
+    "name": "Premier Sports 1 IE",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/premiersports.png",
+    "tvgId": "tim-premier-sports-1-ie",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-premier-sports-1-ie",
+      "embedUrl": "https://shoewiki.click/nf1skh2l-1926"
+    }
+  },
+  {
+    "id": "tim-premier-sports-2-ie",
+    "name": "Premier Sports 2 IE",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/premiersports.png",
+    "tvgId": "tim-premier-sports-2-ie",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-premier-sports-2-ie",
+      "embedUrl": "https://shoewiki.click/c8prf9yh-2498"
+    }
+  },
+  {
+    "id": "tim-premiere",
+    "name": "Premiere",
+    "group": "Sports",
+    "logo": "https://s3.glbimg.com/v1/AUTH_36abb2af534644878388f516c38b89ac/prod/home-share-1b75cdaa.png",
+    "tvgId": "tim-premiere",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-premiere",
+      "embedUrl": "https://shoewiki.click/hx8nkn5h-2645"
+    }
+  },
+  {
+    "id": "tim-racer-network",
+    "name": "RACER Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/racer-network-us.png",
+    "tvgId": "tim-racer-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-racer-network",
+      "embedUrl": "https://shoewiki.click/c08i94j7-8999"
+    }
+  },
+  {
+    "id": "tim-sec-network",
+    "name": "SEC Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/sec-network-us.png",
+    "tvgId": "tim-sec-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sec-network",
+      "embedUrl": "https://shoewiki.click/2p9ptshb-3537"
+    }
+  },
+  {
+    "id": "tim-showtime",
+    "name": "Showtime",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-us.png",
+    "tvgId": "tim-showtime",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-showtime",
+      "embedUrl": "https://shoewiki.click/lbf8b9qx-5795"
+    }
+  },
+  {
+    "id": "tim-showtime-2",
+    "name": "Showtime 2",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-2-us.png",
+    "tvgId": "tim-showtime-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-showtime-2",
+      "embedUrl": "https://shoewiki.click/dutm6aqf-1631"
+    }
+  },
+  {
+    "id": "tim-showtime-extreme",
+    "name": "Showtime Extreme",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-extreme-us.png",
+    "tvgId": "tim-showtime-extreme",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-showtime-extreme",
+      "embedUrl": "https://shoewiki.click/5capzra0-4025"
+    }
+  },
+  {
+    "id": "tim-showtime-family-zone",
+    "name": "Showtime Family Zone",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-family-zone-us.png",
+    "tvgId": "tim-showtime-family-zone",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-showtime-family-zone",
+      "embedUrl": "https://shoewiki.click/tqpk78xi-3172"
+    }
+  },
+  {
+    "id": "tim-showtime-next",
+    "name": "Showtime Next",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-next-us.png",
+    "tvgId": "tim-showtime-next",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-showtime-next",
+      "embedUrl": "https://shoewiki.click/1n90vg6y-224"
+    }
+  },
+  {
+    "id": "tim-showtime-women",
+    "name": "Showtime Women",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-women-us.png",
+    "tvgId": "tim-showtime-women",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-showtime-women",
+      "embedUrl": "https://shoewiki.click/g4nghv2r-2516"
+    }
+  },
+  {
+    "id": "tim-sky-arts",
+    "name": "Sky Arts",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-arts-uk.png",
+    "tvgId": "tim-sky-arts",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-arts",
+      "embedUrl": "https://shoewiki.click/bjpuxy0v-636"
+    }
+  },
+  {
+    "id": "tim-sky-atlantic",
+    "name": "Sky Atlantic",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-atlantic-uk.png",
+    "tvgId": "tim-sky-atlantic",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-atlantic",
+      "embedUrl": "https://shoewiki.click/lkz8kkmu-2821"
+    }
+  },
+  {
+    "id": "tim-sky-comedy",
+    "name": "Sky Comedy",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-comedy-uk.png",
+    "tvgId": "tim-sky-comedy",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-comedy",
+      "embedUrl": "https://shoewiki.click/yeelvfrn-353"
+    }
+  },
+  {
+    "id": "tim-sky-crime",
+    "name": "Sky Crime",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-crime-uk.png",
+    "tvgId": "tim-sky-crime",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-crime",
+      "embedUrl": "https://shoewiki.click/lj7sa6yf-2457"
+    }
+  },
+  {
+    "id": "tim-sky-documentaries",
+    "name": "Sky Documentaries",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-documentaries-uk.png",
+    "tvgId": "tim-sky-documentaries",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-documentaries",
+      "embedUrl": "https://shoewiki.click/9z4cqq8i-8179"
+    }
+  },
+  {
+    "id": "tim-sky-kids",
+    "name": "Sky Kids",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-kids-uk.png",
+    "tvgId": "tim-sky-kids",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-kids",
+      "embedUrl": "https://shoewiki.click/8duxc8wz-191"
+    }
+  },
+  {
+    "id": "tim-sky-nature",
+    "name": "Sky Nature",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-nature-uk.png",
+    "tvgId": "tim-sky-nature",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-nature",
+      "embedUrl": "https://shoewiki.click/adfmf81h-6160"
+    }
+  },
+  {
+    "id": "tim-sky-news",
+    "name": "Sky News",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-news-uk.png",
+    "tvgId": "tim-sky-news",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-news",
+      "embedUrl": "https://shoewiki.click/ys99t6uq-4735"
+    }
+  },
+  {
+    "id": "tim-sky-one",
+    "name": "Sky One",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-one-uk.png",
+    "tvgId": "tim-sky-one",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-one",
+      "embedUrl": "https://shoewiki.click/0aegx40g-995"
+    }
+  },
+  {
+    "id": "tim-sky-sci-fi",
+    "name": "Sky Sci-Fi",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sci-fi-uk.png",
+    "tvgId": "tim-sky-sci-fi",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sci-fi",
+      "embedUrl": "https://shoewiki.click/n1bvkqup-1709"
+    }
+  },
+  {
+    "id": "tim-sky-sport-1-nz",
+    "name": "Sky Sport 1 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-1-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-1-nz",
+      "embedUrl": "https://shoewiki.click/8num3afh-8204"
+    }
+  },
+  {
+    "id": "tim-sky-sport-2-nz",
+    "name": "Sky Sport 2 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-2-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-2-nz",
+      "embedUrl": "https://shoewiki.click/sl9un97j-4474"
+    }
+  },
+  {
+    "id": "tim-sky-sport-3-nz",
+    "name": "Sky Sport 3 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-3-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-3-nz",
+      "embedUrl": "https://shoewiki.click/ldfbs8gf-7885"
+    }
+  },
+  {
+    "id": "tim-sky-sport-4-nz",
+    "name": "Sky Sport 4 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-4-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-4-nz",
+      "embedUrl": "https://shoewiki.click/h0ryosf9-1736"
+    }
+  },
+  {
+    "id": "tim-sky-sport-5-nz",
+    "name": "Sky Sport 5 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-5-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-5-nz",
+      "embedUrl": "https://shoewiki.click/32f9u4no-5828"
+    }
+  },
+  {
+    "id": "tim-sky-sport-6-nz",
+    "name": "Sky Sport 6 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-6-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-6-nz",
+      "embedUrl": "https://shoewiki.click/wghuk9nx-1967"
+    }
+  },
+  {
+    "id": "tim-sky-sport-7-nz",
+    "name": "Sky Sport 7 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-7-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-7-nz",
+      "embedUrl": "https://shoewiki.click/dohvga1l-2284"
+    }
+  },
+  {
+    "id": "tim-sky-sport-8-nz",
+    "name": "Sky Sport 8 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-8-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-8-nz",
+      "embedUrl": "https://shoewiki.click/asxdfczr-9050"
+    }
+  },
+  {
+    "id": "tim-sky-sport-9-nz",
+    "name": "Sky Sport 9 NZ",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/italy/sky-sport-it.png",
+    "tvgId": "tim-sky-sport-9-nz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-9-nz",
+      "embedUrl": "https://shoewiki.click/kb1ngcei-9972"
+    }
+  },
+  {
+    "id": "tim-sky-sport-bundesliga",
+    "name": "Sky Sport Bundesliga",
+    "group": "Sports",
+    "logo": "https://www.sportsvideo.org/wp-content/uploads/2024/12/Sky-Sports-Bundesliega-featured.png",
+    "tvgId": "tim-sky-sport-bundesliga",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sport-bundesliga",
+      "embedUrl": "https://shoewiki.click/bsudwrf4-653"
+    }
+  },
+  {
+    "id": "tim-sky-sports-action",
+    "name": "Sky Sports Action",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-action-uk.png",
+    "tvgId": "tim-sky-sports-action",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-action",
+      "embedUrl": "https://shoewiki.click/3ym6q5iy-878"
+    }
+  },
+  {
+    "id": "tim-sky-sports-cricket",
+    "name": "Sky Sports Cricket",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-cricket-uk.png",
+    "tvgId": "tim-sky-sports-cricket",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-cricket",
+      "embedUrl": "https://shoewiki.click/qfx4038p-95"
+    }
+  },
+  {
+    "id": "tim-sky-sports-f1",
+    "name": "Sky Sports F1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-f1-uk.png",
+    "tvgId": "tim-sky-sports-f1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-f1",
+      "embedUrl": "https://shoewiki.click/f596f98r-6977"
+    }
+  },
+  {
+    "id": "tim-sky-sports-football",
+    "name": "Sky Sports Football",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-football-uk.png",
+    "tvgId": "tim-sky-sports-football",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-football",
+      "embedUrl": "https://shoewiki.click/a80q8j3i-2187"
+    }
+  },
+  {
+    "id": "tim-sky-sports-golf",
+    "name": "Sky Sports Golf",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-golf-uk.png",
+    "tvgId": "tim-sky-sports-golf",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-golf",
+      "embedUrl": "https://shoewiki.click/0bydvmgs-4755"
+    }
+  },
+  {
+    "id": "tim-sky-sports-main-event",
+    "name": "Sky Sports Main Event",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-main-event-uk.png",
+    "tvgId": "tim-sky-sports-main-event",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-main-event",
+      "embedUrl": "https://shoewiki.click/n58ajgfx-472"
+    }
+  },
+  {
+    "id": "tim-sky-sports-mix",
+    "name": "Sky Sports Mix",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-mix-uk.png",
+    "tvgId": "tim-sky-sports-mix",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-mix",
+      "embedUrl": "https://shoewiki.click/kt8jus5e-7693"
+    }
+  },
+  {
+    "id": "tim-sky-sports-news",
+    "name": "Sky Sports News",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-news-uk.png",
+    "tvgId": "tim-sky-sports-news",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-news",
+      "embedUrl": "https://shoewiki.click/sawtuw4t-1803"
+    }
+  },
+  {
+    "id": "tim-sky-sports-premier-league",
+    "name": "Sky Sports Premier League",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-premier-league-uk.png",
+    "tvgId": "tim-sky-sports-premier-league",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-premier-league",
+      "embedUrl": "https://shoewiki.click/kzd3hrqz-4314"
+    }
+  },
+  {
+    "id": "tim-sky-sports-racing",
+    "name": "Sky Sports Racing",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-racing-uk.png",
+    "tvgId": "tim-sky-sports-racing",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-racing",
+      "embedUrl": "https://shoewiki.click/2jlx4p7r-552"
+    }
+  },
+  {
+    "id": "tim-sky-sports-tennis",
+    "name": "Sky Sports Tennis",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-tennis-uk.png",
+    "tvgId": "tim-sky-sports-tennis",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-tennis",
+      "embedUrl": "https://shoewiki.click/kkbb5x8i-1991"
+    }
+  },
+  {
+    "id": "tim-sky-sports-plus",
+    "name": "Sky Sports+",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-plus-hz-uk.png",
+    "tvgId": "tim-sky-sports-plus",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-sports-plus",
+      "embedUrl": "https://shoewiki.click/jwrj2d6p-8874"
+    }
+  },
+  {
+    "id": "tim-sky-uno",
+    "name": "Sky Uno",
+    "group": "Entertainment",
+    "logo": "https://b.imgur.gg/EMkFu2s-336616838-e1fd487240eb7f937e344a3714569e0d2e25423f8178953150b879fa07366c37-d.avif",
+    "tvgId": "tim-sky-uno",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-uno",
+      "embedUrl": "https://shoewiki.click/wmexaezp-3816"
+    }
+  },
+  {
+    "id": "tim-sky-witness",
+    "name": "Sky Witness",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-witness-uk.png",
+    "tvgId": "tim-sky-witness",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sky-witness",
+      "embedUrl": "https://shoewiki.click/bje2rae0-84"
+    }
+  },
+  {
+    "id": "tim-sony-sports-network",
+    "name": "Sony Sports Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",
+    "tvgId": "tim-sony-sports-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sony-sports-network",
+      "embedUrl": "https://shoewiki.click/toarnao3-525"
+    }
+  },
+  {
+    "id": "tim-sony-sports-network-2",
+    "name": "Sony Sports Network 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",
+    "tvgId": "tim-sony-sports-network-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sony-sports-network-2",
+      "embedUrl": "https://shoewiki.click/umicawgj-6598"
+    }
+  },
+  {
+    "id": "tim-sony-sports-network-3",
+    "name": "Sony Sports Network 3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",
+    "tvgId": "tim-sony-sports-network-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sony-sports-network-3",
+      "embedUrl": "https://shoewiki.click/iit0e7qs-6560"
+    }
+  },
+  {
+    "id": "tim-sony-sports-network-4",
+    "name": "Sony Sports Network 4",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",
+    "tvgId": "tim-sony-sports-network-4",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sony-sports-network-4",
+      "embedUrl": "https://shoewiki.click/dxclfs9n-2151"
+    }
+  },
+  {
+    "id": "tim-sony-sports-network-5",
+    "name": "Sony Sports Network 5",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/085457534.png",
+    "tvgId": "tim-sony-sports-network-5",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sony-sports-network-5",
+      "embedUrl": "https://shoewiki.click/oay9sxar-3985"
+    }
+  },
+  {
+    "id": "tim-sport-tv1",
+    "name": "Sport TV1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",
+    "tvgId": "tim-sport-tv1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sport-tv1",
+      "embedUrl": "https://shoewiki.click/oqq5c86g-7521"
+    }
+  },
+  {
+    "id": "tim-sport-tv2",
+    "name": "Sport TV2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",
+    "tvgId": "tim-sport-tv2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sport-tv2",
+      "embedUrl": "https://shoewiki.click/6dw9r22a-7192"
+    }
+  },
+  {
+    "id": "tim-sport-tv3",
+    "name": "Sport TV3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",
+    "tvgId": "tim-sport-tv3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sport-tv3",
+      "embedUrl": "https://shoewiki.click/dbo09jwh-5404"
+    }
+  },
+  {
+    "id": "tim-sport-tv4",
+    "name": "Sport TV4",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",
+    "tvgId": "tim-sport-tv4",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sport-tv4",
+      "embedUrl": "https://shoewiki.click/t218wwwk-3361"
+    }
+  },
+  {
+    "id": "tim-sport-tv5",
+    "name": "Sport TV5",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/willthequeencome/img-cdn/sportv-pt.png",
+    "tvgId": "tim-sport-tv5",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sport-tv5",
+      "embedUrl": "https://shoewiki.click/twg31g84-6394"
+    }
+  },
+  {
+    "id": "tim-sportdigital-fussball",
+    "name": "SPORTDIGITAL FUSSBALL",
+    "group": "Sports",
+    "logo": "https://image.discovery.indazn.com/ca/v2/ca/image?id=712wbfqz8apl1k09rf681eqxd_image-header_pDach_1661948855000&amp;amp;amp;amp;amp;quality=70",
+    "tvgId": "tim-sportdigital-fussball",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportdigital-fussball",
+      "embedUrl": "https://shoewiki.click/9bn5lr9r-5959"
+    }
+  },
+  {
+    "id": "tim-sportsnet-360",
+    "name": "Sportsnet 360",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-360-ca.png",
+    "tvgId": "tim-sportsnet-360",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-360",
+      "embedUrl": "https://shoewiki.click/2xlhqjrk-6905"
+    }
+  },
+  {
+    "id": "tim-sportsnet-east",
+    "name": "Sportsnet East",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-east-ca.png",
+    "tvgId": "tim-sportsnet-east",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-east",
+      "embedUrl": "https://shoewiki.click/lf68xgiv-5330"
+    }
+  },
+  {
+    "id": "tim-sportsnet-one",
+    "name": "Sportsnet ONE",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-one-ca.png",
+    "tvgId": "tim-sportsnet-one",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-one",
+      "embedUrl": "https://shoewiki.click/u9xtikyc-3505"
+    }
+  },
+  {
+    "id": "tim-sportsnet-ontario",
+    "name": "Sportsnet Ontario",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-ontario-ca.png",
+    "tvgId": "tim-sportsnet-ontario",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-ontario",
+      "embedUrl": "https://shoewiki.click/dwgnk56r-2165"
+    }
+  },
+  {
+    "id": "tim-sportsnet-pacific",
+    "name": "Sportsnet Pacific",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-pacific-ca.png",
+    "tvgId": "tim-sportsnet-pacific",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-pacific",
+      "embedUrl": "https://shoewiki.click/knfcj743-854"
+    }
+  },
+  {
+    "id": "tim-sportsnet-west",
+    "name": "Sportsnet West",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-west-ca.png",
+    "tvgId": "tim-sportsnet-west",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-west",
+      "embedUrl": "https://shoewiki.click/lw26wyor-3227"
+    }
+  },
+  {
+    "id": "tim-sportsnet-world",
+    "name": "Sportsnet World",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-ca.png",
+    "tvgId": "tim-sportsnet-world",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-sportsnet-world",
+      "embedUrl": "https://shoewiki.click/8obn27vp-1449"
+    }
+  },
+  {
+    "id": "tim-starz",
+    "name": "STARZ",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/starz-us.png",
+    "tvgId": "tim-starz",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-starz",
+      "embedUrl": "https://shoewiki.click/mmuqk3b6-6934"
+    }
+  },
+  {
+    "id": "tim-starz-cinema",
+    "name": "STARZ Cinema",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/starz-cinema-us.png",
+    "tvgId": "tim-starz-cinema",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-starz-cinema",
+      "embedUrl": "https://shoewiki.click/7kshly84-4550"
+    }
+  },
+  {
+    "id": "tim-starz-comedy",
+    "name": "STARZ Comedy",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/starz-comedy-us.png",
+    "tvgId": "tim-starz-comedy",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-starz-comedy",
+      "embedUrl": "https://shoewiki.click/ps7hzjaz-6830"
+    }
+  },
+  {
+    "id": "tim-starz-kids-and-family",
+    "name": "STARZ Kids and Family",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/starz-kids-and-family-us.png",
+    "tvgId": "tim-starz-kids-and-family",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-starz-kids-and-family",
+      "embedUrl": "https://shoewiki.click/k4cl3go0-8777"
+    }
+  },
+  {
+    "id": "tim-supersport-cricket",
+    "name": "SuperSport Cricket",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-cricket-za.png",
+    "tvgId": "tim-supersport-cricket",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-supersport-cricket",
+      "embedUrl": "https://shoewiki.click/77jkgpj2-8058"
+    }
+  },
+  {
+    "id": "tim-supersport-laliga",
+    "name": "SuperSport LaLiga",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-laliga-za.png",
+    "tvgId": "tim-supersport-laliga",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-supersport-laliga",
+      "embedUrl": "https://shoewiki.click/k8j5ueyz-2235"
+    }
+  },
+  {
+    "id": "tim-supersport-motorsport",
+    "name": "SuperSport MotorSport",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-motorsport-za.png",
+    "tvgId": "tim-supersport-motorsport",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-supersport-motorsport",
+      "embedUrl": "https://shoewiki.click/o1go0bro-1198"
+    }
+  },
+  {
+    "id": "tim-supersport-premier-league",
+    "name": "SuperSport Premier League",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-premier-league-za.png",
+    "tvgId": "tim-supersport-premier-league",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-supersport-premier-league",
+      "embedUrl": "https://shoewiki.click/ozdaxj35-7742"
+    }
+  },
+  {
+    "id": "tim-supersport-rugby",
+    "name": "SuperSport Rugby",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-rugby-za.png",
+    "tvgId": "tim-supersport-rugby",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-supersport-rugby",
+      "embedUrl": "https://shoewiki.click/4ad5uzwo-6165"
+    }
+  },
+  {
+    "id": "tim-syfy",
+    "name": "SYFY",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/syfy-us.png",
+    "tvgId": "tim-syfy",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-syfy",
+      "embedUrl": "https://shoewiki.click/eymmdvm3-8294"
+    }
+  },
+  {
+    "id": "tim-tbs",
+    "name": "TBS",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tbs-us.png",
+    "tvgId": "tim-tbs",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tbs",
+      "embedUrl": "https://shoewiki.click/2rqv6c3g-406"
+    }
+  },
+  {
+    "id": "tim-teenick",
+    "name": "TeenNick",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/teen-nick-us.png",
+    "tvgId": "tim-teenick",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-teenick",
+      "embedUrl": "https://shoewiki.click/um03zyi2-53"
+    }
+  },
+  {
+    "id": "tim-telemundo",
+    "name": "Telemundo",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/telemundo-us.png",
+    "tvgId": "tim-telemundo",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-telemundo",
+      "embedUrl": "https://shoewiki.click/ha535kz3-8701"
+    }
+  },
+  {
+    "id": "tim-tennis-channel",
+    "name": "Tennis Channel",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tennis-channel-us.png",
+    "tvgId": "tim-tennis-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tennis-channel",
+      "embedUrl": "https://shoewiki.click/80nrh660-13"
+    }
+  },
+  {
+    "id": "tim-the-weather-channel",
+    "name": "The Weather Channel",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/weather-channel-us.png",
+    "tvgId": "tim-the-weather-channel",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-the-weather-channel",
+      "embedUrl": "https://shoewiki.click/izgv9di1-4429"
+    }
+  },
+  {
+    "id": "tim-tnt",
+    "name": "TNT",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tnt-us.png",
+    "tvgId": "tim-tnt",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tnt",
+      "embedUrl": "https://shoewiki.click/2szx41ik-7079"
+    }
+  },
+  {
+    "id": "tim-tnt-sports-1",
+    "name": "TNT Sports 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-1-uk.png",
+    "tvgId": "tim-tnt-sports-1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tnt-sports-1",
+      "embedUrl": "https://shoewiki.click/e0lyrkhr-1002"
+    }
+  },
+  {
+    "id": "tim-tnt-sports-2",
+    "name": "TNT Sports 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-2-uk.png",
+    "tvgId": "tim-tnt-sports-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tnt-sports-2",
+      "embedUrl": "https://shoewiki.click/it7aytqh-1540"
+    }
+  },
+  {
+    "id": "tim-tnt-sports-3",
+    "name": "TNT Sports 3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-3-uk.png",
+    "tvgId": "tim-tnt-sports-3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tnt-sports-3",
+      "embedUrl": "https://shoewiki.click/bjarzxf9-1713"
+    }
+  },
+  {
+    "id": "tim-tnt-sports-4",
+    "name": "TNT Sports 4",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-4-uk.png",
+    "tvgId": "tim-tnt-sports-4",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tnt-sports-4",
+      "embedUrl": "https://shoewiki.click/3u2rfhmp-8468"
+    }
+  },
+  {
+    "id": "tim-trutv",
+    "name": "TruTV",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tru-tv-us.png",
+    "tvgId": "tim-trutv",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-trutv",
+      "embedUrl": "https://shoewiki.click/qpwihhq2-6590"
+    }
+  },
+  {
+    "id": "tim-tsn1",
+    "name": "TSN1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-1-ca.png",
+    "tvgId": "tim-tsn1",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tsn1",
+      "embedUrl": "https://shoewiki.click/ieodbgj5-4982"
+    }
+  },
+  {
+    "id": "tim-tsn2",
+    "name": "TSN2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-2-ca.png",
+    "tvgId": "tim-tsn2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tsn2",
+      "embedUrl": "https://shoewiki.click/n8b6znpc-4841"
+    }
+  },
+  {
+    "id": "tim-tsn3",
+    "name": "TSN3",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-3-ca.png",
+    "tvgId": "tim-tsn3",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tsn3",
+      "embedUrl": "https://shoewiki.click/nk28fbsy-5863"
+    }
+  },
+  {
+    "id": "tim-tsn4",
+    "name": "TSN4",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-4-ca.png",
+    "tvgId": "tim-tsn4",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tsn4",
+      "embedUrl": "https://shoewiki.click/oyndbpro-9756"
+    }
+  },
+  {
+    "id": "tim-tsn5",
+    "name": "TSN5",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-5-ca.png",
+    "tvgId": "tim-tsn5",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tsn5",
+      "embedUrl": "https://shoewiki.click/3gfmmljg-8556"
+    }
+  },
+  {
+    "id": "tim-tudn",
+    "name": "TUDN",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tudn-us.png",
+    "tvgId": "tim-tudn",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tudn",
+      "embedUrl": "https://shoewiki.click/q2u5urq3-3910"
+    }
+  },
+  {
+    "id": "tim-tyc-sports-internacional",
+    "name": "TYC Sports Internacional",
+    "group": "Sports",
+    "logo": "https://assets.goal.com/images/v3/blta396e76391fffdfa/TyC_Sports_logo.jpg",
+    "tvgId": "tim-tyc-sports-internacional",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-tyc-sports-internacional",
+      "embedUrl": "https://shoewiki.click/gq4ysifk-1154"
+    }
+  },
+  {
+    "id": "tim-ufc-fight-pass-24-7",
+    "name": "UFC Fight Pass 24/7",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/ufc-fight-pass-us.png",
+    "tvgId": "tim-ufc-fight-pass-24-7",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-ufc-fight-pass-24-7",
+      "embedUrl": "https://shoewiki.click/c2g6ggzm-2981"
+    }
+  },
+  {
+    "id": "tim-unimas",
+    "name": "UniMas",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/unimas-us.png",
+    "tvgId": "tim-unimas",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-unimas",
+      "embedUrl": "https://shoewiki.click/bwmdfd5u-3733"
+    }
+  },
+  {
+    "id": "tim-unite8-sports-1-zee-caf",
+    "name": "Unite8 Sports 1 / ZEE CAFÉ",
+    "group": "Sports",
+    "logo": "https://exchange4media.gumlet.io/news-photo/155155-Z1.jpg",
+    "tvgId": "tim-unite8-sports-1-zee-caf",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-unite8-sports-1-zee-caf",
+      "embedUrl": "https://shoewiki.click/tnxwmkhb-3003"
+    }
+  },
+  {
+    "id": "tim-univision",
+    "name": "Univision",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/univision-us.png",
+    "tvgId": "tim-univision",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-univision",
+      "embedUrl": "https://shoewiki.click/13knzaci-8056"
+    }
+  },
+  {
+    "id": "tim-usa-network",
+    "name": "USA Network",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/usa-network-ca.png",
+    "tvgId": "tim-usa-network",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-usa-network",
+      "embedUrl": "https://shoewiki.click/nloc37sc-2693"
+    }
+  },
+  {
+    "id": "tim-wapa-america",
+    "name": "WAPA America",
+    "group": "Entertainment",
+    "logo": "https://m.media-amazon.com/images/I/81AEkpHaIPL._SL1920_.png",
+    "tvgId": "tim-wapa-america",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-wapa-america",
+      "embedUrl": "https://shoewiki.click/mi0i094s-121"
+    }
+  },
+  {
+    "id": "tim-wapa-deportes",
+    "name": "WAPA Deportes",
+    "group": "Entertainment",
+    "logo": null,
+    "tvgId": "tim-wapa-deportes",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-wapa-deportes",
+      "embedUrl": "https://shoewiki.click/aataox5b-8264"
+    }
+  },
+  {
+    "id": "tim-willow-cricket",
+    "name": "Willow Cricket",
+    "group": "Sports",
+    "logo": "https://mgpindia.com/wp-content/uploads/2021/10/willow-logo.jpg",
+    "tvgId": "tim-willow-cricket",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-willow-cricket",
+      "embedUrl": "https://shoewiki.click/spd8gpoh-6586"
+    }
+  },
+  {
+    "id": "tim-willow-cricket-2",
+    "name": "Willow Cricket 2",
+    "group": "Sports",
+    "logo": "https://d229kpbsb5jevy.cloudfront.net/tv/1920/1080/languages/WILLOW-2.jpg",
+    "tvgId": "tim-willow-cricket-2",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-willow-cricket-2",
+      "embedUrl": "https://shoewiki.click/14quawd5-8819"
+    }
+  },
+  {
+    "id": "tim-ziggo-sport-1-nl",
+    "name": "Ziggo Sport 1 NL",
+    "group": "Sports",
+    "logo": "https://iili.io/o9kw1G2.png",
+    "tvgId": "tim-ziggo-sport-1-nl",
+    "resolver": "custom",
+    "options": {
+      "custom": "shoewiki",
+      "sourceId": "tim-ziggo-sport-1-nl",
+      "embedUrl": "https://shoewiki.click/igt9rkg7-6621"
+    }
+  },
+  {
+    "id": "dl-51",
+    "name": "ABC USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/abc-us.png",
+    "tvgId": "dl-51",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-51",
+      "embedUrl": "https://thedaddy.li/stream/stream-51.php"
+    }
+  },
+  {
+    "id": "dl-302",
+    "name": "A&E USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/a-and-e-us.png",
+    "tvgId": "dl-302",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-302",
+      "embedUrl": "https://thedaddy.li/stream/stream-302.php"
+    }
+  },
+  {
+    "id": "dl-303",
+    "name": "AMC USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/amc-us.png",
+    "tvgId": "dl-303",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-303",
+      "embedUrl": "https://thedaddy.li/stream/stream-303.php"
+    }
+  },
+  {
+    "id": "dl-304",
+    "name": "Animal Planet 2",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/animal-planet-us.png",
+    "tvgId": "dl-304",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-304",
+      "embedUrl": "https://thedaddy.li/stream/stream-304.php"
+    }
+  },
+  {
+    "id": "dl-664",
+    "name": "ACC Network USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/acc-network-us.png",
+    "tvgId": "dl-664",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-664",
+      "embedUrl": "https://thedaddy.li/stream/stream-664.php"
+    }
+  },
+  {
+    "id": "dl-61",
+    "name": "beIN Sports MENA English 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-1-english-mea.png",
+    "tvgId": "dl-61",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-61",
+      "embedUrl": "https://thedaddy.li/stream/stream-61.php"
+    }
+  },
+  {
+    "id": "dl-90",
+    "name": "beIN Sports MENA English 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/world-middle-east/bein-sports/bein-sports-2-english-mea.png",
+    "tvgId": "dl-90",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-90",
+      "embedUrl": "https://thedaddy.li/stream/stream-90.php"
+    }
+  },
+  {
+    "id": "dl-425",
+    "name": "BeIN SPORTS USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bein-sports-us.png",
+    "tvgId": "dl-425",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-425",
+      "embedUrl": "https://thedaddy.li/stream/stream-425.php"
+    }
+  },
+  {
+    "id": "dl-648",
+    "name": "Boomerang 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/boomerang-us.png",
+    "tvgId": "dl-648",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-648",
+      "embedUrl": "https://thedaddy.li/stream/stream-648.php"
+    }
+  },
+  {
+    "id": "dl-306",
+    "name": "BET USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bet-us.png",
+    "tvgId": "dl-306",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-306",
+      "embedUrl": "https://thedaddy.li/stream/stream-306.php"
+    }
+  },
+  {
+    "id": "dl-307",
+    "name": "Bravo USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bravo-us.png",
+    "tvgId": "dl-307",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-307",
+      "embedUrl": "https://thedaddy.li/stream/stream-307.php"
+    }
+  },
+  {
+    "id": "dl-349",
+    "name": "BBC News Channel HD",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/bbc-news-uk.png",
+    "tvgId": "dl-349",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-349",
+      "embedUrl": "https://thedaddy.li/stream/stream-349.php"
+    }
+  },
+  {
+    "id": "dl-356",
+    "name": "BBC One UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/bbc-one-uk.png",
+    "tvgId": "dl-356",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-356",
+      "embedUrl": "https://thedaddy.li/stream/stream-356.php"
+    }
+  },
+  {
+    "id": "dl-357",
+    "name": "BBC Two UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/bbc-two-uk.png",
+    "tvgId": "dl-357",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-357",
+      "embedUrl": "https://thedaddy.li/stream/stream-357.php"
+    }
+  },
+  {
+    "id": "dl-397",
+    "name": "BIG TEN Network (BTN USA)",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/big-ten-network-us.png",
+    "tvgId": "dl-397",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-397",
+      "embedUrl": "https://thedaddy.li/stream/stream-397.php"
+    }
+  },
+  {
+    "id": "dl-52",
+    "name": "CBS USA",
+    "group": "Entertainment",
+    "logo": "https://wwwimage-tve.cbsstatic.com/base/files/seo/cbs_seo_1200x627_1.jpg",
+    "tvgId": "dl-52",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-52",
+      "embedUrl": "https://thedaddy.li/stream/stream-52.php"
+    }
+  },
+  {
+    "id": "dl-300",
+    "name": "CW USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cw-us.png",
+    "tvgId": "dl-300",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-300",
+      "embedUrl": "https://thedaddy.li/stream/stream-300.php"
+    }
+  },
+  {
+    "id": "dl-309",
+    "name": "CNBC USA",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cnbc-us.png",
+    "tvgId": "dl-309",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-309",
+      "embedUrl": "https://thedaddy.li/stream/stream-309.php"
+    }
+  },
+  {
+    "id": "dl-310",
+    "name": "Comedy Central 2",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/comedy-central-us.png",
+    "tvgId": "dl-310",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-310",
+      "embedUrl": "https://thedaddy.li/stream/stream-310.php"
+    }
+  },
+  {
+    "id": "dl-339",
+    "name": "Cartoon Network 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cartoon-network-us.png",
+    "tvgId": "dl-339",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-339",
+      "embedUrl": "https://thedaddy.li/stream/stream-339.php"
+    }
+  },
+  {
+    "id": "dl-345",
+    "name": "CNN USA",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cnn-us.png",
+    "tvgId": "dl-345",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-345",
+      "embedUrl": "https://thedaddy.li/stream/stream-345.php"
+    }
+  },
+  {
+    "id": "dl-374",
+    "name": "Cinemax USA",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cinemax-us.png",
+    "tvgId": "dl-374",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-374",
+      "embedUrl": "https://thedaddy.li/stream/stream-374.php"
+    }
+  },
+  {
+    "id": "dl-354",
+    "name": "Channel 4 UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/channel-4-uk.png",
+    "tvgId": "dl-354",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-354",
+      "embedUrl": "https://thedaddy.li/stream/stream-354.php"
+    }
+  },
+  {
+    "id": "dl-355",
+    "name": "Channel 5 UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/channel-5-uk.png",
+    "tvgId": "dl-355",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-355",
+      "embedUrl": "https://thedaddy.li/stream/stream-355.php"
+    }
+  },
+  {
+    "id": "dl-308",
+    "name": "CBS Sports Network (CBSSN)",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/cbs-sports-network-us.png",
+    "tvgId": "dl-308",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-308",
+      "embedUrl": "https://thedaddy.li/stream/stream-308.php"
+    }
+  },
+  {
+    "id": "dl-230",
+    "name": "DAZN 1 UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/dazn1-uk.png",
+    "tvgId": "dl-230",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-230",
+      "embedUrl": "https://thedaddy.li/stream/stream-230.php"
+    }
+  },
+  {
+    "id": "dl-312",
+    "name": "Disney Channel 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/disney-channel-us.png",
+    "tvgId": "dl-312",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-312",
+      "embedUrl": "https://thedaddy.li/stream/stream-312.php"
+    }
+  },
+  {
+    "id": "dl-313",
+    "name": "Discovery Channel 2",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/discovery-channel-us.png",
+    "tvgId": "dl-313",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-313",
+      "embedUrl": "https://thedaddy.li/stream/stream-313.php"
+    }
+  },
+  {
+    "id": "dl-314",
+    "name": "Disney XD 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/disney-xd-us.png",
+    "tvgId": "dl-314",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-314",
+      "embedUrl": "https://thedaddy.li/stream/stream-314.php"
+    }
+  },
+  {
+    "id": "dl-652",
+    "name": "Disney JR",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/disney-jr-us.png",
+    "tvgId": "dl-652",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-652",
+      "embedUrl": "https://thedaddy.li/stream/stream-652.php"
+    }
+  },
+  {
+    "id": "dl-44",
+    "name": "ESPN USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-us.png",
+    "tvgId": "dl-44",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-44",
+      "embedUrl": "https://thedaddy.li/stream/stream-44.php"
+    }
+  },
+  {
+    "id": "dl-45",
+    "name": "ESPN2 USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-2-us.png",
+    "tvgId": "dl-45",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-45",
+      "embedUrl": "https://thedaddy.li/stream/stream-45.php"
+    }
+  },
+  {
+    "id": "dl-316",
+    "name": "ESPNU USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espn-u-us.png",
+    "tvgId": "dl-316",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-316",
+      "embedUrl": "https://thedaddy.li/stream/stream-316.php"
+    }
+  },
+  {
+    "id": "dl-288",
+    "name": "ESPNews 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/espnews-us.png",
+    "tvgId": "dl-288",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-288",
+      "embedUrl": "https://thedaddy.li/stream/stream-288.php"
+    }
+  },
+  {
+    "id": "dl-39",
+    "name": "Fox Sports 1 USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-1-us.png",
+    "tvgId": "dl-39",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-39",
+      "embedUrl": "https://thedaddy.li/stream/stream-39.php"
+    }
+  },
+  {
+    "id": "dl-758",
+    "name": "Fox Sports 2 USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-sports-2-us.png",
+    "tvgId": "dl-758",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-758",
+      "embedUrl": "https://thedaddy.li/stream/stream-758.php"
+    }
+  },
+  {
+    "id": "dl-54",
+    "name": "FOX USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-us.png",
+    "tvgId": "dl-54",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-54",
+      "embedUrl": "https://thedaddy.li/stream/stream-54.php"
+    }
+  },
+  {
+    "id": "dl-317",
+    "name": "FX USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fx-us.png",
+    "tvgId": "dl-317",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-317",
+      "embedUrl": "https://thedaddy.li/stream/stream-317.php"
+    }
+  },
+  {
+    "id": "dl-298",
+    "name": "FXX USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fxx-us.png",
+    "tvgId": "dl-298",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-298",
+      "embedUrl": "https://thedaddy.li/stream/stream-298.php"
+    }
+  },
+  {
+    "id": "dl-347",
+    "name": "Fox News 2",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/fox-news-us.png",
+    "tvgId": "dl-347",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-347",
+      "embedUrl": "https://thedaddy.li/stream/stream-347.php"
+    }
+  },
+  {
+    "id": "dl-688",
+    "name": "Film4 UK",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/film-4-uk.png",
+    "tvgId": "dl-688",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-688",
+      "embedUrl": "https://thedaddy.li/stream/stream-688.php"
+    }
+  },
+  {
+    "id": "dl-318",
+    "name": "GOLF Channel USA",
+    "group": "Sports",
+    "logo": "https://corporate.comcast.com/media/img/1000w/2020/01/corporate_golf-channel-16x9-social.jpg",
+    "tvgId": "dl-318",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-318",
+      "embedUrl": "https://thedaddy.li/stream/stream-318.php"
+    }
+  },
+  {
+    "id": "dl-321",
+    "name": "HBO USA",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hbo-us.png",
+    "tvgId": "dl-321",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-321",
+      "embedUrl": "https://thedaddy.li/stream/stream-321.php"
+    }
+  },
+  {
+    "id": "dl-689",
+    "name": "HBO2 USA",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/hd/hbo-2-hd-us.png",
+    "tvgId": "dl-689",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-689",
+      "embedUrl": "https://thedaddy.li/stream/stream-689.php"
+    }
+  },
+  {
+    "id": "dl-322",
+    "name": "History USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/history-hd-ca.png",
+    "tvgId": "dl-322",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-322",
+      "embedUrl": "https://thedaddy.li/stream/stream-322.php"
+    }
+  },
+  {
+    "id": "dl-350",
+    "name": "ITV 1 UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/itv-1-uk.png",
+    "tvgId": "dl-350",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-350",
+      "embedUrl": "https://thedaddy.li/stream/stream-350.php"
+    }
+  },
+  {
+    "id": "dl-351",
+    "name": "ITV 2 UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/itv-2-uk.png",
+    "tvgId": "dl-351",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-351",
+      "embedUrl": "https://thedaddy.li/stream/stream-351.php"
+    }
+  },
+  {
+    "id": "dl-324",
+    "name": "Investigation Discovery (ID USA)",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/investigation-discovery-us.png",
+    "tvgId": "dl-324",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-324",
+      "embedUrl": "https://thedaddy.li/stream/stream-324.php"
+    }
+  },
+  {
+    "id": "dl-276",
+    "name": "LaLigaTV UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/laliga-tv-uk.png",
+    "tvgId": "dl-276",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-276",
+      "embedUrl": "https://thedaddy.li/stream/stream-276.php"
+    }
+  },
+  {
+    "id": "dl-327",
+    "name": "MSNBC",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/msnbc-hz-us.png",
+    "tvgId": "dl-327",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-327",
+      "embedUrl": "https://thedaddy.li/stream/stream-327.php"
+    }
+  },
+  {
+    "id": "dl-371",
+    "name": "MTV USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/mtv-us.png",
+    "tvgId": "dl-371",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-371",
+      "embedUrl": "https://thedaddy.li/stream/stream-371.php"
+    }
+  },
+  {
+    "id": "dl-377",
+    "name": "MUTV UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/mutv-uk.png",
+    "tvgId": "dl-377",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-377",
+      "embedUrl": "https://thedaddy.li/stream/stream-377.php"
+    }
+  },
+  {
+    "id": "dl-399",
+    "name": "MLB Network USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/mlb-network-us.png",
+    "tvgId": "dl-399",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-399",
+      "embedUrl": "https://thedaddy.li/stream/stream-399.php"
+    }
+  },
+  {
+    "id": "dl-663",
+    "name": "NHL Network USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nhl-network-us.png",
+    "tvgId": "dl-663",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-663",
+      "embedUrl": "https://thedaddy.li/stream/stream-663.php"
+    }
+  },
+  {
+    "id": "dl-667",
+    "name": "NFL RedZone",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nfl-red-zone-us.png",
+    "tvgId": "dl-667",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-667",
+      "embedUrl": "https://thedaddy.li/stream/stream-667.php"
+    }
+  },
+  {
+    "id": "dl-53",
+    "name": "NBC USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nbc-us.png",
+    "tvgId": "dl-53",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-53",
+      "embedUrl": "https://thedaddy.li/stream/stream-53.php"
+    }
+  },
+  {
+    "id": "dl-404",
+    "name": "NBA TV USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nba-tv-us.png",
+    "tvgId": "dl-404",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-404",
+      "embedUrl": "https://thedaddy.li/stream/stream-404.php"
+    }
+  },
+  {
+    "id": "dl-405",
+    "name": "NFL Network 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nfl-network-us.png",
+    "tvgId": "dl-405",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-405",
+      "embedUrl": "https://thedaddy.li/stream/stream-405.php"
+    }
+  },
+  {
+    "id": "dl-292",
+    "name": "NewsNation USA",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/news-nation-us.png",
+    "tvgId": "dl-292",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-292",
+      "embedUrl": "https://thedaddy.li/stream/stream-292.php"
+    }
+  },
+  {
+    "id": "dl-328",
+    "name": "National Geographic (NGC)",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/national-geographic-us.png",
+    "tvgId": "dl-328",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-328",
+      "embedUrl": "https://thedaddy.li/stream/stream-328.php"
+    }
+  },
+  {
+    "id": "dl-329",
+    "name": "NICK JR 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nick-jr-us.png",
+    "tvgId": "dl-329",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-329",
+      "embedUrl": "https://thedaddy.li/stream/stream-329.php"
+    }
+  },
+  {
+    "id": "dl-330",
+    "name": "NICK",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nickelodeon-us.png",
+    "tvgId": "dl-330",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-330",
+      "embedUrl": "https://thedaddy.li/stream/stream-330.php"
+    }
+  },
+  {
+    "id": "dl-649",
+    "name": "Nicktoons 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/nick-toons-us.png",
+    "tvgId": "dl-649",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-649",
+      "embedUrl": "https://thedaddy.li/stream/stream-649.php"
+    }
+  },
+  {
+    "id": "dl-771",
+    "name": "Premier Sports Ireland 1",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/premier-sports-1-uk.png",
+    "tvgId": "dl-771",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-771",
+      "embedUrl": "https://thedaddy.li/stream/stream-771.php"
+    }
+  },
+  {
+    "id": "dl-799",
+    "name": "Premier Sports Ireland 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/premier-sports-2-uk.png",
+    "tvgId": "dl-799",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-799",
+      "embedUrl": "https://thedaddy.li/stream/stream-799.php"
+    }
+  },
+  {
+    "id": "dl-555",
+    "name": "Racing Tv UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/racing-tv-uk.png",
+    "tvgId": "dl-555",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-555",
+      "embedUrl": "https://thedaddy.li/stream/stream-555.php"
+    }
+  },
+  {
+    "id": "dl-35",
+    "name": "Sky Sports Football UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-football-uk.png",
+    "tvgId": "dl-35",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-35",
+      "embedUrl": "https://thedaddy.li/stream/stream-35.php"
+    }
+  },
+  {
+    "id": "dl-37",
+    "name": "Sky Sports Action UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-action-uk.png",
+    "tvgId": "dl-37",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-37",
+      "embedUrl": "https://thedaddy.li/stream/stream-37.php"
+    }
+  },
+  {
+    "id": "dl-38",
+    "name": "Sky Sports Main Event 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-main-event-uk.png",
+    "tvgId": "dl-38",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-38",
+      "embedUrl": "https://thedaddy.li/stream/stream-38.php"
+    }
+  },
+  {
+    "id": "dl-46",
+    "name": "Sky Sports Tennis UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-tennis-uk.png",
+    "tvgId": "dl-46",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-46",
+      "embedUrl": "https://thedaddy.li/stream/stream-46.php"
+    }
+  },
+  {
+    "id": "dl-130",
+    "name": "Sky Sports Premier League 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-premier-league-uk.png",
+    "tvgId": "dl-130",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-130",
+      "embedUrl": "https://thedaddy.li/stream/stream-130.php"
+    }
+  },
+  {
+    "id": "dl-60",
+    "name": "Sky Sports F1 UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-f1-uk.png",
+    "tvgId": "dl-60",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-60",
+      "embedUrl": "https://thedaddy.li/stream/stream-60.php"
+    }
+  },
+  {
+    "id": "dl-70",
+    "name": "Sky Sports Golf UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-golf-uk.png",
+    "tvgId": "dl-70",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-70",
+      "embedUrl": "https://thedaddy.li/stream/stream-70.php"
+    }
+  },
+  {
+    "id": "dl-366",
+    "name": "Sky Sports News UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-sports-news-uk.png",
+    "tvgId": "dl-366",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-366",
+      "embedUrl": "https://thedaddy.li/stream/stream-366.php"
+    }
+  },
+  {
+    "id": "dl-385",
+    "name": "SEC Network USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/sec-network-us.png",
+    "tvgId": "dl-385",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-385",
+      "embedUrl": "https://thedaddy.li/stream/stream-385.php"
+    }
+  },
+  {
+    "id": "dl-406",
+    "name": "Sportsnet Ontario 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-ontario-ca.png",
+    "tvgId": "dl-406",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-406",
+      "embedUrl": "https://thedaddy.li/stream/stream-406.php"
+    }
+  },
+  {
+    "id": "dl-411",
+    "name": "Sportsnet One 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-one-ca.png",
+    "tvgId": "dl-411",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-411",
+      "embedUrl": "https://thedaddy.li/stream/stream-411.php"
+    }
+  },
+  {
+    "id": "dl-407",
+    "name": "Sportsnet West 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-west-ca.png",
+    "tvgId": "dl-407",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-407",
+      "embedUrl": "https://thedaddy.li/stream/stream-407.php"
+    }
+  },
+  {
+    "id": "dl-408",
+    "name": "Sportsnet East 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-east-ca.png",
+    "tvgId": "dl-408",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-408",
+      "embedUrl": "https://thedaddy.li/stream/stream-408.php"
+    }
+  },
+  {
+    "id": "dl-409",
+    "name": "Sportsnet 360 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/sportsnet-360-ca.png",
+    "tvgId": "dl-409",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-409",
+      "embedUrl": "https://thedaddy.li/stream/stream-409.php"
+    }
+  },
+  {
+    "id": "dl-414",
+    "name": "SuperSport Premier league 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-premier-league-za.png",
+    "tvgId": "dl-414",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-414",
+      "embedUrl": "https://thedaddy.li/stream/stream-414.php"
+    }
+  },
+  {
+    "id": "dl-415",
+    "name": "SuperSport LaLiga 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-laliga-za.png",
+    "tvgId": "dl-415",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-415",
+      "embedUrl": "https://thedaddy.li/stream/stream-415.php"
+    }
+  },
+  {
+    "id": "dl-420",
+    "name": "SuperSport Action",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-action-za.png",
+    "tvgId": "dl-420",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-420",
+      "embedUrl": "https://thedaddy.li/stream/stream-420.php"
+    }
+  },
+  {
+    "id": "dl-422",
+    "name": "SuperSport Golf",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-golf-za.png",
+    "tvgId": "dl-422",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-422",
+      "embedUrl": "https://thedaddy.li/stream/stream-422.php"
+    }
+  },
+  {
+    "id": "dl-423",
+    "name": "SuperSport Tennis",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-tennis-za.png",
+    "tvgId": "dl-423",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-423",
+      "embedUrl": "https://thedaddy.li/stream/stream-423.php"
+    }
+  },
+  {
+    "id": "dl-424",
+    "name": "SuperSport Motorsport 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-motorsport-za.png",
+    "tvgId": "dl-424",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-424",
+      "embedUrl": "https://thedaddy.li/stream/stream-424.php"
+    }
+  },
+  {
+    "id": "dl-56",
+    "name": "Supersport Football",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/south-africa/supersport-football-za.png",
+    "tvgId": "dl-56",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-56",
+      "embedUrl": "https://thedaddy.li/stream/stream-56.php"
+    }
+  },
+  {
+    "id": "dl-671",
+    "name": "Sky Cinema Premiere UK",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-cinema-premiere-uk.png",
+    "tvgId": "dl-671",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-671",
+      "embedUrl": "https://thedaddy.li/stream/stream-671.php"
+    }
+  },
+  {
+    "id": "dl-673",
+    "name": "Sky Cinema Hits UK",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-cinema-hits-uk.png",
+    "tvgId": "dl-673",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-673",
+      "embedUrl": "https://thedaddy.li/stream/stream-673.php"
+    }
+  },
+  {
+    "id": "dl-676",
+    "name": "Sky Cinema Family UK",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-cinema-family-uk.png",
+    "tvgId": "dl-676",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-676",
+      "embedUrl": "https://thedaddy.li/stream/stream-676.php"
+    }
+  },
+  {
+    "id": "dl-677",
+    "name": "Sky Cinema Action UK",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-cinema-action-uk.png",
+    "tvgId": "dl-677",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-677",
+      "embedUrl": "https://thedaddy.li/stream/stream-677.php"
+    }
+  },
+  {
+    "id": "dl-695",
+    "name": "Sky NEWS UK",
+    "group": "News/Politics",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-news-uk.png",
+    "tvgId": "dl-695",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-695",
+      "embedUrl": "https://thedaddy.li/stream/stream-695.php"
+    }
+  },
+  {
+    "id": "dl-682",
+    "name": "Sky Showcase UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-showcase-uk.png",
+    "tvgId": "dl-682",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-682",
+      "embedUrl": "https://thedaddy.li/stream/stream-682.php"
+    }
+  },
+  {
+    "id": "dl-684",
+    "name": "Sky Comedy UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-comedy-uk.png",
+    "tvgId": "dl-684",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-684",
+      "embedUrl": "https://thedaddy.li/stream/stream-684.php"
+    }
+  },
+  {
+    "id": "dl-708",
+    "name": "Sky MAX UK",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/sky-max-uk.png",
+    "tvgId": "dl-708",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-708",
+      "embedUrl": "https://thedaddy.li/stream/stream-708.php"
+    }
+  },
+  {
+    "id": "dl-333",
+    "name": "Showtime USA",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/showtime-us.png",
+    "tvgId": "dl-333",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-333",
+      "embedUrl": "https://thedaddy.li/stream/stream-333.php"
+    }
+  },
+  {
+    "id": "dl-373",
+    "name": "SYFY USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/syfy-us.png",
+    "tvgId": "dl-373",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-373",
+      "embedUrl": "https://thedaddy.li/stream/stream-373.php"
+    }
+  },
+  {
+    "id": "dl-31",
+    "name": "TNT Sports 1 UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-1-uk.png",
+    "tvgId": "dl-31",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-31",
+      "embedUrl": "https://thedaddy.li/stream/stream-31.php"
+    }
+  },
+  {
+    "id": "dl-32",
+    "name": "TNT Sports 2 UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-2-uk.png",
+    "tvgId": "dl-32",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-32",
+      "embedUrl": "https://thedaddy.li/stream/stream-32.php"
+    }
+  },
+  {
+    "id": "dl-33",
+    "name": "TNT Sports 3 UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-3-uk.png",
+    "tvgId": "dl-33",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-33",
+      "embedUrl": "https://thedaddy.li/stream/stream-33.php"
+    }
+  },
+  {
+    "id": "dl-34",
+    "name": "TNT Sports 4 UK",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-kingdom/tnt-sports-4-uk.png",
+    "tvgId": "dl-34",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-34",
+      "embedUrl": "https://thedaddy.li/stream/stream-34.php"
+    }
+  },
+  {
+    "id": "dl-111",
+    "name": "TSN1 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-1-ca.png",
+    "tvgId": "dl-111",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-111",
+      "embedUrl": "https://thedaddy.li/stream/stream-111.php"
+    }
+  },
+  {
+    "id": "dl-112",
+    "name": "TSN2 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-2-ca.png",
+    "tvgId": "dl-112",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-112",
+      "embedUrl": "https://thedaddy.li/stream/stream-112.php"
+    }
+  },
+  {
+    "id": "dl-113",
+    "name": "TSN3 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-3-ca.png",
+    "tvgId": "dl-113",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-113",
+      "embedUrl": "https://thedaddy.li/stream/stream-113.php"
+    }
+  },
+  {
+    "id": "dl-114",
+    "name": "TSN4 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-4-ca.png",
+    "tvgId": "dl-114",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-114",
+      "embedUrl": "https://thedaddy.li/stream/stream-114.php"
+    }
+  },
+  {
+    "id": "dl-115",
+    "name": "TSN5 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/tsn-5-ca.png",
+    "tvgId": "dl-115",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-115",
+      "embedUrl": "https://thedaddy.li/stream/stream-115.php"
+    }
+  },
+  {
+    "id": "dl-40",
+    "name": "Tennis Channel 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tennis-channel-us.png",
+    "tvgId": "dl-40",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-40",
+      "embedUrl": "https://thedaddy.li/stream/stream-40.php"
+    }
+  },
+  {
+    "id": "dl-66",
+    "name": "TUDN USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tudn-us.png",
+    "tvgId": "dl-66",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-66",
+      "embedUrl": "https://thedaddy.li/stream/stream-66.php"
+    }
+  },
+  {
+    "id": "dl-336",
+    "name": "TBS USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tbs-us.png",
+    "tvgId": "dl-336",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-336",
+      "embedUrl": "https://thedaddy.li/stream/stream-336.php"
+    }
+  },
+  {
+    "id": "dl-337",
+    "name": "TLC",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tlc-us.png",
+    "tvgId": "dl-337",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-337",
+      "embedUrl": "https://thedaddy.li/stream/stream-337.php"
+    }
+  },
+  {
+    "id": "dl-338",
+    "name": "TNT USA",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tnt-us.png",
+    "tvgId": "dl-338",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-338",
+      "embedUrl": "https://thedaddy.li/stream/stream-338.php"
+    }
+  },
+  {
+    "id": "dl-341",
+    "name": "TruTV USA",
+    "group": "Entertainment",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tru-tv-us.png",
+    "tvgId": "dl-341",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-341",
+      "embedUrl": "https://thedaddy.li/stream/stream-341.php"
+    }
+  },
+  {
+    "id": "dl-644",
+    "name": "TCM USA",
+    "group": "Movies/Cinema",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/tcm-us.png",
+    "tvgId": "dl-644",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-644",
+      "embedUrl": "https://thedaddy.li/stream/stream-644.php"
+    }
+  },
+  {
+    "id": "dl-650",
+    "name": "TeenNick 2",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/teen-nick-us.png",
+    "tvgId": "dl-650",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-650",
+      "embedUrl": "https://thedaddy.li/stream/stream-650.php"
+    }
+  },
+  {
+    "id": "dl-343",
+    "name": "USA Network 2",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/canada/usa-network-ca.png",
+    "tvgId": "dl-343",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-343",
+      "embedUrl": "https://thedaddy.li/stream/stream-343.php"
+    }
+  },
+  {
+    "id": "dl-668",
+    "name": "Universal Kids USA",
+    "group": "Cartoons",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/universal-kids-us.png",
+    "tvgId": "dl-668",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-668",
+      "embedUrl": "https://thedaddy.li/stream/stream-668.php"
+    }
+  },
+  {
+    "id": "dl-376",
+    "name": "WWE Network",
+    "group": "Sports",
+    "logo": "https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/wwe-us.png",
+    "tvgId": "dl-376",
+    "resolver": "custom",
+    "options": {
+      "custom": "daddy",
+      "sourceId": "dl-376",
+      "embedUrl": "https://thedaddy.li/stream/stream-376.php"
+    }
+  }
+]

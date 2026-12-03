@@ -5,6 +5,7 @@ import {
   resolverForSportsbiteId,
 } from '../src/server/channels/import';
 import { matchoraChannelId, parseMatchoraEmbedPp } from '../src/server/resolvers/matchora';
+import { resetConfigForTests } from '../src/server/config';
 import { deriveSportsbiteStreamUrl } from '../src/server/resolvers/sportsbite';
 import type { Channel } from '../src/server/channels/types';
 
@@ -125,17 +126,31 @@ describe('channelsFromM3u (xm embed URLs)', () => {
     'https://sportsbite.org/247/bbcone',
   ].join('\n');
 
-  it('maps xm-embed and 247 URLs to their resolvers', () => {
+  it('maps xm-embed to matchora and skips dead 247 URLs by default', () => {
     const out = channelsFromM3u(m3u);
     const xm = out.find((c) => c.name === 'BBC 1');
     expect(xm?.options?.['custom']).toBe('matchora');
     expect(xm?.options?.['sourceId']).toBe('xm-30581');
+    // 247- upstreams died with the 2026-12-03 catalog swap (410).
     const onec = out.find((c) => c.name === 'BBC ONE');
-    expect(onec?.options?.['custom']).toBe('sportsbite');
-    expect(onec?.options?.['sourceId']).toBe('247-bbcone');
+    expect(onec).toBeUndefined();
   });
 
-  it('maps mtc-embed and tsc-embed URLs to the current catalog ids', () => {
+  it('maps 247 URLs to the sportsbite resolver when dead sources are allowed', () => {
+    process.env['ALLOW_DEAD_SOURCES'] = 'true';
+    resetConfigForTests();
+    try {
+      const out = channelsFromM3u(m3u);
+      const onec = out.find((c) => c.name === 'BBC ONE');
+      expect(onec?.options?.['custom']).toBe('sportsbite');
+      expect(onec?.options?.['sourceId']).toBe('247-bbcone');
+    } finally {
+      delete process.env['ALLOW_DEAD_SOURCES'];
+      resetConfigForTests();
+    }
+  });
+
+  it('skips mtc-/tsc- embed URLs by default (upstream retired 2026-12-03)', () => {
     const m3u = [
       '#EXTM3U',
       '#EXTINF:-1 group-title="Sports",ACC Network',
@@ -143,12 +158,30 @@ describe('channelsFromM3u (xm embed URLs)', () => {
       '#EXTINF:-1 group-title="Kids",Disney Channel',
       'https://sportsbite.org/mtc-embed/embed/396314',
     ].join('\n');
-    const out = channelsFromM3u(m3u);
-    const acc = out.find((c) => c.name === 'ACC Network');
-    expect(acc?.options?.['custom']).toBe('sportsbite');
-    expect(acc?.options?.['sourceId']).toBe('tsc-acc-network');
-    const disney = out.find((c) => c.name === 'Disney Channel');
-    expect(disney?.options?.['custom']).toBe('sportsbite');
-    expect(disney?.options?.['sourceId']).toBe('mtc-396314');
+    expect(channelsFromM3u(m3u)).toEqual([]);
+  });
+
+  it('maps mtc-/tsc- embed URLs to the legacy catalog ids when allowed', () => {
+    process.env['ALLOW_DEAD_SOURCES'] = 'true';
+    resetConfigForTests();
+    try {
+      const m3u = [
+        '#EXTM3U',
+        '#EXTINF:-1 group-title="Sports",ACC Network',
+        'https://sportsbite.org/tsc-embed/embed/acc-network',
+        '#EXTINF:-1 group-title="Kids",Disney Channel',
+        'https://sportsbite.org/mtc-embed/embed/396314',
+      ].join('\n');
+      const out = channelsFromM3u(m3u);
+      const acc = out.find((c) => c.name === 'ACC Network');
+      expect(acc?.options?.['custom']).toBe('sportsbite');
+      expect(acc?.options?.['sourceId']).toBe('tsc-acc-network');
+      const disney = out.find((c) => c.name === 'Disney Channel');
+      expect(disney?.options?.['custom']).toBe('sportsbite');
+      expect(disney?.options?.['sourceId']).toBe('mtc-396314');
+    } finally {
+      delete process.env['ALLOW_DEAD_SOURCES'];
+      resetConfigForTests();
+    }
   });
 });

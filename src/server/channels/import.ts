@@ -2,16 +2,23 @@
  * Import: convert a source playlist into the internal channels.json.
  *
  * Supported inputs (auto-detected by content):
- *  - Sportsbite catalog JSON (https://sportsbite.org/channels with Accept: any)
- *    → one `custom: sportsbite/matchora` resolver channel per catalog entry
+ *  - Sportsbite catalog JSON (https://sportsbite.org/channels)
+ *    → one resolver channel per catalog entry:
+ *        mc-<digits>  → matchora resolver  (matchora.st embed chain, proxied)
+ *        tim-<slug>   → shoewiki resolver  (client-direct — see resolvers/shoewiki)
+ *        dl-<digits>  → daddy resolver     (client-direct — see resolvers/daddy)
+ *        247-/tsc-/mtc- → sportsbite resolver (legacy families, upstream dead)
+ *        xm-<digits>  → matchora resolver  (legacy)
  *  - M3U / M3U8 playlists (file path or http(s) URL)
  *    → static channels by default; --as-m3u-source keeps the file and creates
  *      m3u-source channels that re-lookup their URL at play time
  *  - Generic JSON array of channel objects
  *
- * DEAD SOURCE FAMILIES: the `t247-` and `cv-` upstreams are gone (404/410).
- * They are skipped at import unless ALLOW_DEAD_SOURCES=true — importing
- * channels that can never play is how the UI ends up looking broken.
+ * DEAD SOURCE FAMILIES: `t247-` and `cv-` upstreams died in November 2026
+ * (404/410), and the 2026-12-03 catalog swap killed `247-`/`tsc-`/`mtc-` too
+ * (all answer 410 "This channel link has moved"). Dead families are skipped
+ * at import unless ALLOW_DEAD_SOURCES=true — importing channels that can
+ * never play is how the UI ends up looking broken.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,7 +37,11 @@ interface SportsbiteCatalogChannel {
   logo_url?: string;
   image?: string;
   source?: string;
+  status?: string;
   browser_playable?: boolean;
+  format?: string;
+  iframe_url?: string;
+  embed_url?: string;
   manifest_url?: string;
 }
 
@@ -41,12 +52,16 @@ interface ImportOptions {
 }
 
 /** Which custom resolver handles a catalog/M3U id prefix. */
-export function resolverForSportsbiteId(id: string): 'sportsbite' | 'matchora' {
-  return /^xm-\d+/i.test(id) ? 'matchora' : 'sportsbite';
+export function resolverForSportsbiteId(id: string): 'sportsbite' | 'matchora' | 'shoewiki' | 'daddy' {
+  if (/^(mc|xm)-\d+/i.test(id)) return 'matchora';
+  if (/^tim-[a-z0-9_-]+$/i.test(id)) return 'shoewiki';
+  if (/^dl-\d+$/i.test(id)) return 'daddy';
+  return 'sportsbite';
 }
 
-/** Id prefixes whose upstream endpoints are dead (404/410) as of 2026-11. */
-export const DEAD_ID_PREFIXES = ['t247-', 'cv-'] as const;
+/** Id prefixes whose upstream endpoints are dead (404/410). t247-/cv- died
+ * in 2026-11; the 2026-12-03 catalog swap retired 247-/tsc-/mtc- as well. */
+export const DEAD_ID_PREFIXES = ['t247-', 'cv-', '247-', 'tsc-', 'mtc-'] as const;
 
 /** True when the id belongs to a dead upstream family (and not re-enabled). */
 export function isDeadSourceId(id: string | undefined): boolean {
@@ -71,13 +86,27 @@ export function channelsFromSportsbiteCatalog(raw: string): Channel[] {
     if (!entry.id || !entry.name) continue;
     if (isDeadSourceId(entry.id)) continue;
     if (entry.browser_playable === false) continue;
+    if (entry.status && entry.status !== 'online') continue;
     const id = slugify(entry.id);
-    try {
-      // Unknown prefixes would only fail at play time — verify at import.
-      deriveSportsbiteStreamUrl(entry.id);
-    } catch {
-      continue;
+    const resolver = resolverForSportsbiteId(entry.id);
+
+    // Validate per family so malformed entries fail at import, not play time.
+    if (resolver === 'matchora') {
+      if (!/^(mc|xm)-\d+$/i.test(entry.id)) continue;
+    } else if (resolver === 'shoewiki' || resolver === 'daddy') {
+      // Both families resolve through their catalog embed URL.
+      const embed = entry.iframe_url ?? entry.embed_url;
+      if (!embed || !/^https?:\/\//i.test(embed)) continue;
+    } else {
+      try {
+        // Unknown prefixes would only fail at play time — verify at import.
+        deriveSportsbiteStreamUrl(entry.id);
+      } catch {
+        continue;
+      }
     }
+
+    const embedUrl = entry.iframe_url ?? entry.embed_url;
     out.push({
       id,
       name: sanitizeText(entry.name, id),
@@ -85,7 +114,11 @@ export function channelsFromSportsbiteCatalog(raw: string): Channel[] {
       logo: entry.logo_url ?? entry.image,
       tvgId: entry.id,
       resolver: 'custom',
-      options: { custom: resolverForSportsbiteId(entry.id), sourceId: entry.id },
+      options: {
+        custom: resolver,
+        sourceId: entry.id,
+        ...(embedUrl ? { embedUrl } : {}),
+      },
     });
   }
   return out;

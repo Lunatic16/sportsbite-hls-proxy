@@ -8,34 +8,46 @@ import { resetConfigForTests } from '../src/server/config';
 
 const ROOT = process.cwd();
 
-/** The live catalog payload shape (verified 2026-11 against sportsbite.org). */
+/** The live catalog payload shape (verified 2026-12-03 against sportsbite.org). */
 const CATALOG = JSON.stringify({
-  total: 2,
-  online: 2,
+  total: 3,
+  online: 3,
   offline: 0,
   source: 'sb',
   channels: [
     {
-      id: '247-beinsportsus',
-      name: 'beIN SPORTS USA',
+      id: 'mc-49226',
+      name: 'beIN Sport 1 EN UK HD',
       category: 'Sports',
-      country: 'USA',
+      country: 'GB',
       status: 'online',
+      source: 'sb',
       format: 'iframe',
-      content_type: 'text/html',
-      manifest_url: 'https://sportsbite.org/247-embed/embed/beinsportsus',
-      iframe_url: 'https://sportsbite.org/247-embed/embed/beinsportsus',
+      iframe_url: 'https://matchora.st/embed/channel/49226',
+      embed_url: 'https://matchora.st/embed/channel/49226',
       logo_url: 'https://l/bein.png',
-      browser_playable: true,
     },
     {
-      id: '247-sky-sports-main-event',
-      name: 'Sky Sports Main Event',
-      category: 'Sports',
+      id: 'tim-abc',
+      name: 'ABC',
+      category: 'Entertainment',
+      country: 'US',
       status: 'online',
+      source: 'sb',
       format: 'iframe',
-      logo_url: 'https://l/sky.png',
-      browser_playable: true,
+      iframe_url: 'https://shoewiki.click/nhmzkzez-3028',
+      embed_url: 'https://shoewiki.click/nhmzkzez-3028',
+      logo_url: 'https://l/abc.png',
+    },
+    {
+      id: 'dl-51',
+      name: 'ABC USA',
+      category: 'Entertainment',
+      status: 'online',
+      source: 'sb',
+      format: 'iframe',
+      iframe_url: 'https://thedaddy.li/stream/stream-51.php',
+      logo_url: 'https://l/abc.png',
     },
   ],
 });
@@ -119,14 +131,14 @@ describe('runChannelBootstrap', () => {
     await runChannelBootstrap();
 
     const channels = readChannelsFile() as Array<{ id: string; resolver: string; options?: Record<string, unknown> }>;
-    expect(channels.map((c) => c.id).sort()).toEqual(['247-beinsportsus', '247-sky-sports-main-event']);
+    expect(channels.map((c) => c.id).sort()).toEqual(['dl-51', 'mc-49226', 'tim-abc']);
     expect(channels[0].resolver).toBe('custom');
-    expect(channels[0].options?.['custom']).toBe('sportsbite');
+    expect(['matchora', 'shoewiki', 'daddy']).toContain(channels[0].options?.['custom']);
 
     const marker = JSON.parse(fs.readFileSync(path.join(dir, 'channels-import.json'), 'utf8')) as Record<string, unknown>;
     expect(marker['url']).toBe(catalogFile);
     expect(marker['kind']).toBe('sportsbite-catalog');
-    expect(marker['total']).toBe(2);
+    expect(marker['total']).toBe(3);
   });
 
   it('skips the import in once mode when the marker matches (user edits survive)', async () => {
@@ -162,9 +174,10 @@ describe('runChannelBootstrap', () => {
 
     const channels = readChannelsFile() as Array<{ id: string }>;
     expect(channels.map((c) => c.id).sort()).toEqual([
-      '247-beinsportsus',
-      '247-sky-sports-main-event',
+      'dl-51',
+      'mc-49226',
       'plain-1',
+      'tim-abc',
       'tok-1',
     ]);
     const marker = JSON.parse(fs.readFileSync(path.join(dir, 'channels-import.json'), 'utf8')) as Record<string, unknown>;
@@ -211,6 +224,6 @@ describe('runChannelBootstrap', () => {
     await runChannelBootstrap(); // second start, no skip
 
     const channels = readChannelsFile() as Array<{ id: string }>;
-    expect(channels.map((c) => c.id).sort()).toEqual(['247-beinsportsus', '247-sky-sports-main-event']);
+    expect(channels.map((c) => c.id).sort()).toEqual(['dl-51', 'mc-49226', 'tim-abc']);
   });
 });

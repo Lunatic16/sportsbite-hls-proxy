@@ -7,6 +7,10 @@ export interface ApiChannel {
   logo?: string;
   tvgId?: string;
   resolver: string;
+  /** 'embed' channels play through their upstream player page (framed). */
+  playback?: 'proxy' | 'embed';
+  /** Upstream player page for embed-mode channels. */
+  embedUrl?: string;
 }
 
 export interface DirectInfo {

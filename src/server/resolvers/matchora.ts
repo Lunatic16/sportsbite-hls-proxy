@@ -1,18 +1,21 @@
 /**
- * Matchora resolver — streams behind sportsbite.org's `xm-` source.
+ * Matchora resolver — streams behind sportsbite.org's `mc-` source family
+ * (and the legacy `xm-` one).
  *
- * Research notes (verified live 2026-11-18 against sportsbite.org + matchora.to):
+ * Research notes (verified live 2026-12-03 against sportsbite.org + matchora.st):
  *
- *  - The catalog (`https://sportsbite.org/channels`) lists `xm-<id>` channels
- *    whose `manifest_url` is an EMBED PAGE: `https://sportsbite.org/xm-embed/embed/<id>`.
- *  - That embed page requires `Referer: https://sportsbite.org/` (otherwise it
- *    302s to the homepage) and is a tiny shell that iframes
- *    `https://matchora.to/embed/channel/<id>`.
+ *  - The catalog (`https://sportsbite.org/channels`) lists `mc-<id>` channels
+ *    whose `iframe_url` is an EMBED PAGE on the matchora mirror itself:
+ *    `https://matchora.st/embed/channel/<id>` (legacy `xm-` ids used the
+ *    sportsbite.org/xm-embed shell that iframed matchora.to).
+ *  - The embed page requires a sportsbite.org Referer (otherwise it 302s to
+ *    the homepage); matchora.to — the old origin — is unreachable as of
+ *    2026-12-03, matchora.st is the live mirror.
  *  - The matchora embed page (Referer-restricted the same way) embeds a pass
  *    token in its HTML: `var PP="<token>"` (tokens starting with `_` are
  *    placeholders and must be skipped — same regex the player itself uses).
  *  - The real playlist URL comes from
- *      GET https://matchora.to/api/play/<id>?pp=<token>
+ *      GET https://matchora.st/api/play/<id>?pp=<token>
  *    with `Accept: application/json` and a matchora (or empty) Referer — a
  *    sportsbite.org Referer is explicitly rejected ("use the embed").
  *    Response: `{ ready, reason, url, expires_in, pp }` where `pp` is a
@@ -41,11 +44,12 @@ const EMBED_HEADERS = {
 
 const API_HEADERS = {
   accept: 'application/json',
-  referer: 'https://matchora.to/',
+  referer: 'https://matchora.st/',
 } as const;
 
-/** Alt API origins — the player swaps to the mirror on repeated API errors. */
-const API_BASES = ['https://matchora.to', 'https://matchora.pro'];
+/** Alt API origins — the player swaps to the mirror on repeated API errors.
+ * matchora.to went dark on 2026-12-03; matchora.st is the live origin. */
+const API_BASES = ['https://matchora.st', 'https://matchora.pro'];
 
 /** Same guard the player uses: skip placeholder tokens (`var PP="_..."`). */
 export function parseMatchoraEmbedPp(html: string): string {
@@ -57,17 +61,18 @@ export function parseMatchoraEmbedPp(html: string): string {
 }
 
 export function matchoraChannelId(channel: Channel): string {
+  // mc- (current catalog family) and xm- (legacy) share the numeric id space.
   const fromOptions = channel.options?.['sourceId'];
-  if (typeof fromOptions === 'string' && /^xm-\d+$/i.test(fromOptions)) {
+  if (typeof fromOptions === 'string' && /^(mc|xm)-\d+$/i.test(fromOptions)) {
     return String(fromOptions).slice(3);
   }
-  if (channel.tvgId && /^xm-\d+$/i.test(channel.tvgId)) {
+  if (channel.tvgId && /^(mc|xm)-\d+$/i.test(channel.tvgId)) {
     return channel.tvgId.slice(3);
   }
-  if (/^xm-\d+$/i.test(channel.id)) {
+  if (/^(mc|xm)-\d+$/i.test(channel.id)) {
     return channel.id.slice(3);
   }
-  throw new ResolverError(`channel "${channel.id}" is not a matchora (xm-<digits>) channel`, false);
+  throw new ResolverError(`channel "${channel.id}" is not a matchora (mc-<digits> / xm-<digits>) channel`, false);
 }
 
 interface MatchoraPlayResponse {

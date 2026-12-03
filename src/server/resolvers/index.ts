@@ -17,6 +17,8 @@ import { staticResolver } from './static';
 import { m3uSourceResolver } from './m3uSource';
 import { sportsbiteResolver } from './sportsbite';
 import { matchoraResolver } from './matchora';
+import { shoewikiResolver } from './shoewiki';
+import { daddyResolver } from './daddy';
 import type { Resolver } from './types';
 
 interface CacheEntry {
@@ -40,6 +42,8 @@ function registry(): Map<string, Resolver> {
       ['m3u-source', m3uSourceResolver],
       ['sportsbite', sportsbiteResolver],
       ['matchora', matchoraResolver],
+      ['shoewiki', shoewikiResolver],
+      ['daddy', daddyResolver],
     ]);
   }
   return g.__iptvResolverRegistry;
@@ -58,6 +62,23 @@ function resolutionInflight(): Map<string, Promise<ResolvedStream>> {
 /** Register your own resolver implementation at startup. */
 export function registerResolver(name: string, resolver: Resolver): void {
   registry().set(name, resolver);
+}
+
+/**
+ * Resolver kinds whose upstream manifest host rejects non-browser TLS
+ * clients (JA3 fingerprinting — a Node/undici fetch 404s even with
+ * byte-identical browser headers, while CORS on the upstream is open).
+ * These channels are served in CLIENT-DIRECT mode: the /stream route 302s
+ * the player to the resolved upstream URL and the viewer's browser fetches
+ * manifest + segments straight from the upstream.
+ */
+export const CLIENT_DIRECT_RESOLVERS: ReadonlySet<string> = new Set(['shoewiki', 'daddy']);
+
+/** The resolver kind that will handle a channel (mirrors doResolveChannel). */
+export function resolverKindFor(channel: { resolver: string; options?: Record<string, unknown> }): string {
+  return channel.resolver === 'custom'
+    ? String(channel.options?.['custom'] ?? '')
+    : channel.resolver;
 }
 
 export function invalidateResolution(channelId: string): void {

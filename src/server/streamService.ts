@@ -11,7 +11,7 @@
 import type { NextRequest } from 'next/server';
 import { store } from './channels/store';
 import { checkChannelAccess } from './auth';
-import { resolveAndFetch } from './resolvers';
+import { CLIENT_DIRECT_RESOLVERS, resolveChannel, resolveAndFetch, resolverKindFor } from './resolvers';
 import { fetchAndRewritePlaylist, cacheControlFor, type PlaylistFetchResult } from './playlistService';
 import { getLogger, shortUpstream } from './logger';
 import { publicBase } from './http';
@@ -34,6 +34,35 @@ export async function serveChannelPlaylist(req: NextRequest, rawChannelId: strin
 
   if (!channel) {
     return jsonError(404, `unknown channel "${channelId}"`);
+  }
+
+  // Client-direct families (shoewiki/tim-, thedaddy/dl-): the upstream
+  // manifest host rejects server-side fetches (TLS fingerprinting) but is
+  // CORS-open, so hand the resolved signed URL to the player via a 302 and
+  // let the viewer's browser fetch manifest + segments from the upstream.
+  if (CLIENT_DIRECT_RESOLVERS.has(resolverKindFor(channel))) {
+    try {
+      const resolved = await resolveChannel(channel);
+      log.info(
+        { channelId: channel.id, resolver: resolverKindFor(channel), upstream: shortUpstream(resolved.url) },
+        'client-direct redirect',
+      );
+      return new Response(null, {
+        status: 302,
+        headers: {
+          location: resolved.url,
+          'cache-control': 'no-store',
+          'access-control-allow-origin': '*',
+          ...corsHeaders(),
+        },
+      });
+    } catch (err) {
+      if ((err as Error).name === 'AbortError') {
+        return new Response(null, { status: 499, statusText: 'Client Closed Request' });
+      }
+      log.warn({ channelId: channel.id, err: (err as Error).message }, 'client-direct resolve failed');
+      return jsonError(502, `channel "${channelId}" failed: ${(err as Error).message}`);
+    }
   }
 
   try {
